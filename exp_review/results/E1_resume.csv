@@ -1,0 +1,5 @@
+methode,n_graines,pct_flux_rejete,macro_f1_moyenne,macro_f1_ecart_type
+base_initiale,1,0.0,0.5402,0.0
+add_all,1,0.0,0.5402,0.0
+collision_theta0,3,67.04,0.5461,0.0331
+aleatoire_meme_taille,3,67.04,0.5423,0.0284

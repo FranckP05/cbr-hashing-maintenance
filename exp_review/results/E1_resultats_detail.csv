@@ -1,0 +1,9 @@
+methode,graine,cas_flux_conserves,pct_flux_rejete,macro_f1,temps_s
+base_initiale,-,0,100.0,0.5402,0.0
+add_all,-,100000,0.0,0.5402,0.0
+collision_theta0,42,32958,67.04,0.5081,29.7
+collision_theta0,7,32958,67.04,0.5637,27.6
+collision_theta0,123,32958,67.04,0.5666,26.4
+aleatoire_meme_taille,42,32958,67.04,0.5142,0.1
+aleatoire_meme_taille,7,32958,67.04,0.5528,0.1
+aleatoire_meme_taille,123,32958,67.04,0.5599,0.1

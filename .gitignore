@@ -72,3 +72,19 @@ exp1/results/benchmarks/*per_query.csv
 # Docs - keep only demo.md
 docs/
 !docs/demo.md
+
+# Reviewer experiments — scientific text artifacts versioned;
+# local binaries, figures and editorial drafts ignored
+exp_review/figures/
+exp_review/**/*.png
+exp_review/**/*.pdf
+exp_review/**/*.docx
+exp_review/**/*.docx#
+exp_review/**/*.npz
+exp_review/**/*.pyc
+exp_review/**/*.pid
+exp_review/**/__pycache__/
+exp_review/.~lock.*
+exp_review/AGENT_BRIEF.md
+exp_review/NOTE_REPONSE_V3.md
+exp_review/REVIEWER_RESPONSE.md
