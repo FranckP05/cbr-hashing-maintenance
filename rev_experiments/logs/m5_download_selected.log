@@ -1,0 +1,90 @@
+=== CAMELYON16 selected WSI download Thu Dec 24 18:55:26 UTC 2026 ===
+slides: test_114 test_073 tumor_058 test_026 tumor_078 test_040 test_016 tumor_031 tumor_064 tumor_011 test_027 test_002 test_108 tumor_102
+WSI test_114 rc=0 download_s=12 size=1839758190
+mask test_114 rc=0 size=29999464
+tissue test_114 rc=0 size=960384
+WSI test_073 rc=0 download_s=13 size=1554843153
+mask test_073 rc=0 size=32450338
+tissue test_073 rc=0 size=1462090
+WSI tumor_058 rc=0 download_s=7 size=1364483562
+mask tumor_058 rc=0 size=10998000
+tissue tumor_058 rc=0 size=484108
+WSI test_026 rc=0 download_s=10 size=1420600350
+mask test_026 rc=0 size=35766624
+tissue test_026 rc=0 size=1277332
+WSI tumor_078 rc=0 download_s=12 size=1705985748
+mask tumor_078 rc=0 size=32430888
+tissue tumor_078 rc=0 size=1046784
+WSI test_040 rc=0 download_s=11 size=1727632720
+mask test_040 rc=0 size=14001868
+tissue test_040 rc=0 size=634566
+WSI test_016 rc=0 download_s=13 size=1810550358
+mask test_016 rc=0 size=35725120
+tissue test_016 rc=0 size=1092884
+WSI tumor_031 rc=0 download_s=10 size=1487082070
+mask tumor_031 rc=0 size=12222150
+tissue tumor_031 rc=0 size=601066
+WSI tumor_064 rc=0 download_s=10 size=1645432562
+mask tumor_064 rc=0 size=20379634
+tissue tumor_064 rc=0 size=840110
+WSI tumor_011 rc=0 download_s=18 size=1965315332
+mask tumor_011 rc=0 size=26380088
+tissue tumor_011 rc=0 size=1131658
+WSI test_027 rc=0 download_s=14 size=1905308394
+mask test_027 rc=0 size=22186470
+tissue test_027 rc=0 size=1040878
+WSI test_002 rc=0 download_s=13 size=2130014040
+mask test_002 rc=0 size=25663284
+tissue test_002 rc=0 size=1195918
+WSI test_108 rc=0 download_s=7 size=1321974498
+mask test_108 rc=0 size=17003458
+tissue test_108 rc=0 size=858870
+WSI tumor_102 rc=0 download_s=29 size=3972871389
+mask tumor_102 rc=0 size=56767734
+tissue tumor_102 rc=0 size=1984414
+--- local listing ---
+total 25G
+-rw-r--r-- 1 franckp05 franckp05  2.0G Sep 28  2022 test_002.tif
+-rw-r--r-- 1 franckp05 franckp05   25M Sep 28  2022 test_002_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  1.2M Sep 28  2022 test_002_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.7G Sep 28  2022 test_016.tif
+-rw-r--r-- 1 franckp05 franckp05   35M Sep 28  2022 test_016_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  1.1M Sep 28  2022 test_016_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.4G Sep 28  2022 test_026.tif
+-rw-r--r-- 1 franckp05 franckp05   35M Sep 28  2022 test_026_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  1.3M Sep 28  2022 test_026_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.8G Sep 28  2022 test_027.tif
+-rw-r--r-- 1 franckp05 franckp05   22M Sep 28  2022 test_027_mask.tif
+-rw-r--r-- 1 franckp05 franckp05 1017K Sep 28  2022 test_027_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.7G Sep 28  2022 test_040.tif
+-rw-r--r-- 1 franckp05 franckp05   14M Sep 28  2022 test_040_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  620K Sep 28  2022 test_040_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.5G Sep 28  2022 test_073.tif
+-rw-r--r-- 1 franckp05 franckp05   31M Sep 28  2022 test_073_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  1.4M Sep 28  2022 test_073_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.3G Sep 28  2022 test_108.tif
+-rw-r--r-- 1 franckp05 franckp05   17M Sep 28  2022 test_108_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  839K Sep 28  2022 test_108_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.8G Sep 28  2022 test_114.tif
+-rw-r--r-- 1 franckp05 franckp05   29M Sep 28  2022 test_114_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  938K Sep 28  2022 test_114_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.9G Sep 28  2022 tumor_011.tif
+-rw-r--r-- 1 franckp05 franckp05   26M Sep 28  2022 tumor_011_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  1.1M Sep 28  2022 tumor_011_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.4G Sep 28  2022 tumor_031.tif
+-rw-r--r-- 1 franckp05 franckp05   12M Sep 28  2022 tumor_031_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  587K Sep 28  2022 tumor_031_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.3G Sep 28  2022 tumor_058.tif
+-rw-r--r-- 1 franckp05 franckp05   11M Sep 28  2022 tumor_058_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  473K Sep 28  2022 tumor_058_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.6G Sep 28  2022 tumor_064.tif
+-rw-r--r-- 1 franckp05 franckp05   20M Sep 28  2022 tumor_064_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  821K Sep 28  2022 tumor_064_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  1.6G Sep 28  2022 tumor_078.tif
+-rw-r--r-- 1 franckp05 franckp05   31M Sep 28  2022 tumor_078_mask.tif
+-rw-r--r-- 1 franckp05 franckp05 1023K Sep 28  2022 tumor_078_tissue.tif
+-rw-r--r-- 1 franckp05 franckp05  3.8G Sep 28  2022 tumor_102.tif
+-rw-r--r-- 1 franckp05 franckp05   55M Sep 28  2022 tumor_102_mask.tif
+-rw-r--r-- 1 franckp05 franckp05  1.9M Sep 28  2022 tumor_102_tissue.tif
+25G	camelyon16_wsi_selected
+lightning       369G   68G  282G  20% /teamspace/studios/this_studio

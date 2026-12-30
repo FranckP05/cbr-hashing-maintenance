@@ -1,0 +1,31 @@
+=== M5 asset search Thu Dec 24 14:17:15 UTC 2026 ===
+--- WSI / mask / XML / coordinate extensions under this_studio (excluding site-packages/cache python env) ---
+/teamspace/studios/this_studio/.codex/.tmp/plugins/plugins/zoom/skills/cobrowse-sdk/examples/privacy-masking.md
+/teamspace/studios/this_studio/.codex/.tmp/plugins/plugins/plugin-eval/fixtures/coverage-samples/coverage.xml
+/teamspace/studios/this_studio/.codex/.tmp/plugins/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/references/source-method-and-coordinate-ledger.md
+--- top-level dataset trees ---
+total 72
+drwxr-xr-x 1 franckp05 franckp05  4096 Dec 24 10:32 .
+drwxr-xr-x 1 franckp05 franckp05  4096 Jan  1  2000 ..
+drwxr-xr-x 1 franckp05 franckp05 12288 Dec 24 10:33 0-normal
+-rwxr--r-- 1 franckp05 franckp05 10842 Dec 24 10:27 0-normal.csv
+drwxr-xr-x 1 franckp05 franckp05  4096 Dec 24 10:33 1-tumor
+-rwxr--r-- 1 franckp05 franckp05  6999 Dec 24 10:27 1-tumor.csv
+-rwxr--r-- 1 franckp05 franckp05 17833 Dec 24 10:28 Camelyon16.csv
+--- cache files ---
+total 9.4G
+drwxr-xr-x 1 franckp05 franckp05 4.0K Dec 24 10:34 .
+drwxr-xr-x 1 franckp05 franckp05 4.0K Jan  1  2000 ..
+-rwxr--r-- 1 franckp05 franckp05   93 Dec 24 10:28 .gitkeep
+-rwxr--r-- 1 franckp05 franckp05  521 Dec 24 10:28 benchmark_quality.csv
+-rwxr--r-- 1 franckp05 franckp05 1.3K Dec 24 10:28 benchmark_timing.csv
+-rwxr--r-- 1 franckp05 franckp05  156 Dec 24 10:28 best_params_simhash.json
+-rwxr--r-- 1 franckp05 franckp05  12K Dec 24 10:28 calibration_results.csv
+-rwxr--r-- 1 franckp05 franckp05 9.4G Dec 24 10:28 camelyon16_slides_cache.pkl
+-rwxr--r-- 1 franckp05 franckp05  12K Dec 24 10:28 ground_truth_test.npz
+-rwxr--r-- 1 franckp05 franckp05  13K Dec 24 10:28 ground_truth_val.npz
+--- CSV header example ---
+/teamspace/studios/this_studio/dsmil-wsi/datasets/Camelyon16/Camelyon16.csv
+0,label
+--- count CSV ---
+402

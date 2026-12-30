@@ -1,0 +1,215 @@
+=== CAMELYON16 S3 annotations full inventory + download Thu Dec 24 18:49:53 UTC 2026 ===
+--- full recursive list annotations/ ---
+160 /tmp/m5_ann_full.txt
+2022-09-28 09:16:24     281405 CAMELYON16/annotations/test_001.xml
+2022-09-28 09:16:24     586898 CAMELYON16/annotations/test_002.xml
+2022-09-28 09:16:24       8709 CAMELYON16/annotations/test_004.xml
+2022-09-28 09:16:24      14887 CAMELYON16/annotations/test_008.xml
+2022-09-28 09:16:24       2455 CAMELYON16/annotations/test_010.xml
+2022-09-28 09:16:24       7889 CAMELYON16/annotations/test_011.xml
+2022-09-28 09:16:24       2847 CAMELYON16/annotations/test_013.xml
+2022-09-28 09:16:24     725503 CAMELYON16/annotations/test_016.xml
+2022-09-28 09:16:24    3815613 CAMELYON16/annotations/test_021.xml
+2022-09-28 09:16:25     887303 CAMELYON16/annotations/test_026.xml
+2022-09-28 09:16:33      29949 CAMELYON16/annotations/tumor_107.xml
+2022-09-28 09:16:33     253056 CAMELYON16/annotations/tumor_108.xml
+2022-09-28 09:16:33     160112 CAMELYON16/annotations/tumor_109.xml
+2022-09-28 09:16:33     738855 CAMELYON16/annotations/tumor_110.xml
+2022-09-28 09:16:33      27335 CAMELYON16/annotations/tumor_111.xml
+XML_COUNT=160
+--- list images/ (first 5 and count) ---
+399 /tmp/m5_img.txt
+2022-09-28 09:16:56 1255854916 normal_001.tif
+2022-09-28 09:17:06 1570273574 normal_002.tif
+2022-09-28 09:17:38 2160066168 normal_003.tif
+2022-09-28 09:17:51  990100952 normal_004.tif
+2022-09-28 09:17:51 1524383906 normal_005.tif
+--- list masks/ (first 5 and count) ---
+399 /tmp/m5_masks.txt
+2022-09-28 12:27:44    9275170 normal_001_mask.tif
+2022-09-28 12:27:47   12617762 normal_002_mask.tif
+2022-09-28 12:27:49   13739836 normal_003_mask.tif
+2022-09-28 12:27:51    6550348 normal_004_mask.tif
+2022-09-28 12:27:52   13765018 normal_005_mask.tif
+--- list evaluation/ ---
+3 /tmp/m5_eval.txt
+2022-09-28 09:16:56      15770 evaluate.py
+2022-09-28 09:16:56        186 example.csv
+2022-09-28 09:16:56      12182 reference.csv
+--- download XML annotations only ---
+Completed 8.5 KiB/~70.5 MiB (29.4 KiB/s) with ~123 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_004.xml to camelyon16_annotations/test_004.xml
+Completed 8.5 KiB/~72.9 MiB (29.4 KiB/s) with ~127 file(s) remaining (calculating...)Completed 23.0 KiB/~73.0 MiB (74.6 KiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_008.xml to camelyon16_annotations/test_008.xml
+Completed 23.0 KiB/~73.0 MiB (74.6 KiB/s) with ~127 file(s) remaining (calculating...)Completed 30.7 KiB/~73.0 MiB (99.2 KiB/s) with ~127 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_011.xml to camelyon16_annotations/test_011.xml
+Completed 30.7 KiB/~73.0 MiB (99.2 KiB/s) with ~126 file(s) remaining (calculating...)Completed 33.5 KiB/~73.1 MiB (106.1 KiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_013.xml to camelyon16_annotations/test_013.xml
+Completed 33.5 KiB/~73.1 MiB (106.1 KiB/s) with ~127 file(s) remaining (calculating...)Completed 71.2 KiB/~73.2 MiB (222.2 KiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_033.xml to camelyon16_annotations/test_033.xml
+Completed 71.2 KiB/~73.2 MiB (222.2 KiB/s) with ~127 file(s) remaining (calculating...)Completed 73.5 KiB/~73.3 MiB (225.6 KiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_010.xml to camelyon16_annotations/test_010.xml
+Completed 73.5 KiB/~73.3 MiB (225.6 KiB/s) with ~127 file(s) remaining (calculating...)Completed 348.4 KiB/~73.7 MiB (909.7 KiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_001.xml to camelyon16_annotations/test_001.xml
+Completed 348.4 KiB/~73.7 MiB (909.7 KiB/s) with ~127 file(s) remaining (calculating...)Completed 921.5 KiB/~73.8 MiB (2.2 MiB/s) with ~128 file(s) remaining (calculating...)  download: s3://camelyon-dataset/CAMELYON16/annotations/test_002.xml to camelyon16_annotations/test_002.xml
+Completed 921.5 KiB/~73.8 MiB (2.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 1.6 MiB/~73.8 MiB (3.8 MiB/s) with ~128 file(s) remaining (calculating...)  download: s3://camelyon-dataset/CAMELYON16/annotations/test_016.xml to camelyon16_annotations/test_016.xml
+Completed 1.6 MiB/~73.8 MiB (3.8 MiB/s) with ~127 file(s) remaining (calculating...)Completed 2.0 MiB/~74.0 MiB (4.7 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_027.xml to camelyon16_annotations/test_027.xml
+Completed 2.0 MiB/~74.0 MiB (4.7 MiB/s) with ~127 file(s) remaining (calculating...)Completed 2.0 MiB/~74.8 MiB (4.2 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_046.xml to camelyon16_annotations/test_046.xml
+Completed 2.0 MiB/~74.8 MiB (4.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 3.1 MiB/~75.0 MiB (6.2 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_030.xml to camelyon16_annotations/test_030.xml
+Completed 3.1 MiB/~75.0 MiB (6.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 3.2 MiB/~75.1 MiB (6.4 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_029.xml to camelyon16_annotations/test_029.xml
+Completed 3.2 MiB/~75.1 MiB (6.4 MiB/s) with ~127 file(s) remaining (calculating...)Completed 3.3 MiB/~75.1 MiB (6.5 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_048.xml to camelyon16_annotations/test_048.xml
+Completed 3.3 MiB/~75.1 MiB (6.5 MiB/s) with ~127 file(s) remaining (calculating...)Completed 3.4 MiB/~75.1 MiB (6.6 MiB/s) with ~127 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_052.xml to camelyon16_annotations/test_052.xml
+Completed 3.4 MiB/~75.1 MiB (6.6 MiB/s) with ~127 file(s) remaining (calculating...)Completed 3.6 MiB/~75.2 MiB (6.7 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_038.xml to camelyon16_annotations/test_038.xml
+Completed 3.6 MiB/~75.2 MiB (6.7 MiB/s) with ~127 file(s) remaining (calculating...)Completed 3.7 MiB/~75.2 MiB (6.9 MiB/s) with ~127 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_051.xml to camelyon16_annotations/test_051.xml
+Completed 3.7 MiB/~75.6 MiB (6.9 MiB/s) with ~127 file(s) remaining (calculating...)Completed 4.5 MiB/~75.9 MiB (8.4 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_026.xml to camelyon16_annotations/test_026.xml
+Completed 4.5 MiB/~75.9 MiB (8.4 MiB/s) with ~127 file(s) remaining (calculating...)Completed 4.6 MiB/~76.0 MiB (8.4 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_064.xml to camelyon16_annotations/test_064.xml
+Completed 4.6 MiB/~76.0 MiB (8.4 MiB/s) with ~127 file(s) remaining (calculating...)Completed 8.2 MiB/~76.0 MiB (14.6 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_021.xml to camelyon16_annotations/test_021.xml
+Completed 8.2 MiB/~76.0 MiB (14.6 MiB/s) with ~127 file(s) remaining (calculating...)Completed 8.3 MiB/~76.2 MiB (14.6 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_066.xml to camelyon16_annotations/test_066.xml
+Completed 8.3 MiB/~76.2 MiB (14.6 MiB/s) with ~127 file(s) remaining (calculating...)Completed 8.3 MiB/~76.2 MiB (14.0 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_065.xml to camelyon16_annotations/test_065.xml
+Completed 8.3 MiB/~76.2 MiB (14.0 MiB/s) with ~127 file(s) remaining (calculating...)Completed 8.3 MiB/~76.4 MiB (13.3 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_074.xml to camelyon16_annotations/test_074.xml
+Completed 8.3 MiB/~76.4 MiB (13.3 MiB/s) with ~127 file(s) remaining (calculating...)Completed 8.5 MiB/~77.0 MiB (13.2 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_069.xml to camelyon16_annotations/test_069.xml
+Completed 8.5 MiB/~77.0 MiB (13.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 8.5 MiB/~77.0 MiB (13.0 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_068.xml to camelyon16_annotations/test_068.xml
+Completed 8.5 MiB/~77.0 MiB (13.0 MiB/s) with ~127 file(s) remaining (calculating...)Completed 9.4 MiB/~77.2 MiB (14.1 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_061.xml to camelyon16_annotations/test_061.xml
+Completed 9.4 MiB/~77.2 MiB (14.1 MiB/s) with ~127 file(s) remaining (calculating...)Completed 9.5 MiB/~77.6 MiB (14.2 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_075.xml to camelyon16_annotations/test_075.xml
+Completed 9.5 MiB/~77.6 MiB (14.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 10.0 MiB/~78.1 MiB (14.8 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_071.xml to camelyon16_annotations/test_071.xml
+Completed 10.0 MiB/~78.1 MiB (14.8 MiB/s) with ~127 file(s) remaining (calculating...)Completed 10.1 MiB/~78.1 MiB (14.8 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_079.xml to camelyon16_annotations/test_079.xml
+Completed 10.1 MiB/~78.1 MiB (14.8 MiB/s) with ~127 file(s) remaining (calculating...)Completed 10.7 MiB/~78.4 MiB (15.2 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_073.xml to camelyon16_annotations/test_073.xml
+Completed 10.7 MiB/~78.4 MiB (15.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 10.8 MiB/~78.4 MiB (15.3 MiB/s) with ~127 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_084.xml to camelyon16_annotations/test_084.xml
+Completed 10.8 MiB/~78.5 MiB (15.3 MiB/s) with ~127 file(s) remaining (calculating...)Completed 10.8 MiB/~79.2 MiB (15.2 MiB/s) with ~128 file(s) remaining (calculating...)download: s3://camelyon-dataset/CAMELYON16/annotations/test_092.xml to camelyon16_annotations/test_092.xml
+Completed 10.8 MiB/~79.2 MiB (15.2 MiB/s) with ~127 file(s) remaining (calculating...)Completed 10.8 MiB/79.2 MiB (14.6 MiB/s) with 128 file(s) remaining                   download: s3://camelyon-dataset/CAMELYON16/annotations/test_097.xml to camelyon16_annotations/test_097.xml
+Completed 10.8 MiB/79.2 MiB (14.6 MiB/s) with 127 file(s) remainingCompleted 10.8 MiB/79.2 MiB (14.6 MiB/s) with 127 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_099.xml to camelyon16_annotations/test_099.xml
+Completed 10.8 MiB/79.2 MiB (14.6 MiB/s) with 126 file(s) remainingCompleted 11.2 MiB/79.2 MiB (14.4 MiB/s) with 126 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_094.xml to camelyon16_annotations/test_094.xml
+Completed 11.2 MiB/79.2 MiB (14.4 MiB/s) with 125 file(s) remainingCompleted 11.3 MiB/79.2 MiB (14.4 MiB/s) with 125 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_104.xml to camelyon16_annotations/test_104.xml
+Completed 11.3 MiB/79.2 MiB (14.4 MiB/s) with 124 file(s) remainingCompleted 11.3 MiB/79.2 MiB (14.4 MiB/s) with 124 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_108.xml to camelyon16_annotations/test_108.xml
+Completed 11.3 MiB/79.2 MiB (14.4 MiB/s) with 123 file(s) remainingCompleted 11.5 MiB/79.2 MiB (14.6 MiB/s) with 123 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_082.xml to camelyon16_annotations/test_082.xml
+Completed 11.5 MiB/79.2 MiB (14.6 MiB/s) with 122 file(s) remainingCompleted 11.5 MiB/79.2 MiB (14.6 MiB/s) with 122 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_110.xml to camelyon16_annotations/test_110.xml
+Completed 11.5 MiB/79.2 MiB (14.6 MiB/s) with 121 file(s) remainingCompleted 15.3 MiB/79.2 MiB (19.0 MiB/s) with 121 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_040.xml to camelyon16_annotations/test_040.xml
+Completed 15.3 MiB/79.2 MiB (19.0 MiB/s) with 120 file(s) remainingCompleted 15.5 MiB/79.2 MiB (19.0 MiB/s) with 120 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_102.xml to camelyon16_annotations/test_102.xml
+Completed 15.5 MiB/79.2 MiB (19.0 MiB/s) with 119 file(s) remainingCompleted 16.1 MiB/79.2 MiB (19.1 MiB/s) with 119 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_105.xml to camelyon16_annotations/test_105.xml
+Completed 16.1 MiB/79.2 MiB (19.1 MiB/s) with 118 file(s) remainingCompleted 16.1 MiB/79.2 MiB (18.9 MiB/s) with 118 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_117.xml to camelyon16_annotations/test_117.xml
+Completed 16.1 MiB/79.2 MiB (18.9 MiB/s) with 117 file(s) remainingCompleted 16.1 MiB/79.2 MiB (18.9 MiB/s) with 117 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_122.xml to camelyon16_annotations/test_122.xml
+Completed 16.1 MiB/79.2 MiB (18.9 MiB/s) with 116 file(s) remainingCompleted 16.1 MiB/79.2 MiB (18.5 MiB/s) with 116 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_116.xml to camelyon16_annotations/test_116.xml
+Completed 16.1 MiB/79.2 MiB (18.5 MiB/s) with 115 file(s) remainingCompleted 16.3 MiB/79.2 MiB (18.6 MiB/s) with 115 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_001.xml to camelyon16_annotations/tumor_001.xml
+Completed 16.3 MiB/79.2 MiB (18.6 MiB/s) with 114 file(s) remainingCompleted 16.3 MiB/79.2 MiB (18.4 MiB/s) with 114 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_002.xml to camelyon16_annotations/tumor_002.xml
+Completed 16.3 MiB/79.2 MiB (18.4 MiB/s) with 113 file(s) remainingCompleted 16.7 MiB/79.2 MiB (18.7 MiB/s) with 113 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_114.xml to camelyon16_annotations/test_114.xml
+Completed 16.7 MiB/79.2 MiB (18.7 MiB/s) with 112 file(s) remainingCompleted 18.9 MiB/79.2 MiB (21.1 MiB/s) with 112 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_090.xml to camelyon16_annotations/test_090.xml
+Completed 18.9 MiB/79.2 MiB (21.1 MiB/s) with 111 file(s) remainingCompleted 19.3 MiB/79.2 MiB (21.4 MiB/s) with 111 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_121.xml to camelyon16_annotations/test_121.xml
+Completed 19.3 MiB/79.2 MiB (21.4 MiB/s) with 110 file(s) remainingCompleted 19.4 MiB/79.2 MiB (20.4 MiB/s) with 110 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_005.xml to camelyon16_annotations/tumor_005.xml
+Completed 19.4 MiB/79.2 MiB (20.4 MiB/s) with 109 file(s) remainingCompleted 19.6 MiB/79.2 MiB (20.6 MiB/s) with 109 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_006.xml to camelyon16_annotations/tumor_006.xml
+Completed 19.6 MiB/79.2 MiB (20.6 MiB/s) with 108 file(s) remainingCompleted 19.9 MiB/79.2 MiB (20.7 MiB/s) with 108 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_003.xml to camelyon16_annotations/tumor_003.xml
+Completed 19.9 MiB/79.2 MiB (20.7 MiB/s) with 107 file(s) remainingCompleted 21.0 MiB/79.2 MiB (21.0 MiB/s) with 107 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/test_113.xml to camelyon16_annotations/test_113.xml
+Completed 21.0 MiB/79.2 MiB (21.0 MiB/s) with 106 file(s) remainingCompleted 21.3 MiB/79.2 MiB (21.2 MiB/s) with 106 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_007.xml to camelyon16_annotations/tumor_007.xml
+Completed 21.3 MiB/79.2 MiB (21.2 MiB/s) with 105 file(s) remainingCompleted 21.4 MiB/79.2 MiB (21.3 MiB/s) with 105 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_008.xml to camelyon16_annotations/tumor_008.xml
+Completed 21.4 MiB/79.2 MiB (21.3 MiB/s) with 104 file(s) remainingCompleted 22.0 MiB/79.2 MiB (21.8 MiB/s) with 104 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_009.xml to camelyon16_annotations/tumor_009.xml
+Completed 22.0 MiB/79.2 MiB (21.8 MiB/s) with 103 file(s) remainingCompleted 22.5 MiB/79.2 MiB (22.2 MiB/s) with 103 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_004.xml to camelyon16_annotations/tumor_004.xml
+Completed 22.5 MiB/79.2 MiB (22.2 MiB/s) with 102 file(s) remainingCompleted 22.5 MiB/79.2 MiB (22.3 MiB/s) with 102 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_010.xml to camelyon16_annotations/tumor_010.xml
+Completed 22.5 MiB/79.2 MiB (22.3 MiB/s) with 101 file(s) remainingCompleted 22.6 MiB/79.2 MiB (21.7 MiB/s) with 101 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_012.xml to camelyon16_annotations/tumor_012.xml
+Completed 22.6 MiB/79.2 MiB (21.7 MiB/s) with 100 file(s) remainingCompleted 22.7 MiB/79.2 MiB (21.9 MiB/s) with 100 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_013.xml to camelyon16_annotations/tumor_013.xml
+Completed 22.7 MiB/79.2 MiB (21.9 MiB/s) with 99 file(s) remainingCompleted 24.8 MiB/79.2 MiB (22.6 MiB/s) with 99 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_011.xml to camelyon16_annotations/tumor_011.xml
+Completed 24.8 MiB/79.2 MiB (22.6 MiB/s) with 98 file(s) remainingCompleted 24.8 MiB/79.2 MiB (22.6 MiB/s) with 98 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_017.xml to camelyon16_annotations/tumor_017.xml
+Completed 24.8 MiB/79.2 MiB (22.6 MiB/s) with 97 file(s) remainingCompleted 25.3 MiB/79.2 MiB (22.5 MiB/s) with 97 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_015.xml to camelyon16_annotations/tumor_015.xml
+Completed 25.3 MiB/79.2 MiB (22.5 MiB/s) with 96 file(s) remainingCompleted 25.4 MiB/79.2 MiB (22.6 MiB/s) with 96 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_019.xml to camelyon16_annotations/tumor_019.xml
+Completed 25.4 MiB/79.2 MiB (22.6 MiB/s) with 95 file(s) remainingCompleted 25.5 MiB/79.2 MiB (22.7 MiB/s) with 95 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_023.xml to camelyon16_annotations/tumor_023.xml
+Completed 25.5 MiB/79.2 MiB (22.7 MiB/s) with 94 file(s) remainingCompleted 26.4 MiB/79.2 MiB (23.3 MiB/s) with 94 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_014.xml to camelyon16_annotations/tumor_014.xml
+Completed 26.4 MiB/79.2 MiB (23.3 MiB/s) with 93 file(s) remainingCompleted 27.9 MiB/79.2 MiB (24.6 MiB/s) with 93 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_018.xml to camelyon16_annotations/tumor_018.xml
+Completed 27.9 MiB/79.2 MiB (24.6 MiB/s) with 92 file(s) remainingCompleted 28.5 MiB/79.2 MiB (24.3 MiB/s) with 92 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_025.xml to camelyon16_annotations/tumor_025.xml
+Completed 28.5 MiB/79.2 MiB (24.3 MiB/s) with 91 file(s) remainingCompleted 28.6 MiB/79.2 MiB (24.3 MiB/s) with 91 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_024.xml to camelyon16_annotations/tumor_024.xml
+Completed 28.6 MiB/79.2 MiB (24.3 MiB/s) with 90 file(s) remainingCompleted 28.7 MiB/79.2 MiB (24.0 MiB/s) with 90 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_022.xml to camelyon16_annotations/tumor_022.xml
+Completed 28.7 MiB/79.2 MiB (24.0 MiB/s) with 89 file(s) remainingCompleted 28.8 MiB/79.2 MiB (23.7 MiB/s) with 89 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_084.xml to camelyon16_annotations/tumor_084.xml
+Completed 28.8 MiB/79.2 MiB (23.7 MiB/s) with 88 file(s) remainingCompleted 28.8 MiB/79.2 MiB (23.6 MiB/s) with 88 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_081.xml to camelyon16_annotations/tumor_081.xml
+Completed 28.8 MiB/79.2 MiB (23.6 MiB/s) with 87 file(s) remainingCompleted 30.6 MiB/79.2 MiB (25.0 MiB/s) with 87 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_021.xml to camelyon16_annotations/tumor_021.xml
+Completed 30.6 MiB/79.2 MiB (25.0 MiB/s) with 86 file(s) remainingCompleted 30.7 MiB/79.2 MiB (24.6 MiB/s) with 86 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_082.xml to camelyon16_annotations/tumor_082.xml
+Completed 30.7 MiB/79.2 MiB (24.6 MiB/s) with 85 file(s) remainingCompleted 30.7 MiB/79.2 MiB (24.7 MiB/s) with 85 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_080.xml to camelyon16_annotations/tumor_080.xml
+Completed 30.7 MiB/79.2 MiB (24.7 MiB/s) with 84 file(s) remainingCompleted 30.8 MiB/79.2 MiB (24.5 MiB/s) with 84 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_083.xml to camelyon16_annotations/tumor_083.xml
+Completed 30.8 MiB/79.2 MiB (24.5 MiB/s) with 83 file(s) remainingCompleted 32.3 MiB/79.2 MiB (25.5 MiB/s) with 83 file(s) remainingCompleted 32.4 MiB/79.2 MiB (25.5 MiB/s) with 83 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_079.xml to camelyon16_annotations/tumor_079.xml
+Completed 32.4 MiB/79.2 MiB (25.5 MiB/s) with 82 file(s) remainingCompleted 32.4 MiB/79.2 MiB (24.7 MiB/s) with 82 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_020.xml to camelyon16_annotations/tumor_020.xml
+Completed 32.4 MiB/79.2 MiB (24.7 MiB/s) with 81 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_073.xml to camelyon16_annotations/tumor_073.xml
+Completed 32.4 MiB/79.2 MiB (24.7 MiB/s) with 80 file(s) remainingCompleted 32.4 MiB/79.2 MiB (24.5 MiB/s) with 80 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_077.xml to camelyon16_annotations/tumor_077.xml
+Completed 32.4 MiB/79.2 MiB (24.5 MiB/s) with 79 file(s) remainingCompleted 32.4 MiB/79.2 MiB (24.2 MiB/s) with 79 file(s) remainingCompleted 32.8 MiB/79.2 MiB (24.4 MiB/s) with 79 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_074.xml to camelyon16_annotations/tumor_074.xml
+Completed 32.8 MiB/79.2 MiB (24.4 MiB/s) with 78 file(s) remainingCompleted 33.3 MiB/79.2 MiB (24.4 MiB/s) with 78 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_076.xml to camelyon16_annotations/tumor_076.xml
+Completed 33.3 MiB/79.2 MiB (24.4 MiB/s) with 77 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_075.xml to camelyon16_annotations/tumor_075.xml
+Completed 33.3 MiB/79.2 MiB (24.4 MiB/s) with 76 file(s) remainingCompleted 33.4 MiB/79.2 MiB (24.4 MiB/s) with 76 file(s) remainingCompleted 34.1 MiB/79.2 MiB (24.9 MiB/s) with 76 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_016.xml to camelyon16_annotations/tumor_016.xml
+Completed 34.1 MiB/79.2 MiB (24.9 MiB/s) with 75 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_072.xml to camelyon16_annotations/tumor_072.xml
+Completed 34.1 MiB/79.2 MiB (24.9 MiB/s) with 74 file(s) remainingCompleted 35.6 MiB/79.2 MiB (26.0 MiB/s) with 74 file(s) remainingCompleted 35.7 MiB/79.2 MiB (25.9 MiB/s) with 74 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_026.xml to camelyon16_annotations/tumor_026.xml
+Completed 35.7 MiB/79.2 MiB (25.9 MiB/s) with 73 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_070.xml to camelyon16_annotations/tumor_070.xml
+Completed 35.7 MiB/79.2 MiB (25.9 MiB/s) with 72 file(s) remainingCompleted 37.2 MiB/79.2 MiB (26.9 MiB/s) with 72 file(s) remainingCompleted 37.4 MiB/79.2 MiB (26.8 MiB/s) with 72 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_078.xml to camelyon16_annotations/tumor_078.xml
+Completed 37.4 MiB/79.2 MiB (26.8 MiB/s) with 71 file(s) remainingCompleted 37.4 MiB/79.2 MiB (26.6 MiB/s) with 71 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_071.xml to camelyon16_annotations/tumor_071.xml
+Completed 37.4 MiB/79.2 MiB (26.6 MiB/s) with 70 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_067.xml to camelyon16_annotations/tumor_067.xml
+Completed 37.4 MiB/79.2 MiB (26.6 MiB/s) with 69 file(s) remainingCompleted 37.6 MiB/79.2 MiB (25.7 MiB/s) with 69 file(s) remainingCompleted 37.7 MiB/79.2 MiB (25.7 MiB/s) with 69 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_065.xml to camelyon16_annotations/tumor_065.xml
+Completed 37.7 MiB/79.2 MiB (25.7 MiB/s) with 68 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_060.xml to camelyon16_annotations/tumor_060.xml
+Completed 37.7 MiB/79.2 MiB (25.7 MiB/s) with 67 file(s) remainingCompleted 37.8 MiB/79.2 MiB (25.8 MiB/s) with 67 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_069.xml to camelyon16_annotations/tumor_069.xml
+Completed 37.8 MiB/79.2 MiB (25.8 MiB/s) with 66 file(s) remainingCompleted 37.9 MiB/79.2 MiB (25.8 MiB/s) with 66 file(s) remainingCompleted 38.0 MiB/79.2 MiB (25.2 MiB/s) with 66 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_066.xml to camelyon16_annotations/tumor_066.xml
+Completed 38.0 MiB/79.2 MiB (25.2 MiB/s) with 65 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_063.xml to camelyon16_annotations/tumor_063.xml
+Completed 38.0 MiB/79.2 MiB (25.2 MiB/s) with 64 file(s) remainingCompleted 38.3 MiB/79.2 MiB (25.3 MiB/s) with 64 file(s) remainingCompleted 40.8 MiB/79.2 MiB (26.9 MiB/s) with 64 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_062.xml to camelyon16_annotations/tumor_062.xml
+Completed 40.8 MiB/79.2 MiB (26.9 MiB/s) with 63 file(s) remainingCompleted 40.8 MiB/79.2 MiB (26.9 MiB/s) with 63 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_061.xml to camelyon16_annotations/tumor_061.xml
+Completed 40.8 MiB/79.2 MiB (26.9 MiB/s) with 62 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_059.xml to camelyon16_annotations/tumor_059.xml
+Completed 40.8 MiB/79.2 MiB (26.9 MiB/s) with 61 file(s) remainingCompleted 42.5 MiB/79.2 MiB (27.6 MiB/s) with 61 file(s) remainingCompleted 42.8 MiB/79.2 MiB (27.3 MiB/s) with 61 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_068.xml to camelyon16_annotations/tumor_068.xml
+Completed 42.8 MiB/79.2 MiB (27.3 MiB/s) with 60 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_057.xml to camelyon16_annotations/tumor_057.xml
+Completed 42.8 MiB/79.2 MiB (27.3 MiB/s) with 59 file(s) remainingCompleted 44.2 MiB/79.2 MiB (28.1 MiB/s) with 59 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_064.xml to camelyon16_annotations/tumor_064.xml
+Completed 44.2 MiB/79.2 MiB (28.1 MiB/s) with 58 file(s) remainingCompleted 45.1 MiB/79.2 MiB (28.5 MiB/s) with 58 file(s) remainingCompleted 46.1 MiB/79.2 MiB (28.7 MiB/s) with 58 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_058.xml to camelyon16_annotations/tumor_058.xml
+Completed 46.1 MiB/79.2 MiB (28.7 MiB/s) with 57 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_056.xml to camelyon16_annotations/tumor_056.xml
+Completed 46.1 MiB/79.2 MiB (28.7 MiB/s) with 56 file(s) remainingCompleted 46.1 MiB/79.2 MiB (28.6 MiB/s) with 56 file(s) remainingCompleted 47.1 MiB/79.2 MiB (28.8 MiB/s) with 56 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_053.xml to camelyon16_annotations/tumor_053.xml
+Completed 47.1 MiB/79.2 MiB (28.8 MiB/s) with 55 file(s) remainingCompleted 47.3 MiB/79.2 MiB (28.8 MiB/s) with 55 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_051.xml to camelyon16_annotations/tumor_051.xml
+Completed 47.3 MiB/79.2 MiB (28.8 MiB/s) with 54 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_050.xml to camelyon16_annotations/tumor_050.xml
+Completed 47.3 MiB/79.2 MiB (28.8 MiB/s) with 53 file(s) remainingCompleted 47.4 MiB/79.2 MiB (28.8 MiB/s) with 53 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_048.xml to camelyon16_annotations/tumor_048.xml
+Completed 47.4 MiB/79.2 MiB (28.8 MiB/s) with 52 file(s) remainingCompleted 48.2 MiB/79.2 MiB (29.2 MiB/s) with 52 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_054.xml to camelyon16_annotations/tumor_054.xml
+Completed 48.2 MiB/79.2 MiB (29.2 MiB/s) with 51 file(s) remainingCompleted 48.3 MiB/79.2 MiB (29.1 MiB/s) with 51 file(s) remainingCompleted 48.9 MiB/79.2 MiB (29.4 MiB/s) with 51 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_052.xml to camelyon16_annotations/tumor_052.xml
+Completed 48.9 MiB/79.2 MiB (29.4 MiB/s) with 50 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_049.xml to camelyon16_annotations/tumor_049.xml
+Completed 48.9 MiB/79.2 MiB (29.4 MiB/s) with 49 file(s) remainingCompleted 48.9 MiB/79.2 MiB (28.6 MiB/s) with 49 file(s) remainingCompleted 50.3 MiB/79.2 MiB (28.7 MiB/s) with 49 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_043.xml to camelyon16_annotations/tumor_043.xml
+Completed 50.3 MiB/79.2 MiB (28.7 MiB/s) with 48 file(s) remainingCompleted 50.4 MiB/79.2 MiB (28.7 MiB/s) with 48 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_044.xml to camelyon16_annotations/tumor_044.xml
+Completed 50.4 MiB/79.2 MiB (28.7 MiB/s) with 47 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_041.xml to camelyon16_annotations/tumor_041.xml
+Completed 50.4 MiB/79.2 MiB (28.7 MiB/s) with 46 file(s) remainingCompleted 54.3 MiB/79.2 MiB (30.9 MiB/s) with 46 file(s) remainingCompleted 55.9 MiB/79.2 MiB (31.7 MiB/s) with 46 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_047.xml to camelyon16_annotations/tumor_047.xml
+Completed 55.9 MiB/79.2 MiB (31.7 MiB/s) with 45 file(s) remainingCompleted 56.0 MiB/79.2 MiB (31.7 MiB/s) with 45 file(s) remainingCompleted 56.4 MiB/79.2 MiB (31.5 MiB/s) with 45 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_046.xml to camelyon16_annotations/tumor_046.xml
+Completed 56.4 MiB/79.2 MiB (31.5 MiB/s) with 44 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_042.xml to camelyon16_annotations/tumor_042.xml
+Completed 56.4 MiB/79.2 MiB (31.5 MiB/s) with 43 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_040.xml to camelyon16_annotations/tumor_040.xml
+Completed 56.4 MiB/79.2 MiB (31.5 MiB/s) with 42 file(s) remainingCompleted 59.0 MiB/79.2 MiB (32.6 MiB/s) with 42 file(s) remainingCompleted 61.0 MiB/79.2 MiB (33.4 MiB/s) with 42 file(s) remainingCompleted 61.1 MiB/79.2 MiB (33.4 MiB/s) with 42 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_055.xml to camelyon16_annotations/tumor_055.xml
+Completed 61.1 MiB/79.2 MiB (33.4 MiB/s) with 41 file(s) remainingCompleted 61.2 MiB/79.2 MiB (33.3 MiB/s) with 41 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_039.xml to camelyon16_annotations/tumor_039.xml
+Completed 61.2 MiB/79.2 MiB (33.3 MiB/s) with 40 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_035.xml to camelyon16_annotations/tumor_035.xml
+Completed 61.2 MiB/79.2 MiB (33.3 MiB/s) with 39 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_045.xml to camelyon16_annotations/tumor_045.xml
+Completed 61.2 MiB/79.2 MiB (33.3 MiB/s) with 38 file(s) remainingCompleted 62.4 MiB/79.2 MiB (33.2 MiB/s) with 38 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_038.xml to camelyon16_annotations/tumor_038.xml
+Completed 62.4 MiB/79.2 MiB (33.2 MiB/s) with 37 file(s) remainingCompleted 63.4 MiB/79.2 MiB (33.6 MiB/s) with 37 file(s) remainingCompleted 64.6 MiB/79.2 MiB (34.1 MiB/s) with 37 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_033.xml to camelyon16_annotations/tumor_033.xml
+Completed 64.6 MiB/79.2 MiB (34.1 MiB/s) with 36 file(s) remainingCompleted 64.7 MiB/79.2 MiB (34.0 MiB/s) with 36 file(s) remainingCompleted 66.9 MiB/79.2 MiB (35.0 MiB/s) with 36 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_037.xml to camelyon16_annotations/tumor_037.xml
+Completed 66.9 MiB/79.2 MiB (35.0 MiB/s) with 35 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_032.xml to camelyon16_annotations/tumor_032.xml
+Completed 66.9 MiB/79.2 MiB (35.0 MiB/s) with 34 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_034.xml to camelyon16_annotations/tumor_034.xml
+Completed 66.9 MiB/79.2 MiB (35.0 MiB/s) with 33 file(s) remainingCompleted 69.2 MiB/79.2 MiB (36.1 MiB/s) with 33 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_036.xml to camelyon16_annotations/tumor_036.xml
+Completed 69.2 MiB/79.2 MiB (36.1 MiB/s) with 32 file(s) remainingCompleted 69.2 MiB/79.2 MiB (35.9 MiB/s) with 32 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_030.xml to camelyon16_annotations/tumor_030.xml
+Completed 69.2 MiB/79.2 MiB (35.9 MiB/s) with 31 file(s) remainingCompleted 69.4 MiB/79.2 MiB (35.5 MiB/s) with 31 file(s) remainingCompleted 69.4 MiB/79.2 MiB (35.4 MiB/s) with 31 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_028.xml to camelyon16_annotations/tumor_028.xml
+Completed 69.4 MiB/79.2 MiB (35.4 MiB/s) with 30 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_087.xml to camelyon16_annotations/tumor_087.xml
+Completed 69.4 MiB/79.2 MiB (35.4 MiB/s) with 29 file(s) remainingCompleted 69.4 MiB/79.2 MiB (35.2 MiB/s) with 29 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_086.xml to camelyon16_annotations/tumor_086.xml
+Completed 69.4 MiB/79.2 MiB (35.2 MiB/s) with 28 file(s) remainingCompleted 69.5 MiB/79.2 MiB (35.2 MiB/s) with 28 file(s) remainingCompleted 72.6 MiB/79.2 MiB (36.8 MiB/s) with 28 file(s) remainingCompleted 73.4 MiB/79.2 MiB (36.9 MiB/s) with 28 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_031.xml to camelyon16_annotations/tumor_031.xml
+Completed 73.4 MiB/79.2 MiB (36.9 MiB/s) with 27 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_027.xml to camelyon16_annotations/tumor_027.xml
+Completed 73.4 MiB/79.2 MiB (36.9 MiB/s) with 26 file(s) remainingCompleted 73.8 MiB/79.2 MiB (37.0 MiB/s) with 26 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_029.xml to camelyon16_annotations/tumor_029.xml
+Completed 73.8 MiB/79.2 MiB (37.0 MiB/s) with 25 file(s) remainingCompleted 73.8 MiB/79.2 MiB (36.5 MiB/s) with 25 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_085.xml to camelyon16_annotations/tumor_085.xml
+Completed 73.8 MiB/79.2 MiB (36.5 MiB/s) with 24 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_093.xml to camelyon16_annotations/tumor_093.xml
+Completed 73.8 MiB/79.2 MiB (36.5 MiB/s) with 23 file(s) remainingCompleted 73.8 MiB/79.2 MiB (36.3 MiB/s) with 23 file(s) remainingCompleted 74.1 MiB/79.2 MiB (36.4 MiB/s) with 23 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_088.xml to camelyon16_annotations/tumor_088.xml
+Completed 74.1 MiB/79.2 MiB (36.4 MiB/s) with 22 file(s) remainingCompleted 74.3 MiB/79.2 MiB (36.5 MiB/s) with 22 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_094.xml to camelyon16_annotations/tumor_094.xml
+Completed 74.3 MiB/79.2 MiB (36.5 MiB/s) with 21 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_090.xml to camelyon16_annotations/tumor_090.xml
+Completed 74.3 MiB/79.2 MiB (36.5 MiB/s) with 20 file(s) remainingCompleted 75.0 MiB/79.2 MiB (36.7 MiB/s) with 20 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_089.xml to camelyon16_annotations/tumor_089.xml
+Completed 75.0 MiB/79.2 MiB (36.7 MiB/s) with 19 file(s) remainingCompleted 75.1 MiB/79.2 MiB (36.2 MiB/s) with 19 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_091.xml to camelyon16_annotations/tumor_091.xml
+Completed 75.1 MiB/79.2 MiB (36.2 MiB/s) with 18 file(s) remainingCompleted 75.1 MiB/79.2 MiB (36.1 MiB/s) with 18 file(s) remainingCompleted 75.2 MiB/79.2 MiB (36.2 MiB/s) with 18 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_098.xml to camelyon16_annotations/tumor_098.xml
+Completed 75.2 MiB/79.2 MiB (36.2 MiB/s) with 17 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_092.xml to camelyon16_annotations/tumor_092.xml
+Completed 75.2 MiB/79.2 MiB (36.2 MiB/s) with 16 file(s) remainingCompleted 75.6 MiB/79.2 MiB (35.8 MiB/s) with 16 file(s) remainingCompleted 75.7 MiB/79.2 MiB (35.8 MiB/s) with 16 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_095.xml to camelyon16_annotations/tumor_095.xml
+Completed 75.7 MiB/79.2 MiB (35.8 MiB/s) with 15 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_097.xml to camelyon16_annotations/tumor_097.xml
+Completed 75.7 MiB/79.2 MiB (35.8 MiB/s) with 14 file(s) remainingCompleted 75.9 MiB/79.2 MiB (35.8 MiB/s) with 14 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_099.xml to camelyon16_annotations/tumor_099.xml
+Completed 75.9 MiB/79.2 MiB (35.8 MiB/s) with 13 file(s) remainingCompleted 76.2 MiB/79.2 MiB (35.9 MiB/s) with 13 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_096.xml to camelyon16_annotations/tumor_096.xml
+Completed 76.2 MiB/79.2 MiB (35.9 MiB/s) with 12 file(s) remainingCompleted 76.2 MiB/79.2 MiB (35.6 MiB/s) with 12 file(s) remainingCompleted 76.3 MiB/79.2 MiB (35.6 MiB/s) with 12 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_100.xml to camelyon16_annotations/tumor_100.xml
+Completed 76.3 MiB/79.2 MiB (35.6 MiB/s) with 11 file(s) remainingCompleted 76.4 MiB/79.2 MiB (35.6 MiB/s) with 11 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_103.xml to camelyon16_annotations/tumor_103.xml
+Completed 76.4 MiB/79.2 MiB (35.6 MiB/s) with 10 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_101.xml to camelyon16_annotations/tumor_101.xml
+Completed 76.4 MiB/79.2 MiB (35.6 MiB/s) with 9 file(s) remainingCompleted 77.0 MiB/79.2 MiB (35.7 MiB/s) with 9 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_102.xml to camelyon16_annotations/tumor_102.xml
+Completed 77.0 MiB/79.2 MiB (35.7 MiB/s) with 8 file(s) remainingCompleted 77.2 MiB/79.2 MiB (35.2 MiB/s) with 8 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_104.xml to camelyon16_annotations/tumor_104.xml
+Completed 77.2 MiB/79.2 MiB (35.2 MiB/s) with 7 file(s) remainingCompleted 77.2 MiB/79.2 MiB (35.0 MiB/s) with 7 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_107.xml to camelyon16_annotations/tumor_107.xml
+Completed 77.2 MiB/79.2 MiB (35.0 MiB/s) with 6 file(s) remainingCompleted 77.2 MiB/79.2 MiB (34.7 MiB/s) with 6 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_111.xml to camelyon16_annotations/tumor_111.xml
+Completed 77.2 MiB/79.2 MiB (34.7 MiB/s) with 5 file(s) remainingCompleted 77.5 MiB/79.2 MiB (34.8 MiB/s) with 5 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_108.xml to camelyon16_annotations/tumor_108.xml
+Completed 77.5 MiB/79.2 MiB (34.8 MiB/s) with 4 file(s) remainingCompleted 77.6 MiB/79.2 MiB (34.8 MiB/s) with 4 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_109.xml to camelyon16_annotations/tumor_109.xml
+Completed 77.6 MiB/79.2 MiB (34.8 MiB/s) with 3 file(s) remainingCompleted 78.0 MiB/79.2 MiB (34.9 MiB/s) with 3 file(s) remainingCompleted 78.5 MiB/79.2 MiB (35.1 MiB/s) with 3 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_105.xml to camelyon16_annotations/tumor_105.xml
+Completed 78.5 MiB/79.2 MiB (35.1 MiB/s) with 2 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_106.xml to camelyon16_annotations/tumor_106.xml
+Completed 78.5 MiB/79.2 MiB (35.1 MiB/s) with 1 file(s) remainingCompleted 79.2 MiB/79.2 MiB (35.3 MiB/s) with 1 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/annotations/tumor_110.xml to camelyon16_annotations/tumor_110.xml
+--- local counts ---
+160
+80M	camelyon16_annotations
+test_001.xml
+test_002.xml
+test_004.xml
+test_008.xml
+test_010.xml
+test_011.xml
+test_013.xml
+test_016.xml
+test_021.xml
+test_026.xml
+--- fetch README/license (small text) ---
+Completed 3.6 KiB/3.6 KiB (24.4 KiB/s) with 1 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/README.md to camelyon16_annotations/README_BUCKET.md
+Completed 7.1 KiB/7.1 KiB (39.5 KiB/s) with 1 file(s) remainingdownload: s3://camelyon-dataset/CAMELYON16/license.txt to camelyon16_annotations/LICENSE_BUCKET.txt

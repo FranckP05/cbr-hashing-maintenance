@@ -1,0 +1,19 @@
+Split validation OK: 14 slides, all exhaustive, roles match paper split
+{'base': 4, 'stream': 2, 'val': 2, 'test': 6}
+[base  ] test_114   dims=110592x96768 grid=216x246 avail pos=8217 neg=13894 partial=903 bg=30122 sampled=(120,120) xml IoU=0.998 t=13.6s
+[base  ] test_073   dims=159744x86016 grid=192x356 avail pos=3461 neg=18176 partial=599 bg=46116 sampled=(120,120) xml IoU=0.997 t=15.9s
+[base  ] tumor_058  dims=97792x221184 grid=493x218 avail pos=1753 neg=5441 partial=186 bg=100094 sampled=(120,120) xml IoU=0.998 t=14.6s
+[base  ] test_026   dims=98304x103936 grid=232x219 avail pos=1357 neg=25499 partial=716 bg=23236 sampled=(120,120) xml IoU=0.987 t=16.6s
+[stream] tumor_078  dims=94208x111104 grid=248x210 avail pos=4882 neg=17054 partial=1282 bg=28862 sampled=(120,120) xml IoU=0.994 t=13.0s
+[stream] test_040   dims=97792x221696 grid=494x218 avail pos=1878 neg=5374 partial=456 bg=99984 sampled=(120,120) xml IoU=0.994 t=13.0s
+[val   ] test_016   dims=110592x93184 grid=208x246 avail pos=3390 neg=26224 partial=548 bg=21006 sampled=(120,120) xml IoU=0.997 t=13.0s
+[val   ] tumor_031  dims=97792x221184 grid=493x218 avail pos=624 neg=3797 partial=429 bg=102624 sampled=(120,120) xml IoU=0.986 t=12.5s
+[test  ] tumor_064  dims=97792x220672 grid=492x218 avail pos=663 neg=14245 partial=263 bg=92085 sampled=(120,120) xml IoU=0.992 t=14.0s
+[test  ] tumor_011  dims=97792x221184 grid=493x218 avail pos=1022 neg=17112 partial=337 bg=89003 sampled=(120,120) xml IoU=0.994 t=14.2s
+[test  ] test_027   dims=97792x221184 grid=493x218 avail pos=222 neg=10656 partial=50 bg=96546 sampled=(120,120) xml IoU=0.996 t=13.5s
+[test  ] test_002   dims=97792x221184 grid=493x218 avail pos=180 neg=16473 partial=90 bg=90731 sampled=(120,120) xml IoU=0.990 t=14.6s
+[test  ] test_108   dims=97792x221184 grid=493x218 avail pos=53 neg=9317 partial=29 bg=98075 sampled=(53,120) xml IoU=0.990 t=13.1s
+[test  ] tumor_102  dims=217088x103936 grid=232x484 avail pos=1610 neg=43601 partial=633 bg=66444 sampled=(120,120) xml IoU=0.992 t=26.3s
+Saved /teamspace/studios/this_studio/rev_experiments/m5_lesion_work/m5_lesion_patch_manifest.csv rows=3293 cols=['role', 'paper_split', 'slide_id', 'slide_label', 'patch_id', 'patch_row', 'patch_col', 'x_level0', 'y_level0', 'patch_size_level0', 'read_level', 'read_size_px', 'label', 'xml_tumor_cov', 'tissue_cov', 'row_index']
+Rows by role/class: {'base_y0': 480, 'base_y1': 480, 'stream_y0': 240, 'stream_y1': 240, 'val_y0': 240, 'val_y1': 240, 'test_y0': 720, 'test_y1': 653}
+Elapsed 208.8s

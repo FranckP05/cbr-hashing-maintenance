@@ -1,0 +1,11 @@
+>>> Chargement Diabetes-130
+/home/customizer/Downloads/Research/Hashing/code/exp1/src/datasets/diabetes130.py:56: DtypeWarning: Columns (0: payer_code) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(LOCAL_CSV_PATH, na_values="?")
+Diabetes-130 shape=(101766, 390) classes=[90409 11357]
+>>> Chargement ChestX-ray14
+ChestX-ray14 shape=(112120, 1024) classes=[60361 51759]
+Diabetes-130 centered=False: 1NN=27.03° top10=30.10° rand=51.46° rho=0.543 [0.543,0.544]
+Diabetes-130 centered=True: 1NN=45.10° top10=50.28° rand=89.95° rho=0.473 [0.472,0.473]
+ChestX-ray14 centered=False: 1NN=16.58° top10=19.07° rand=50.61° rho=0.339 [0.338,0.340]
+ChestX-ray14 centered=True: 1NN=27.66° top10=31.85° rand=89.74° rho=0.282 [0.281,0.283]
+Saved M3 outputs in /tmp/opencode/audit/m3_output (25.4s)

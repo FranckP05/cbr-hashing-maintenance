@@ -1,0 +1,54 @@
+=== Analyse 3 — E1 sur codes originaux (flux 100k, clés (code,label)) ===
+Date UTC: 2026-12-30T03:16:28.854998+00:00
+Python: 3.12.11, numpy=1.26.4, pandas=2.1.4, torch=2.8.0+cu128, cuda=False
+>>> SHA256 cache: /teamspace/studios/this_studio/lsh_camelyon/results/raw/camelyon16_slides_cache.pkl
+    230d3afeda5cc493fdf68993178e93881efc020706c2ff01fca144098015feaf (12.2s)
+>>> Chargement du cache pickle Camelyon16...
+    chargé en 8.0s (399 lames)
+    split: base_slides=305 val_slides=54 test_slides=40 | full_trainval=4416441 test=469993
+    base=1000000 classes=[538092, 461908] | stream=100000 classes=[50677, 49323] | eval=300 classes=[150, 150]
+    splits_01 identiques: {'keep': True, 'stream_full_indices': True, 'eval_test_indices': True, 'train_base_indices': True}
+    hashes manifest_01: {'keep': True, 'stream_full_indices': True, 'eval_test_indices': True, 'train_base_indices': True}
+>>> Extraction des features sélectionnées (base 1M, flux 100k, eval 300)...
+    blocs extraits en 4.8s
+    matrices: base=(1000000, 512), stream=(100000, 512), eval=(300, 512)
+    normalisation L2 appliquée
+>>> Vérification de l'encodeur original HashNetV3...
+    checkpoint=ecabb4842a44ddf6088892de0871f362b9fb259ebda2e81ef6429db833672abd | mu hash=f71f6618e6b63471... | sd hash=6a8b645c689197bf...
+    vérification: base exact=False mismatches=8/64000000 (0.0000125000% bits; max|logit|=4.470348358154297e-07) | eval exact=True mismatches=0/19200 | encode=12.5s
+>>> Encodage du flux 100k avec le même checkpoint et les mêmes mu/sd...
+    flux encodé en 1.2s | p1 min=0.4372 max=0.5525 sumH=63.897
+    codes_stream sha256=16cc2b491e80b0a7a403dc7eb5c901060eabab87f4ce46d7f42c1d6e1a864d14
+    identifiants de cas du flux: /teamspace/studios/this_studio/rev_experiments/audit_20261230/results/e1_stream_case_ids.csv (100000 lignes)
+>>> E1: clés (code uint64, label) | base unique=377852 | flux unique=62088/100000
+>>> Macro-F1 base complète 1M (départage canonique + legacy argpartition)...
+    base complète: F1 canonique=0.561261 (4.5s) | F1 legacy=0.540181 (4.7s)
+
+>>> E1 ordre d'arrivée seed=42
+    conservés=24780 rejetés=75220 (75.22%) | rejet_base=74771 (74.77%) | rejet_intra_flux=449 (0.45%) | classes conservées={0: 12691, 1: 12089}
+    Macro-F1 canonique E1=0.565364 (4.8s)
+    contrôle stratifié selection_seed=42: F1=0.561261 (4.5s)
+    contrôle stratifié selection_seed=7: F1=0.561261 (4.4s)
+    contrôle stratifié selection_seed=123: F1=0.562500 (4.5s)
+    contrôle stratifié selection_seed=2024: F1=0.561261 (4.6s)
+    contrôle stratifié selection_seed=2025: F1=0.561261 (4.5s)
+
+>>> E1 ordre d'arrivée seed=7
+    conservés=24780 rejetés=75220 (75.22%) | rejet_base=74771 (74.77%) | rejet_intra_flux=449 (0.45%) | classes conservées={0: 12691, 1: 12089}
+    Macro-F1 canonique E1=0.565364 (4.4s)
+    contrôle stratifié selection_seed=42: F1=0.561261 (4.6s)
+    contrôle stratifié selection_seed=7: F1=0.561261 (4.4s)
+    contrôle stratifié selection_seed=123: F1=0.562500 (4.6s)
+    contrôle stratifié selection_seed=2024: F1=0.561261 (4.6s)
+    contrôle stratifié selection_seed=2025: F1=0.561261 (4.6s)
+
+>>> E1 ordre d'arrivée seed=123
+    conservés=24780 rejetés=75220 (75.22%) | rejet_base=74771 (74.77%) | rejet_intra_flux=449 (0.45%) | classes conservées={0: 12691, 1: 12089}
+    Macro-F1 canonique E1=0.565364 (4.4s)
+    contrôle stratifié selection_seed=42: F1=0.561261 (4.7s)
+    contrôle stratifié selection_seed=7: F1=0.561261 (4.5s)
+    contrôle stratifié selection_seed=123: F1=0.562500 (4.3s)
+    contrôle stratifié selection_seed=2024: F1=0.561261 (4.6s)
+    contrôle stratifié selection_seed=2025: F1=0.561261 (4.4s)
+
+Saved /teamspace/studios/this_studio/rev_experiments/audit_20261230/manifests/manifest_11_e1_original_codes.json; elapsed=136.4s

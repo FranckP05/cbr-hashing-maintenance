@@ -1,0 +1,43 @@
+check,ok,detail
+manifest_rows_3293,True,n=3293
+manifest_columns_present,True,
+row_index_sequential,True,
+patch_id_unique,True,
+patch_size_fields,True,
+grid_alignment,True,
+grid_nonoverlap_coords,True,
+labels_binary,True,
+role_counts,True,"{'base': 960, 'stream': 480, 'val': 480, 'test': 1373}"
+class_counts_by_role,True,
+total_slides_399,True,399
+roles_14_unique_slides,True,"{'base': ['test_026', 'test_073', 'test_114', 'tumor_058'], 'stream': ['test_040', 'tumor_078'], 'val': ['test_016', 'tumor_031'], 'test': ['test_002', 'test_027', 'test_108', 'tumor_011', 'tumor_064', 'tumor_102']}"
+roles_match_paper_split,True,
+role_slides_disjoint,True,
+manifest_roles_match_manifest_patch,True,
+non_exhaustive_none_selected,True,
+slide_labels_match,True,
+wsi_xml_masks_exist_all_14,True,
+grid_bounds_inside_wsi,True,0
+xml_and_tissue_cov_match_manifest,True,max_abs_err=0.000050
+labels_follow_xml_exclusion_rule,True,errors=0
+xml_vs_official_mask_iou_matches_manifest,True,max_err=0.00000 min_iou=0.9863
+features_shape_512,True,"(3293, 512) float32"
+features_finite,True,
+features_row_index_matches_manifest,True,
+features_y_matches_manifest,True,
+features_manifest_metadata,True,
+feature_extractor_code_resnet18_identity_imagenet,True,
+splits_npz_match_manifest_roles,True,
+splits_disjoint_union_all,True,
+features_sample_reextraction_consistent,True,n=5 min_cos=1.000000 max_abs=0.00000
+csv_rows_1226,True,1226
+csv_required_columns,True,
+csv_nan_only_expected_kept_fields_for_full_and_continuous,True,kept_n_nan=20
+csv_shared_index_vector_all_true,True,
+csv_all_18_configs_complete,True,
+csv_e1_e2_controls_matched_sizes,True,
+csv_hidden_manifest_configs_18,True,
+test_not_used_for_scaler_fit,True,"['scaler = StandardScaler().fit(X_raw[idx[""base""]])', '""scaler"": ""StandardScaler fit on base only""}),', '""scaler"": ""StandardScaler fit on base only""}),', '""scaler"": ""StandardScaler fit on base role only"",']"
+test_not_used_for_encoder_fit,True,
+roles_base_stream_val_test_disjoint_slides,True,
+comparison_table_written,True,

@@ -1,0 +1,43 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/04b_covtype_weighted_k1.py",
+  "dataset": "Covertype (sklearn.datasets.fetch_covtype)",
+  "note": "Variante secondaire : pond\u00e9ration par multiplicit\u00e9 de bucket explicitement identifi\u00e9e ; ne modifie pas results_04_covtype.csv.",
+  "perm_seed": 42,
+  "selection_seeds": [
+    42,
+    7,
+    123,
+    2024,
+    2025
+  ],
+  "model_seed": 0,
+  "split_sizes": {
+    "base": 400000,
+    "stream": 100000,
+    "eval": 1050
+  },
+  "kept_n": 17762,
+  "kept_frac_pct": 4.44,
+  "kept_class_counts": {
+    "0": 6995,
+    "1": 9809,
+    "2": 57,
+    "3": 32,
+    "4": 290,
+    "5": 51,
+    "6": 528
+  },
+  "eval_class_counts": {
+    "0": 150,
+    "1": 150,
+    "2": 150,
+    "3": 150,
+    "4": 150,
+    "5": 150,
+    "6": 150
+  },
+  "k_values": [
+    1,
+    5
+  ]
+}

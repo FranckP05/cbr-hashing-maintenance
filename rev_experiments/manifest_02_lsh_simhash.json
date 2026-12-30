@@ -1,0 +1,18 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/02_lsh_recall_latency_camelyon.py",
+  "dataset": "Camelyon16 512-D L2-normalized, 1M base, 300 stratified queries",
+  "split_seeds": {
+    "split_seed": 42,
+    "base_seed": 53,
+    "query_seed": 49
+  },
+  "warmup_queries": 3,
+  "timing": "une passe chronometree par requete apres warmup; latence mediane/moyenne/p95",
+  "variant": "SimHash non centr\u00e9 (hyperplans al\u00e9atoires sur vecteurs L2-normalis\u00e9s non centr\u00e9s)",
+  "max_candidates_limit": "none (tous les candidats retourn\u00e9s par les tables sont rerank\u00e9s)",
+  "candidate_union": "masque bool\u00e9en exact; identique \u00e0 np.unique sur la concat\u00e9nation mais sans tri",
+  "rerank_optimization": "si n_candidats >= n_base/2, produit dense X_base@q puis restriction aux candidats (m\u00eames distances exactes, \u00e9vite la copie X_base[cand])",
+  "K_L_grid": "(8,5),(8,20),(12,5),(12,20),(12,40),(16,10),(16,40),(20,40),(24,40)",
+  "rows_csv": "/teamspace/studios/this_studio/rev_experiments/results_02_lsh_simhash.csv",
+  "elapsed_s": 605.1
+}

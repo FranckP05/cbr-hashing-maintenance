@@ -1,0 +1,135 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/audit_20261230/scripts/10_angles_camelyon16.py",
+  "script_sha256": "6ee23043108d830e3c6faf35c9f3a88f02244759033e05c2e74a800448f9f1fd",
+  "date_utc": "2026-12-30T03:11:46.073966+00:00",
+  "dataset": "Camelyon16 cached 512-D SimCLR features",
+  "cache_file": "/teamspace/studios/this_studio/lsh_camelyon/results/raw/camelyon16_slides_cache.pkl",
+  "cache_file_sha256": "230d3afeda5cc493fdf68993178e93881efc020706c2ff01fca144098015feaf",
+  "cache_file_bytes": 10007439568,
+  "n_slides": 399,
+  "N_total": 4886434,
+  "d": 512,
+  "class_counts_patches": {
+    "0": 2637490,
+    "1": 2248944
+  },
+  "global_order": "lames tri\u00e9es par identifiant lexicographique; lignes dans l'ordre du cache; indices globaux 0..N_total-1",
+  "protocol": {
+    "split": "np.random.default_rng(42).choice(N_total, 20300, replace=False); 300 premi\u00e8res requ\u00eates, 20000 suivantes base",
+    "centering": "soustraction de la moyenne globale des 4 886 434 patches (float64 puis cast float32) avant L2 ; non centr\u00e9 = L2 seule",
+    "neighbors": "cosinus exact via Q @ B.T ; top-10 par argpartition puis tri ; angle moyen des 10 voisins",
+    "random_pairs": "20000 paires uniformes (avec remise) dans tout le corpus, positions distinctes ; 5 graines d\u00e9taill\u00e9es",
+    "rho_formula": "rho = ln(1 - theta_top10/180) / ln(1 - theta_random/180) = ln(p_top10)/ln(p_random)",
+    "units": "angles en degr\u00e9s ; formule homog\u00e8ne en radians avec pi (180\u00b0 = pi rad)"
+  },
+  "seeds": {
+    "split_seed": 42,
+    "pair_seeds": [
+      42,
+      7,
+      123,
+      2024,
+      99
+    ],
+    "rng": "numpy.random.default_rng"
+  },
+  "parameters": {
+    "n_queries": 300,
+    "n_base": 20000,
+    "k": 10,
+    "k_random_pairs": 20000
+  },
+  "variants": [
+    "non_centr\u00e9",
+    "centr\u00e9"
+  ],
+  "results": [
+    {
+      "dataset": "Camelyon16",
+      "d": 512,
+      "N_total": 4886434,
+      "class_counts": "{\"0\": 2637490, \"1\": 2248944}",
+      "centered": false,
+      "split_seed": 42,
+      "n_queries": 300,
+      "n_base": 20000,
+      "disjoint_query_base": true,
+      "normalization": "L2 par ligne apr\u00e8s centrage global \u00e9ventuel",
+      "theta_1nn_deg": 1.4192132949829102,
+      "theta_top10_deg": 1.5921458005905151,
+      "theta_top10_mean_cos_deg": 1.5946686267852783,
+      "theta_top10_query_std_deg": 0.49246901273727417,
+      "theta_random_deg": 10.100813674926759,
+      "theta_random_seed_std_deg": 0.08275883648111736,
+      "p_collision_top10_simhash": 0.9911547455522749,
+      "p_collision_random_simhash": 0.9438843684726291,
+      "rho_top10_random": 0.1538416976101512,
+      "rho_top10_random_min_seed": 0.15192958255042302,
+      "rho_top10_random_max_seed": 0.1553230377594216,
+      "rho_1nn_random": 0.13706570755762462,
+      "formula_rho": "ln(1 - theta_top10/180) / ln(1 - theta_random/180) = ln(p_top10)/ln(p_random) (SimHash, degr\u00e9s ou radians/pi)"
+    },
+    {
+      "dataset": "Camelyon16",
+      "d": 512,
+      "N_total": 4886434,
+      "class_counts": "{\"0\": 2637490, \"1\": 2248944}",
+      "centered": true,
+      "split_seed": 42,
+      "n_queries": 300,
+      "n_base": 20000,
+      "disjoint_query_base": true,
+      "normalization": "L2 par ligne apr\u00e8s centrage global \u00e9ventuel",
+      "theta_1nn_deg": 15.658105850219727,
+      "theta_top10_deg": 17.370161056518555,
+      "theta_top10_mean_cos_deg": 17.391929626464844,
+      "theta_top10_query_std_deg": 9.825631141662598,
+      "theta_random_deg": 84.89420318603516,
+      "theta_random_seed_std_deg": 0.3988667738322264,
+      "p_collision_top10_simhash": 0.9034991052415636,
+      "p_collision_random_simhash": 0.5283655378553602,
+      "rho_top10_random": 0.15906805631925655,
+      "rho_top10_random_min_seed": 0.15748446153234452,
+      "rho_top10_random_max_seed": 0.16024562768452189,
+      "rho_1nn_random": 0.14265296306537775,
+      "formula_rho": "ln(1 - theta_top10/180) / ln(1 - theta_random/180) = ln(p_top10)/ln(p_random) (SimHash, degr\u00e9s ou radians/pi)"
+    }
+  ],
+  "mean_vec_sha256": "0e19bfe41acc297e7863a0839056bb709b0b31a7a5d2c38f42c355c049dd2d73",
+  "sampling_indices_sha256": {
+    "split_query_idx": "013e5742d4798c6b7be8b1d974cc599d022414f4844092bcd62cbe4d3e734caf",
+    "split_base_idx": "545a06df6497a96f8790217d3ca3e04be331dbd75fd0e16edcbe787b7dd2e18f",
+    "split_all_idx": "1f5d9f944685df4725baa55d9d9b7b145c36dc8d262ce48f0077e071e0e4f652",
+    "pair_a_seed42": "ba50af705df80144a441be59455c5abe23c196f68790a42e9f252f18a2cca9b8",
+    "pair_a_seed7": "2e5689ae748accc82f5ad97ad2c7ae2cf28b2883ec5382db39e56c491eea165b",
+    "pair_a_seed123": "4b5eb7cb18b50b3fafc6cde26b12f85fd14efbcfd2686f0e72d4219fc3848ae2",
+    "pair_a_seed2024": "41924bfef61b6c33e5919d321d76d28b7de0b9bb2e14cd372553425f2a49fc0b",
+    "pair_a_seed99": "b07fd27f255dd27aeb81e65898dcc53c3f3140cf5dc036ca807cc99105daf7a3",
+    "pair_b_seed42": "0a18429b37b21170566dc7dc05fc92b45bfc4663d406a2b8fe53357328996a50",
+    "pair_b_seed7": "e913f4e40996ec34ad0b507bf07a6c86c5422bffb0313f89e373bf49b7658c3e",
+    "pair_b_seed123": "64491f32316a286711e5462571a8ee98d30ed1e2a37dbbff833f0433a2efbbec",
+    "pair_b_seed2024": "76055acd6f1f296c58c6076f75c9936e589fa85f7a20daed762267f3a0622136",
+    "pair_b_seed99": "c640d566d2d9a78596c98ac51534dd9e8a56f7a686a8ec65496f0241621d756e"
+  },
+  "output_files_sha256": {
+    "results_10_angles_camelyon16.csv": "cb714c2b81e9b6fc33631123e064cd4d0d3bda4e8690b4c152ed625e9dda96eb",
+    "results_10_query_angles.csv": "5d968ce08344d78c0334ee5a7840cebde26046344bd1fea1baabcd9fbbd2ef59",
+    "results_10_random_pairs_seed42.csv": "9465f8618589ec97339eccdef87cacdaa295cf39af28cb28b7ce418655a7532c",
+    "results_10_random_pairs_seed7.csv": "ed1a2c624168d5bc967a4807146be85f0d71e3762fc54a5aded2cb95b7b527d5",
+    "results_10_random_pairs_seed123.csv": "352580f05885c9ff15346ce1be3c9358dcc19416be81e669165ad76538d99aa7",
+    "results_10_random_pairs_seed2024.csv": "55402f306081a260161c1febcb42bc7a20a40c0f8794aa42023ea0d939c0be6d",
+    "results_10_random_pairs_seed99.csv": "c9e11e9acd98cab6c36597158d4113c2026597b7e12216692cc07decbb803492",
+    "results_10_random_pairs_summary.csv": "5f3f481b8f581bb09d02b5dacced070e0adcff94a05eefa741936033f0e24b88",
+    "indices_10_sampling.npz": "1527995348863b7326099f5498e4d1617e306831716977604b3f5371b425f859",
+    "indices_10_theta_sample.npz": "b243a2182373c9e072eac16da93ce1959c21fbc8b1852f246618dbcf1e2ffd9c"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "platform": "Linux-6.8.0-1071-gcp-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "sklearn": "1.3.2"
+  },
+  "elapsed_s": 24.9,
+  "completed": true
+}

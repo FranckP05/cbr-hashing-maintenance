@@ -1,0 +1,71 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/01_audit_itq_lengths_traceability.py",
+  "dataset": "Camelyon16 cached 512-D SimCLR features (399 slides, 4886434 patches)",
+  "split_seed": 42,
+  "rng_cap_seed": 53,
+  "rng_stream_seed": 7,
+  "rng_query_seed": 49,
+  "rng_train_seed": 0,
+  "base_slides": 305,
+  "val_slides": 54,
+  "test_slides": 40,
+  "full_trainval_cases": 1498117,
+  "stream_candidate_cases": 498117,
+  "base_cases": 1000000,
+  "stream_cases": 100000,
+  "eval_cases": 300,
+  "class_counts": {
+    "base": {
+      "0": 538092,
+      "1": 461908
+    },
+    "stream": {
+      "0": 50677,
+      "1": 49323
+    },
+    "eval": {
+      "0": 150,
+      "1": 150
+    },
+    "train_subset": {
+      "0": 10766,
+      "1": 9234
+    }
+  },
+  "hashes_sha256": {
+    "keep": "2d629bc87892be36ac7c40f514ad744bd902cfb81ca148d76518d2902873634c",
+    "stream_full_indices": "968d527cefac84b95fc6f592672d49eee1b019a65be151da5291730c67bdfc18",
+    "eval_test_indices": "63887a2327c0655fe4b455d861ebd48369a290ae35b29377a5233f40292dc2bc",
+    "train_base_indices": "dec92799e84b98b74a22d9c437a78bc18b1cfdc68fb56abc0a331cb42f2915b7"
+  },
+  "selection_seeds": [
+    42,
+    7,
+    123,
+    2024,
+    2025
+  ],
+  "stream_perm_seeds": [
+    42,
+    7,
+    123
+  ],
+  "injection_seeds": [
+    123,
+    7,
+    2024
+  ],
+  "lengths": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "encoders": [
+    "ITQ",
+    "HashNetV3"
+  ],
+  "model_seed": 0,
+  "completed": true,
+  "elapsed_s": 2642.1
+}

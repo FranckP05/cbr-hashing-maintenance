@@ -1,0 +1,5 @@
+Base=400000 Stream=100000 Eval=1050 eval_classes={0: 150, 1: 150, 2: 150, 3: 150, 4: 150, 5: 150, 6: 150}
+[Covtype L=64 RankHash k=1] kept=17762 (4.4%) | F1_full=0.4661 | E2_unweighted=0.1010 | E2_weighted_variant=0.1010
+[Covtype L=64 RankHash k=5] kept=17762 (4.4%) | F1_full=0.2892 | E2_unweighted=0.2263 | E2_weighted_variant=0.2866
+Saved /teamspace/studios/this_studio/rev_experiments/results_04b_covtype_weighted.csv rows=26 cols=['dataset', 'encoder', 'L', 'k', 'n_queries', 'kept_n', 'kept_frac', 'rejected_pct', 'variant', 'shared_index_vector', 'stage', 'seed', 'control_type', 'f1_macro', 'extra_json']
+Elapsed: 54.5s

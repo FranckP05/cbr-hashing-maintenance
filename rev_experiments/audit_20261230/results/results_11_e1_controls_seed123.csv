@@ -1,0 +1,6 @@
+order_seed,selection_seed,control_type,stream_n,kept_n,kept_class0,kept_class1,base_after_n,f1_macro_canonical,eval_elapsed_s
+123,42,stratified_matched,100000,24780,12691,12089,1024780,0.561261,4.69
+123,7,stratified_matched,100000,24780,12691,12089,1024780,0.561261,4.5
+123,123,stratified_matched,100000,24780,12691,12089,1024780,0.5625,4.34
+123,2024,stratified_matched,100000,24780,12691,12089,1024780,0.561261,4.6
+123,2025,stratified_matched,100000,24780,12691,12089,1024780,0.561261,4.39

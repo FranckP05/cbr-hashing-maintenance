@@ -1,0 +1,44 @@
+[OK] manifest_rows_3293 n=3293
+[OK] manifest_columns_present 
+[OK] row_index_sequential 
+[OK] patch_id_unique 
+[OK] patch_size_fields 
+[OK] grid_alignment 
+[OK] grid_nonoverlap_coords 
+[OK] labels_binary 
+[OK] role_counts {'base': 960, 'stream': 480, 'val': 480, 'test': 1373}
+[OK] class_counts_by_role 
+[OK] total_slides_399 399
+[OK] roles_14_unique_slides {'base': ['test_026', 'test_073', 'test_114', 'tumor_058'], 'stream': ['test_040', 'tumor_078'], 'val': ['test_016', 'tumor_031'], 'test': ['test_002', 'test_027', 'test_108', 'tumor_011', 'tumor_064', 'tumor_102']}
+[OK] roles_match_paper_split 
+[OK] role_slides_disjoint 
+[OK] manifest_roles_match_manifest_patch 
+[OK] non_exhaustive_none_selected 
+[OK] slide_labels_match 
+[OK] wsi_xml_masks_exist_all_14 
+[OK] grid_bounds_inside_wsi 0
+[OK] xml_and_tissue_cov_match_manifest max_abs_err=0.000050
+[OK] labels_follow_xml_exclusion_rule errors=0
+[OK] xml_vs_official_mask_iou_matches_manifest max_err=0.00000 min_iou=0.9863
+[OK] features_shape_512 (3293, 512) float32
+[OK] features_finite 
+[OK] features_row_index_matches_manifest 
+[OK] features_y_matches_manifest 
+[OK] features_manifest_metadata 
+[OK] feature_extractor_code_resnet18_identity_imagenet 
+[OK] splits_npz_match_manifest_roles 
+[OK] splits_disjoint_union_all 
+[OK] features_sample_reextraction_consistent n=5 min_cos=1.000000 max_abs=0.00000
+[OK] csv_rows_1226 1226
+[OK] csv_required_columns 
+[OK] csv_nan_only_expected_kept_fields_for_full_and_continuous kept_n_nan=20
+[OK] csv_shared_index_vector_all_true 
+[OK] csv_all_18_configs_complete 
+[OK] csv_e1_e2_controls_matched_sizes 
+[OK] csv_hidden_manifest_configs_18 
+[OK] test_not_used_for_scaler_fit ['scaler = StandardScaler().fit(X_raw[idx["base"]])', '"scaler": "StandardScaler fit on base only"}),', '"scaler": "StandardScaler fit on base only"}),', '"scaler": "StandardScaler fit on base role only",']
+[OK] test_not_used_for_encoder_fit 
+[OK] roles_base_stream_val_test_disjoint_slides 
+[OK] comparison_table_written 
+
+AUDIT M5: 42 checks, 0 failed, all_ok=True elapsed=118.2s

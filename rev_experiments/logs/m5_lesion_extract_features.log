@@ -1,0 +1,16 @@
+Patches: 3293; counts by role/label: {('base', 0): 480, ('base', 1): 480, ('stream', 0): 240, ('stream', 1): 240, ('test', 0): 720, ('test', 1): 653, ('val', 0): 240, ('val', 1): 240}
+  test_114   n= 240 elapsed=14.3s
+  test_073   n= 240 elapsed=14.7s
+  tumor_058  n= 240 elapsed=15.4s
+  test_026   n= 240 elapsed=15.2s
+  tumor_078  n= 240 elapsed=15.0s
+  test_040   n= 240 elapsed=15.0s
+  test_016   n= 240 elapsed=15.5s
+  tumor_031  n= 240 elapsed=15.2s
+  tumor_064  n= 240 elapsed=15.1s
+  tumor_011  n= 240 elapsed=15.0s
+  test_027   n= 240 elapsed=14.3s
+  test_002   n= 240 elapsed=15.7s
+  test_108   n= 173 elapsed=11.5s
+  tumor_102  n= 240 elapsed=16.7s
+Saved /teamspace/studios/this_studio/rev_experiments/m5_lesion_work/features_m5_lesion.npz shape=(3293, 512) finite=True elapsed=209.3s

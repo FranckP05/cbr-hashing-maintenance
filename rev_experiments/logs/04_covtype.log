@@ -1,0 +1,15 @@
+>>> Loading Covertype (581k, d=54, 7 classes)...
+Base=400000 Stream=100000 Eval=1050 eval_class_counts={0: 150, 1: 150, 2: 150, 3: 150, 4: 150, 5: 150, 6: 150}
+Continuous 5-NN Macro-F1: 0.8692
+Train subset: n=30000 class_counts={0: 10870, 1: 14542, 2: 1857, 3: 151, 4: 528, 5: 1014, 6: 1038}
+[ITQ            L=32] enc=0.5s uniq_codes=3446 uniq_pairs=5372 mixed_codes=1366 | F1_full=0.3238 | E2_kept=5372 (1.3%) F1_E2=0.2044
+   E1: rej=99.7% kept=278 F1=0.3077 kept_classes={0: 108, 1: 125, 2: 2, 3: 3, 4: 14, 5: 6, 6: 20}
+[SupervisedHash L=32] enc=13.5s uniq_codes=8265 uniq_pairs=10838 mixed_codes=2169 | F1_full=0.4955 | E2_kept=10838 (2.7%) F1_E2=0.2911
+   E1: rej=98.6% kept=1366 F1=0.5985 kept_classes={0: 490, 1: 668, 2: 46, 3: 0, 4: 91, 5: 45, 6: 26}
+[ITQ            L=48] enc=1.3s uniq_codes=18473 uniq_pairs=26693 mixed_codes=6784 | F1_full=0.4437 | E2_kept=26693 (6.7%) F1_E2=0.3499
+   E1: rej=98.1% kept=1877 F1=0.4262 kept_classes={0: 710, 1: 873, 2: 41, 3: 10, 4: 76, 5: 42, 6: 125}
+[SupervisedHash L=48] enc=13.3s uniq_codes=17101 uniq_pairs=20578 mixed_codes=3021 | F1_full=0.5182 | E2_kept=20578 (5.1%) F1_E2=0.3079
+   E1: rej=96.9% kept=3069 F1=0.6319 kept_classes={0: 1147, 1: 1476, 2: 82, 3: 0, 4: 170, 5: 120, 6: 74}
+Saved /teamspace/studios/this_studio/rev_experiments/results_04_covtype.csv rows=93 cols=['dataset', 'encoder', 'L', 'stage', 'seed', 'control_type', 'n_base_index', 'n_queries', 'n_classes', 'f1_macro', 'kept_n', 'kept_frac', 'rejected_pct', 'extra_json', 'shared_index_vector']
+Saved /teamspace/studios/this_studio/rev_experiments/manifest_04_covtype.json
+Elapsed: 310.6s

@@ -1,0 +1,100 @@
+XML files: 160
+prefixes: {'test': 49, 'tumor': 111}
+total <Annotation>: 4307
+types: {'Polygon': 4306, 'Dot': 1}
+names: {'Annotation 0': 160, 'Annotation 1': 144, 'Annotation 2': 129, 'Annotation 3': 119, 'Annotation 4': 111, 'Annotation 5': 102, 'Annotation 6': 95, 'Annotation 7': 89, 'Annotation 8': 86, 'Annotation 9': 80, 'Annotation 10': 78, 'Annotation 11': 76, 'Annotation 12': 73, 'Annotation 13': 69, 'Annotation 14': 64, 'Annotation 15': 62, 'Annotation 16': 61, 'Annotation 17': 60, 'Annotation 18': 60, 'Annotation 19': 60, 'Annotation 20': 57, 'Annotation 21': 57, 'Annotation 22': 55, 'Annotation 23': 53, 'Annotation 24': 51, 'Annotation 25': 50, 'Annotation 26': 48, 'Annotation 27': 46, 'Annotation 28': 45, 'Annotation 29': 43, 'Annotation 30': 42, 'Annotation 31': 41, 'Annotation 32': 40, 'Annotation 33': 40, 'Annotation 34': 39, 'Annotation 35': 36, 'Annotation 36': 35, 'Annotation 37': 35, 'Annotation 38': 34, 'Annotation 39': 32, 'Annotation 40': 31, 'Annotation 41': 30, 'Annotation 42': 29, 'Annotation 43': 29, 'Annotation 44': 29, 'Annotation 45': 27, 'Annotation 46': 27, 'Annotation 47': 27, 'Annotation 48': 27, 'Annotation 49': 27, 'Annotation 50': 26, 'Annotation 51': 26, 'Annotation 52': 24, 'Annotation 53': 22, 'Annotation 54': 21, 'Annotation 55': 21, 'Annotation 56': 21, 'Annotation 57': 20, 'Annotation 58': 20, 'Annotation 59': 20, 'Annotation 60': 20, 'Annotation 61': 20, 'Annotation 62': 20, 'Annotation 63': 19, 'Annotation 64': 19, 'Annotation 65': 19, 'Annotation 66': 19, 'Annotation 67': 17, 'Annotation 68': 17, 'Annotation 69': 17, 'Annotation 70': 17, 'Annotation 71': 17, 'Annotation 72': 17, 'Annotation 73': 17, 'Annotation 74': 17, 'Annotation 75': 17, 'Annotation 76': 17, 'Annotation 77': 16, 'Annotation 78': 14, 'Annotation 79': 14, 'Annotation 80': 14, 'Annotation 81': 14, 'Annotation 82': 14, 'Annotation 83': 14, 'Annotation 84': 14, 'Annotation 85': 14, 'Annotation 86': 13, 'Annotation 87': 13, 'Annotation 88': 13, 'Annotation 89': 12, 'Annotation 90': 12, 'Annotation 91': 11, 'Annotation 92': 10, 'Annotation 93': 10, 'Annotation 94': 10, 'Annotation 95': 10, 'Annotation 96': 8, 'Annotation 97': 8, 'Annotation 98': 8, 'Annotation 99': 7, 'Annotation 100': 7, 'Annotation 101': 7, 'Annotation 102': 7, 'Annotation 103': 7, 'Annotation 104': 7, 'Annotation 105': 6, 'Annotation 106': 6, 'Annotation 107': 6, 'Annotation 108': 6, 'Annotation 109': 6, 'Annotation 110': 6, 'Annotation 111': 6, 'Annotation 112': 6, 'Annotation 113': 6, 'Annotation 114': 6, 'Annotation 115': 6, 'Annotation 116': 5, 'Annotation 117': 5, 'Annotation 118': 5, 'Annotation 119': 5, 'Annotation 120': 5, 'Annotation 121': 5, 'Annotation 122': 5, 'Annotation 123': 5, 'Annotation 124': 5, 'Annotation 125': 5, 'Annotation 126': 5, 'Annotation 127': 5, 'Annotation 128': 5, 'Annotation 129': 5, 'Annotation 130': 5, 'Annotation 131': 5, 'Annotation 132': 5, 'Annotation 133': 5, 'Annotation 134': 5, 'Annotation 135': 5, 'Annotation 136': 5, 'Annotation 137': 5, 'Annotation 138': 5, 'Annotation 139': 5, 'Annotation 140': 5, 'Annotation 141': 5, 'Annotation 142': 5, 'Annotation 143': 5, 'Annotation 144': 5, 'Annotation 145': 5, 'Annotation 146': 5, 'Annotation 147': 5, 'Annotation 148': 4, 'Annotation 149': 4, 'Annotation 150': 4, 'Annotation 151': 4, 'Annotation 152': 4, 'Annotation 153': 4, 'Annotation 154': 4, 'Annotation 155': 4, 'Annotation 156': 4, 'Annotation 157': 4, 'Annotation 158': 4, 'Annotation 159': 4, 'Annotation 160': 3, 'Annotation 161': 3, 'Annotation 162': 3, 'Annotation 163': 3, 'Annotation 164': 3, 'Annotation 165': 3, 'Annotation 166': 3, 'Annotation 167': 3, 'Annotation 168': 3, 'Annotation 169': 3, 'Annotation 170': 3, 'Annotation 171': 3, 'Annotation 172': 3, 'Annotation 173': 3, 'Annotation 174': 3, 'Annotation 175': 3, 'Annotation 176': 3, 'Annotation 177': 3, 'Annotation 178': 3, 'Annotation 179': 3, 'Annotation 180': 3, 'Annotation 181': 3, 'Annotation 182': 3, 'Annotation 183': 3, 'Annotation 184': 3, 'Annotation 185': 3, 'Annotation 186': 3, 'Annotation 187': 3, 'Annotation 188': 3, 'Annotation 189': 3, 'Annotation 190': 3, 'Annotation 191': 3, 'Annotation 192': 3, 'Annotation 193': 3, 'Annotation 194': 3, 'Annotation 195': 3, 'Annotation 196': 3, 'Annotation 197': 3, 'Annotation 198': 3, 'Annotation 199': 3, 'Annotation 200': 3, 'Annotation 201': 3, 'Annotation 202': 3, 'Annotation 203': 2, 'Annotation 204': 2, 'Annotation 205': 2, 'Annotation 206': 2, 'Annotation 207': 2, 'Annotation 208': 2, 'Annotation 209': 2, 'Annotation 210': 2, 'Annotation 211': 2, 'Annotation 212': 2, 'Annotation 213': 2, 'Annotation 214': 2, 'Annotation 215': 2, 'Annotation 216': 2, 'Annotation 217': 2, 'Annotation 218': 2, 'Annotation 219': 2, 'Annotation 220': 2, 'Annotation 221': 2, 'Annotation 222': 2, 'Annotation 223': 2, 'Annotation 224': 2, 'Annotation 225': 2, 'Annotation 226': 2, 'Annotation 227': 2, 'Annotation 228': 1, 'Annotation 229': 1, 'Annotation 230': 1, 'Annotation 231': 1, 'Annotation 232': 1, 'Annotation 233': 1, 'Annotation 234': 1, 'Annotation 235': 1, 'Annotation 236': 1, 'Annotation 237': 1, 'Annotation 238': 1, 'Annotation 239': 1, 'Annotation 240': 1, 'Annotation 241': 1, 'Annotation 242': 1, 'Annotation 243': 1, 'Annotation 244': 1, 'Annotation 245': 1, 'Annotation 246': 1, 'Annotation 247': 1, 'Annotation 248': 1, 'Annotation 249': 1, 'Annotation 250': 1, 'Annotation 251': 1, 'Annotation 252': 1, 'Annotation 253': 1, 'Annotation 254': 1, 'Annotation 255': 1, 'Annotation 256': 1, 'Annotation 257': 1, 'Annotation 258': 1, 'Annotation 259': 1, 'Annotation 260': 1, 'Annotation 261': 1, 'Annotation 262': 1, 'Annotation 263': 1, 'Annotation 264': 1, 'Annotation 265': 1, 'Annotation 266': 1, 'Annotation 267': 1, 'Annotation 268': 1, 'Annotation 269': 1, 'Annotation 270': 1, 'Annotation 271': 1, 'Annotation 272': 1, 'Annotation 273': 1, 'Annotation 274': 1, 'Annotation 275': 1, 'Annotation 276': 1, 'Annotation 277': 1, 'Annotation 278': 1, 'Annotation 279': 1, 'Annotation 280': 1, 'Annotation 281': 1, 'Annotation 282': 1, 'Annotation 283': 1, 'Annotation 284': 1, 'Annotation 285': 1, 'Annotation 286': 1, 'Annotation 287': 1, 'Annotation 288': 1, 'Annotation 289': 1, 'Annotation 290': 1, 'Annotation 291': 1, 'Annotation 292': 1, 'Annotation 293': 1, 'Annotation 294': 1, 'Annotation 295': 1, 'Annotation 296': 1, 'Annotation 297': 1, 'Annotation 298': 1, 'Annotation 299': 1, 'Annotation 300': 1, 'Annotation 301': 1, 'Annotation 302': 1, 'Annotation 303': 1, 'Annotation 304': 1, 'Annotation 305': 1, 'Annotation 306': 1}
+per-file annotation counts: min=1 max=307 mean=26.92
+files with 0 annotations: 0 -> []
+coords per annotation: min=1 median=45 max=45065
+first 5 files: [('test_001.xml', 30, 0), ('test_002.xml', 23, 0), ('test_004.xml', 3, 0), ('test_008.xml', 7, 0), ('test_010.xml', 2, 0)]
+test files count: 49 tumor files count: 111
+--- sample XML head test_001.xml ---
+<?xml version="1.0"?>
+<ASAP_Annotations>
+	<Annotations>
+		<Annotation Name="Annotation 0" Type="Polygon" PartOfGroup="Tumor" Color="#F4FA58">
+			<Coordinates>
+				<Coordinate Order="0" X="36904.3008" Y="66020.5" />
+				<Coordinate Order="1" X="36862.1016" Y="66004.8984" />
+				<Coordinate Order="2" X="36818.6992" Y="65987.2031" />
+				<Coordinate Order="3" X="36775.3984" Y="65967.1016" />
+				<Coordinate Order="4" X="36733.1016" Y="65947.1016" />
+				<Coordinate Order="5" X="36690.8984" Y="65921.6016" />
+				<Coordinate Order="6" X="36656.3984" Y="65882.7031" />
+				<Coordinate Order="7" X="36606.3984" Y="65869.2969" />
+				<Coordinate Order="8" X="36562" Y="65864.8984" />
+				<Coordinate Order="9" X="36516.3984" Y="65867.1016" />
+				<Coordinate Order="10" X="36470.8008" Y="65873.7969" />
+				<Coordinate Order="11" X="36426.3008" Y="65880.3984" />
+				<Coordinate Order="12" X="36388.5" Y="65910.5" />
+				<Coordinate Order="13" X="36357.3984" Y="65943.7969" />
+				<Coordinate Order="14" X="36315.1992" Y="65963.7969" />
+				<Coordinate Order="15" X="36269.6016" Y="65964.8984" />
+				<Coordinate Order="16" X="36229.6016" Y="65939.3984" />
+				<Coordinate Order="17" X="36218.5" Y="658
+--- local asset search ---
+dsmil-wsi: files=437 top_ext=[('.csv', 402), ('.py', 17), ('.txt', 4), ('.png', 4), ('.pth', 3), ('', 2), ('.dtt', 2), ('.md', 1), ('.yml', 1), ('.yaml', 1)]
+hecbr_sota_camelyon: files=120 top_ext=[('.py', 44), ('.pyc', 31), ('.csv', 10), ('.md', 8), ('.png', 8), ('.ttf', 8), ('.npz', 3), ('.log', 3), ('', 2), ('.txt', 1), ('.tag', 1), ('.pt', 1)]
+lsh_camelyon: files=63 top_ext=[('.py', 26), ('.pyc', 23), ('.md', 3), ('.csv', 3), ('', 2), ('.npz', 2), ('.txt', 1), ('.png', 1), ('.pkl', 1), ('.json', 1)]
+--- candidate dirs (patch/tile/wsi/slide) ---
+('/teamspace/studios/this_studio/dsmil-wsi', 15)
+('/teamspace/studios/this_studio/dsmil-wsi/datasets/Camelyon16', 3)
+('/teamspace/studios/this_studio/hecbr_sota_camelyon', 8)
+('/teamspace/studios/this_studio/lsh_camelyon', 4)
+('/teamspace/studios/this_studio/rev_experiments/camelyon16_annotations', 162)
+--- README_BUCKET.md ---
+# CAMELYON16 Data Set
+## Overview
+The goal of CAMELYON16 challenge is to evaluate new and existing algorithms for automated detection of metastases in hematoxylin and eosin (H&E) stained whole-slide images of lymph node sections. This task has a high clinical relevance but requires large amounts of reading time from pathologists. Therefore, a successful solution would hold great promise to reduce the workload of the pathologists while at the same time reduce the subjectivity in diagnosis.
+
+For the complete description of the challenge and the data set please visit the [challenge](https://camelyon16.grand-challenge.org) website.
+
+The data set is provided by the [Computational Pathology Group](http://www.diagnijmegen.nl/index.php/Digital_Pathology) of the Radboud University Medical Center in Nijmegen, The Netherlands.
+
+## Data
+### Images
+The data in this challenge contains a total of 399 whole-slide images (WSIs) of sentinel lymph node from two independent data sets collected in Radboud University Medical Center (Nijmegen, The Netherlands), and the University Medical Center Utrecht (Utrecht, The Netherlands).
+
+The slides are converted to generic [TIFF](https://www.awaresystems.be/imaging/tiff/bigtiff.html) (Tagged Image File Format) using an open-source file converter, part of the [ASAP](https://github.com/GeertLitjens/ASAP) package.
+
+### Annotations
+The shared XML files are compatible with the [ASAP](https://github.com/computationalpathologygroup/ASAP) software. You may download this software and visualize the annotations overlaid on the whole slide image.
+
+The provided XML files may have two groups of annotations ("Tumor", or "Exclusion") which can be accessed from the "PartOfGroup" attribute of the Annotation node in the XML file. Annotations belonging to group "Tumor" represent tumor areas and annotations within group "Exclusion" are non-tumor areas which have been cut-out from the original annotations in the "Tumor" group.
+
+### Masks
+A mask file is shared for each WSI in the data set. The maks files have value 1 for normal tissue, and 2 for tumor in the corresponding WSI. Normal tissue mask is not provided for the not exhaustively anntotated WSIs. The normal tissue regions were automatically detected as in [10.7717/peerj.8242](https://doi.org/https://doi.org/10.7717/peerj.8242), therefore there can be errors in the masks. The tumor regions were generated by converting the annotation polygons to pixel masks.
+
+### Notes about the data
+All the images except for the ones mentioned below are fully annotated (all tumor areas have been exhaustively annotated). The annotations for the images listed below are not exhaustive. In other words, there might be tumor areas in these slides which have not been annotated. Most of these slides contain two consecutive sections of the same tissue. In those cases one section is typically exhaustively annotated.:
+* tumor_010
+* tumor_015
+* tumor_018
+* tumor_020
+* tumor_025
+* tumor_029
+* tumor_033
+* tumor_034
+* tumor_044
+* tumor_046
+* tumor_051
+* tumor_054
+* tumor_055
+* tumor_056
+* tumor_067
+* tumor_079: Blurred tumor region is not annotated.
+* tumor_085
+* tumor_092: Blurred tumor region on the adjacent tissue is not annotated.
+* tumor_095
+* tumor_110
+
+The following files have been intentionally removed from the original data set:
+* normal_86: Originally misclassified, renamed to tumor_111.
+* test_049: Duplicate slide.
+
+### Integrity
+The *checksums.md5* file contains the MD5 checksums of all the shared CAMELYON16 files. The downloaded files can be checked against this list with *md5sum*.
+
+### Licensing
+See *license.txt* for licensing information.
+

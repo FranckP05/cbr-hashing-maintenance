@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-24",
+  "scope": "Positionnement bibliographique pour le manuscrit (M6 / travaux connexes)",
+  "references": [
+    {
+      "id": "arnaiz2016",
+      "citation": "Á. Arnaiz-González, J.-F. Díez-Pastor, J. J. Rodríguez, C. García-Osorio, \"Instance selection of linear complexity for big data\", Knowledge-Based Systems 107 (2016) 83-95.",
+      "doi": "10.1016/j.knosys.2016.05.056",
+      "crossref": {
+        "title": "Instance selection of linear complexity for big data",
+        "authors": ["Álvar Arnaiz-González", "José-Francisco Díez-Pastor", "Juan J. Rodríguez", "César García-Osorio"],
+        "journal": "Knowledge-Based Systems",
+        "volume": "107",
+        "pages": "83-95",
+        "published": "2016-09"
+      },
+      "sources_checked": [
+        "Crossref API (work metadata)",
+        "OpenAlex API (metadata + abstract)",
+        "Semantic Scholar API (metadata / OA status)",
+        "GitHub officiel https://github.com/alvarag/LSH-IS (code source du filtre Weka, lecture de InstanceSelectionLSH.java)"
+      ],
+      "source_primary_accessible": false,
+      "source_access_note": "Le PDF éditeur ScienceDirect renvoie HTTP 403 depuis l'environnement. Les métadonnées, le résumé et le code officiel ont été vérifiés; la pagination interne, les titres de sections et les tableaux du texte intégral n'ont pas été contrôlés directement.",
+      "verified_claims": [
+        "Deux algorithmes d'instance selection à complexité linéaire en la taille du jeu de données, évalués jusqu'à un million d'instances (résumé vérifié).",
+        "Ces algorithmes utilisent la locality-sensitive hashing (LSH) pour créer des partitions / trouver des similarités entre instances; le code officiel expose deux variantes: LSH-IS-S (sélection en ligne, un représentant par classe dans chaque bucket, une passe) et LSH-IS-F (filtrage en deux passes des buckets).",
+        "Le code officiel utilise des tables LSH euclidiennes (AND-OR, familles de hash euclidien) dans un filtre Weka supervisé; la sélection repose sur des buckets LSH et la classe."
+      ],
+      "differences_vs_our_work": [
+        "Hachage: LSH euclidienne indépendante des données (tables AND-OR) et buckets de partition pour la sélection d'instances; notre méthode apprend des codes binaires compacts (ITQ / HashNetV3 / variantes) de 16 à 128 bits et utilise la distance de Hamming / POPCNT.",
+        "Objet: réduction supervisée d'un jeu d'entraînement pour la classification (conserver un représentant par classe et par bucket, ou filtrer les buckets); notre travail couple la récupération CBR et la maintenance en ligne (rétention E1 par collisions/distance de Hamming (code,label)) et la condensation E2 par vagues/boules de Hamming.",
+        "Pas de maintenance CBR itérative ni d'évaluation de la compétence sur flux/dérive/révision, pas de seuil de rétention theta_H sur un code binaire appris, pas de mécanisme multi-sondes sur préfixes de codes appris.",
+        "Le PDF intégral n'étant pas accessible, ne pas citer de numéros de sections ou de pages internes de cet article dans le manuscrit au-delà de la plage 83-95 vérifiée par Crossref."
+      ]
+    },
+    {
+      "id": "manku2007",
+      "citation": "G. S. Manku, A. Jain, A. Das Sarma, \"Detecting near-duplicates for web crawling\", Proceedings of the 16th International Conference on World Wide Web (WWW 2007), ACM, Banff, 2007, pp. 141-150.",
+      "doi": "10.1145/1242572.1242592",
+      "crossref": {
+        "title": "Detecting near-duplicates for web crawling",
+        "authors": ["Gurmeet Singh Manku", "Arvind Jain", "Anish Das Sarma"],
+        "venue": "Proceedings of the 16th International Conference on World Wide Web",
+        "pages": "141-150",
+        "published": "2007-05-08"
+      },
+      "sources_checked": [
+        "Crossref API",
+        "PDF complet lu: manku2007.pdf (9 pages), extraction texte pdftotext"
+      ],
+      "source_primary_accessible": true,
+      "sections_and_pages": [
+        {"section": "Abstract / 1. Introduction", "pages": "141"},
+        {"section": "2. Fingerprinting with SimHash", "pages": "141-142"},
+        {"section": "3. The Hamming Distance Problem", "pages": "142-144"},
+        {"section": "3.1 Design parameters / 3.1.1 Exploration / 3.1.2 Optimal number of tables", "pages": "142-143"},
+        {"section": "3.2 Compression of Fingerprints", "pages": "143"},
+        {"section": "3.3 Algorithm for Batch Queries", "pages": "144"},
+        {"section": "3.4 Previous Work", "pages": "144"},
+        {"section": "4. Experimental Results (4.1 Choice of parameters, 4.2 Distribution, 4.3 Scalability)", "pages": "144-145"},
+        {"section": "5. Duplicate Detection: A Survey", "pages": "145-147"},
+        {"section": "6. Future Explorations / References", "pages": "147-150"}
+      ],
+      "verified_claims": [
+        "SimHash (Charikar) est proposé pour la détection de quasi-doublons de pages web; sur 8 milliards de pages, des empreintes de 64 bits et une distance de Hamming k=3 sont jugées raisonnables (§1 p.141, §4.1 p.144).",
+        "Problème traité: étant donnés des fingerprints de f bits, identifier ceux qui diffèrent d'une requête d'au plus k bits (problème de distance de Hamming), en mode requête unique ou lot (§3 p.142).",
+        "Solution: t tables triées, permutations des positions de bits et blocs de bits placés en tête; probage des préfixes puis vérification de la distance de Hamming complète; compression des tables et algorithme distribué MapReduce pour le mode lot (§3.1-3.3 p.142-144).",
+        "La conception repose sur des empreintes supposées uniformes (avec non-uniformité induite par SimHash) et sur un seuil k fixé, pas sur une recherche exacte des k plus proches voisins."
+      ],
+      "differences_vs_our_work": [
+        "But: détection de quasi-doublons web à distance de Hamming bornée (k fixé, typiquement 3 pour 64 bits et 8B pages) versus notre récupération CBR top-k exacte/approchée avec contrôle des ex æquo (distance, index) et évaluation de la compétence.",
+        "Codes: SimHashCharikar par projections aléatoires sur des caractéristiques de documents versus nos codes binaires appris dépendants des données (ITQ, HashNetV3/HashNetFlex) sur des features 512-D.",
+        "Index: tables triées avec permutations/blocs et probage de préfixes exacts, compression Huffman/theta, conçu pour un très grand corpus web en batch; notre index HeCBR multi-sondes indexe des préfixes de m=16 bits dans L tables et compare aussi au balayage Hamming exact; le papier MIH (Norouzi) est la référence pour l'analyse exacte par sous-chaînes.",
+        "Maintenance: aucune maintenance de base de cas, aucune rétention E1 ni condensation E2, aucun couplage récupération-maintenance."
+      ]
+    },
+    {
+      "id": "norouzi2012",
+      "citation": "M. Norouzi, A. Punjani, D. J. Fleet, \"Fast search in Hamming space with multi-index hashing\", 2012 IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2012, pp. 3108-3115.",
+      "doi": "10.1109/CVPR.2012.6248043",
+      "crossref": {
+        "title": "Fast search in Hamming space with multi-index hashing",
+        "authors": ["M. Norouzi", "A. Punjani", "D. J. Fleet"],
+        "venue": "2012 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "pages": "3108-3115"
+      },
+      "sources_checked": [
+        "Crossref API + OpenAlex",
+        "PDF complet lu: norouzi2012.pdf (8 pages), extraction texte pdftotext"
+      ],
+      "source_primary_accessible": true,
+      "sections_and_pages": [
+        {"section": "Abstract / 1. Introduction", "pages": "3108-3109"},
+        {"section": "2. Multi-Index Hashing (proposition de sous-chaînes, Pigeonhole)", "pages": "3109-3110"},
+        {"section": "3. Performance Analysis (3.1 Optimal Substring Length, 3.2 Run-Time Complexity, 3.3 Storage Complexity)", "pages": "3110-3111"},
+        {"section": "4. K-Nearest Neighbors Search", "pages": "3111-3112"},
+        {"section": "5. Experiments (5.1 Datasets, 5.2 Results), Table 1 p.3113", "pages": "3112-3114"},
+        {"section": "6. Conclusion / References", "pages": "3114-3115"}
+      ],
+      "verified_claims": [
+        "Multi-index hashing (MIH): chaque code binaire h de b bits est partitionné en m sous-chaînes disjointes; on construit une table de hachage par sous-chaîne et on interroge les buckets à distance <= floor(r/m) dans chaque table, puis on vérifie la distance de Hamming complète pour éliminer les faux candidats (§2 p.3109-3110, proposition (1)).",
+        "Recherche exacte des r-voisins et K-NN en Hamming; pour des codes uniformes, choix optimal de la longueur de sous-chaîne s ≈ log2 n, complexité de requête sous-linéaire O(b n^{H(r/b)}/log2 n) lorsque r/b est petit, stockage O(nb + m n log2 n) (§3.1-3.3 p.3110-3111).",
+        "Extension au K-NN par rayon adaptatif par requête et vérification de la garantie; expériences sur 1M et 1B codes 64/128 bits (LSH/MLH), accélérations >100x vs scan linéaire pour 1B codes (§4-5, Table 1)."
+      ],
+      "differences_vs_our_work": [
+        "MIH est une structure de recherche exacte top-k en espace de Hamming pour des codes binaires quelconques (non supervisée, n'apprend pas les codes); notre travail apprend les codes (ITQ/HashNet) et adapte l'index à la récupération CBR, avec un index multi-sondes par préfixes de m=16 bits (L tables) évalué empiriquement et comparé à un MIH 4×16 bits dans les expériences.",
+        "MIH suppose des codes uniformément répartis pour ses bornes théoriques et cible les performances de recherche; notre contribution principale est le couplage entre récupération par codes appris et maintenance de base de cas (rétention E1 par collisions (code,label), condensation E2 par boules de Hamming, préservation de compétence, latence/mémoire).",
+        "Notre évaluation top-k traite explicitement les ex æquo (distance, index/base) et la couverture de boule; le rappel d'identité canonique n'est pas la même notion que le rappel exact de MIH.",
+        "L'article MIH ne traite ni flux, ni dérive, ni condensation, ni coût de mise à jour de la base."
+      ]
+    }
+  ]
+}

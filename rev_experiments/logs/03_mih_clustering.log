@@ -1,0 +1,31 @@
+Data: base=1000000 eval=300 base_class0=538092 base_class1=461908 eval_class0=150 eval_class1=150
+
+>>> Validation MIH base_n=10000 (subset of 1M codes)
+  validation elapsed=0.5s coverage d<=3: checked=0 viol=0 | d<=7: checked=0 viol=0
+  k= 1: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.65978 ties_mean=7.1 steps=0.89/0.11/0.00 cands=139
+  k= 5: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.63802 ties_mean=13.7 steps=0.61/0.37/0.02 cands=384
+  k=10: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.70030 ties_mean=21.0 steps=0.46/0.49/0.05 cands=710
+  k=20: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.72132 ties_mean=35.2 steps=0.28/0.59/0.13 cands=1562
+
+>>> Validation MIH base_n=100000 (subset of 1M codes)
+  validation elapsed=1.0s coverage d<=3: checked=0 viol=0 | d<=7: checked=0 viol=0
+  k= 1: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.39442 ties_mean=55.4 steps=0.97/0.03/0.00 cands=1292
+  k= 5: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.49518 ties_mean=61.7 steps=0.93/0.06/0.00 cands=1679
+  k=10: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.52427 ties_mean=71.5 steps=0.87/0.12/0.01 cands=2105
+  k=20: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.58654 ties_mean=86.7 steps=0.79/0.20/0.01 cands=2223
+
+>>> Validation MIH base_n=1000000 (subset of 1M codes)
+  validation elapsed=10.6s coverage d<=3: checked=1204641 viol=0 | d<=7: checked=3522127 viol=0
+  k= 1: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.24657 ties_mean=523.4 steps=1.00/0.00/0.00 cands=12557
+  k= 5: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.29047 ties_mean=546.7 steps=0.99/0.01/0.00 cands=12614
+  k=10: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.33600 ties_mean=556.9 steps=0.98/0.02/0.00 cands=12787
+  k=20: exact_match=1.0000 id_recall=1.0000 adm_prec=1.0000 ball_cov=0.39402 ties_mean=573.4 steps=0.96/0.04/0.00 cands=12968
+
+>>> Run MIH principal (base 1M, k=10)
+MIH main: build=0.40s | lat_med=0.81ms mean=1.34ms p95=4.56ms | F1=0.5613 | id_rec=1.0000 adm_prec=1.0000 ball_cov=0.33600 | ties_mean=556.92 max=32637 | cands=12786.7 steps=0.977/0.023/0.000
+Clustering r=0: kept=377852 (37.8%) classes={0: 204891, 1: 172961} build=0.14s coverage_ok=True F1=0.5013 lat_med=6.01ms
+Clustering r=1: kept=212633 (21.3%) classes={0: 114095, 1: 98538} build=30.90s coverage_ok=True F1=0.5455 lat_med=2.62ms
+Saved /teamspace/studios/this_studio/rev_experiments/results_03_mih_clustering.csv rows=35 cols=['experiment', 'base_n', 'k', 'radius', 'seed', 'control_type', 'n_queries', 'kept_n', 'kept_frac_pct', 'exact_distance_match_rate', 'identity_recall_canonical', 'admissible_precision', 'ball_coverage', 'tie_multiplicity_mean', 'tie_multiplicity_median', 'tie_multiplicity_max', 'step0_frac', 'step1_frac', 'step2_frac', 'fallback_rate', 'mean_candidates', 'coverage_d3_checked', 'coverage_d3_violations', 'coverage_d7_checked', 'coverage_d7_violations', 'notes', 'f1_macro', 'd10_mean', 'd10_median', 'lat_median_ms', 'lat_mean_ms', 'lat_p95_ms', 'build_time_s']
+Saved /teamspace/studios/this_studio/rev_experiments/results_03_mih_per_query.csv
+Saved /teamspace/studios/this_studio/rev_experiments/clusters_03_kept_indices.npz
+Elapsed: 142.3s

@@ -1,0 +1,22 @@
+slides: 399 class counts: Counter({0: 239, 1: 160})
+prefix counts: Counter({'normal': 159, 'test': 129, 'tumor': 111})
+paper split sizes base/val/test: 305 54 40
+xml ids: 160 prefix: Counter({'tumor': 111, 'test': 49})
+base: n=305 labels={0: 183, 1: 122} prefixes={'normal': 117, 'tumor': 83, 'test': 105} with_xml=122 xml_prefix={'tumor': 83, 'test': 39}
+  xml ids sample: ['test_001', 'test_004', 'test_010', 'test_011', 'test_021', 'test_026', 'test_029', 'test_030', 'test_033', 'test_038', 'test_040', 'test_046', 'test_048', 'test_051', 'test_052', 'test_061', 'test_064', 'test_065', 'test_066', 'test_068']
+val: n=54 labels={0: 32, 1: 22} prefixes={'test': 12, 'tumor': 17, 'normal': 25} with_xml=22 xml_prefix={'tumor': 17, 'test': 5}
+  xml ids sample: ['test_008', 'test_016', 'test_075', 'test_110', 'test_122', 'tumor_003', 'tumor_016', 'tumor_025', 'tumor_031', 'tumor_032', 'tumor_040', 'tumor_044', 'tumor_046', 'tumor_057', 'tumor_069', 'tumor_074', 'tumor_076', 'tumor_085', 'tumor_088', 'tumor_089']
+test: n=40 labels={0: 24, 1: 16} prefixes={'test': 12, 'tumor': 11, 'normal': 17} with_xml=16 xml_prefix={'tumor': 11, 'test': 5}
+  xml ids sample: ['test_002', 'test_013', 'test_027', 'test_102', 'test_108', 'tumor_011', 'tumor_033', 'tumor_041', 'tumor_050', 'tumor_055', 'tumor_063', 'tumor_064', 'tumor_079', 'tumor_080', 'tumor_095', 'tumor_102']
+xml not in slides: [] 0
+annotation groups overall: {'Tumor': 3781, 'Exclusion': 525, 'None': 1}
+slides by group: {'Tumor': 160, 'Exclusion': 31, 'None': 1}
+sample per-slide groups: [('test_001', {'Tumor': 30}), ('test_002', {'Tumor': 23}), ('test_004', {'Tumor': 3}), ('test_008', {'Tumor': 7}), ('test_010', {'Tumor': 2}), ('test_011', {'Tumor': 9}), ('test_013', {'Tumor': 2}), ('test_016', {'Exclusion': 1, 'Tumor': 51})]
+exclusion-only slides: 0
+image sizes parsed: 399 total GiB: 700.8247174862772
+base xml slides sizes: n=122 total_GiB=224.56 min_MiB=428 max_MiB=3495
+  sizes MiB: [(427.5, 'test_065'), (521.1, 'tumor_091'), (568.6, 'test_046'), (783.4, 'test_116'), (799.6, 'tumor_084'), (879.6, 'test_084'), (893.6, 'tumor_075'), (977.9, 'test_079'), (1079.8, 'tumor_082'), (1080.5, 'tumor_107'), (1089.2, 'test_001'), (1119.0, 'tumor_081'), (1184.0, 'test_094'), (1203.4, 'tumor_087'), (1225.8, 'tumor_093')]
+val xml slides sizes: n=22 total_GiB=41.68 min_MiB=984 max_MiB=2999
+  sizes MiB: [(983.9, 'test_122'), (1392.1, 'tumor_057'), (1418.2, 'tumor_031'), (1454.0, 'tumor_016'), (1475.3, 'test_110'), (1492.3, 'test_008'), (1646.2, 'tumor_100'), (1656.8, 'tumor_085'), (1702.5, 'tumor_069'), (1719.5, 'test_075'), (1726.7, 'test_016'), (1953.1, 'tumor_025'), (1986.9, 'tumor_074'), (2138.9, 'tumor_044'), (2202.3, 'tumor_088')]
+test xml slides sizes: n=16 total_GiB=32.71 min_MiB=1156 max_MiB=3789
+  sizes MiB: [(1156.5, 'test_013'), (1260.7, 'test_108'), (1569.2, 'tumor_064'), (1646.1, 'test_102'), (1770.1, 'tumor_080'), (1817.0, 'test_027'), (1841.4, 'tumor_079'), (1860.4, 'tumor_055'), (1874.3, 'tumor_011'), (2023.1, 'tumor_041'), (2031.3, 'test_002'), (2181.8, 'tumor_033'), (2367.1, 'tumor_050'), (2875.6, 'tumor_095'), (3432.0, 'tumor_063')]

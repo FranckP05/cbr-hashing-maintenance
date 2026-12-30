@@ -1,0 +1,28 @@
+Disjoint test split: drift_slides=25 (pos=10, neg=15) eval_slides=15 (pos=6, neg=9)
+Eval slides: normal_053(y=0,n=16080), normal_075(y=0,n=10310), normal_094(y=0,n=8411), normal_104(y=0,n=20953), normal_151(y=0,n=14723), normal_153(y=0,n=10537), test_027(y=1,n=8273), test_047(y=0,n=10478), test_091(y=0,n=4199), test_108(y=1,n=5869), test_109(y=0,n=16080), tumor_050(y=1,n=10676), tumor_080(y=1,n=10159), tumor_095(y=1,n=31790), tumor_102(y=1,n=39779)
+Drift slides: normal_002(y=0,n=2532), normal_015(y=0,n=6160), normal_021(y=0,n=568), normal_072(y=0,n=9741), normal_089(y=0,n=22509), normal_101(y=0,n=14982), normal_105(y=0,n=13107), normal_108(y=0,n=2124), normal_118(y=0,n=15193), normal_123(y=0,n=11648), normal_132(y=0,n=16980), test_002(y=1,n=10291), test_013(y=1,n=4014), test_035(y=0,n=9848), test_072(y=0,n=4224), test_086(y=0,n=13247), test_102(y=1,n=12036), test_130(y=0,n=7057), tumor_011(y=1,n=8254), tumor_033(y=1,n=10318), tumor_041(y=1,n=9551), tumor_055(y=1,n=9628), tumor_063(y=1,n=15590), tumor_064(y=1,n=5642), tumor_079(y=1,n=16432)
+Wave0: slides=59 cases=154063 class0=121272 class1=32791
+Eval queries: n=300 class0=150 class1=150 (availability: pos=106546, neg=111771)
+Wave 1 (steady, budget=12500): slides_used=75 sampled_actual=12462 (requested=12500, class0=8110, class1=4352)
+Wave  1 (steady) | add_all   | base= 166525 (c0=129382, c1=37143) | new= 12462 | F1=0.3912 | lat=1.98ms
+Wave  1 (steady) | retention | base= 161658 (c0=125900, c1=35758) | new=  7595 | F1=0.3912 | lat=2.07ms
+Wave  1 (steady) | ret_cond  | base= 115317 (c0=86715, c1=28602) | new=  7595 | F1=0.3887 | lat=1.53ms
+Wave 2 (steady, budget=12500): slides_used=75 sampled_actual=12465 (requested=12500, class0=6557, class1=5908)
+Wave  2 (steady) | add_all   | base= 178990 (c0=135939, c1=43051) | new= 12465 | F1=0.4234 | lat=2.31ms
+Wave  2 (steady) | retention | base= 169367 (c0=129624, c1=39743) | new=  7709 | F1=0.4152 | lat=2.10ms
+Wave  2 (steady) | ret_cond  | base= 123026 (c0=90439, c1=32587) | new=  7709 | F1=0.4211 | lat=1.37ms
+Wave 3 (steady, budget=12500): slides_used=75 sampled_actual=12460 (requested=12500, class0=6270, class1=6190)
+Wave  3 (steady) | add_all   | base= 191450 (c0=142209, c1=49241) | new= 12460 | F1=0.4295 | lat=2.38ms
+Wave  3 (steady) | retention | base= 176751 (c0=133075, c1=43676) | new=  7384 | F1=0.3711 | lat=2.13ms
+Wave  3 (steady) | ret_cond  | base= 130410 (c0=93890, c1=36520) | new=  7384 | F1=0.4400 | lat=1.49ms
+Wave 4 (steady, budget=12500): slides_used=75 sampled_actual=12462 (requested=12500, class0=6417, class1=6045)
+Wave  4 (steady) | add_all   | base= 203912 (c0=148626, c1=55286) | new= 12462 | F1=0.4387 | lat=2.47ms
+Wave  4 (steady) | retention | base= 183655 (c0=136571, c1=47084) | new=  6904 | F1=0.4087 | lat=2.27ms
+Wave  4 (steady) | ret_cond  | base= 137314 (c0=97386, c1=39928) | new=  6904 | F1=0.4816 | lat=1.66ms
+Wave 5 (DRIFT, budget=50000): slides_used=25 sampled_actual=49987 (requested=50000, class0=29777, class1=20210)
+Wave  5 (DRIFT ) | add_all   | base= 253899 (c0=178403, c1=75496) | new= 49987 | F1=0.4874 | lat=3.03ms
+Wave  5 (DRIFT ) | retention | base= 211073 (c0=152822, c1=58251) | new= 27418 | F1=0.4107 | lat=2.43ms
+Wave  5 (DRIFT ) | ret_cond  | base= 164732 (c0=113637, c1=51095) | new= 27418 | F1=0.4601 | lat=2.02ms
+Saved /teamspace/studios/this_studio/rev_experiments/results_05_e3_drift_fixed.csv rows=15 cols=['wave', 'wave_kind', 'is_drift', 'regime', 'base_n', 'base_class0', 'base_class1', 'base_class0_before', 'base_class1_before', 'wave_budget_requested', 'wave_sampled_n', 'wave_sampled_class0', 'wave_sampled_class1', 'wave_kept_new_n', 'wave_kept_new_class0', 'wave_kept_new_class1', 'eval_n', 'eval_class0', 'eval_class1', 'f1_macro', 'lat_median_ms', 'lat_mean_ms', 'lat_p95_ms', 'build_and_eval_s', 'elapsed_s']
+Saved /teamspace/studios/this_studio/rev_experiments/manifest_05_e3.json
+Total elapsed: 128.1s

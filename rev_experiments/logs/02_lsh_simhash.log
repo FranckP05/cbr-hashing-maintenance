@@ -1,0 +1,15 @@
+Data ready: base=1000000 eval=300 (c0=150, c1=150) warmup=3
+Ground truth L2 top-10 built in 6.9s
+LinearScan (1M): lat_med=109.46ms mean=111.45ms | Recall@10=1.0000 | F1=0.5457
+SimHash K= 8 L= 5 (uncapped): build=2.2s | lat_med=127.40ms mean=131.42ms | cand_frac=0.9972 | Recall@10=0.9963 | F1=0.5457
+SimHash K= 8 L=20 (uncapped): build=9.4s | lat_med=167.21ms mean=171.07ms | cand_frac=0.9990 | Recall@10=0.9963 | F1=0.5457
+SimHash K=12 L= 5 (uncapped): build=2.4s | lat_med=117.23ms mean=121.72ms | cand_frac=0.9398 | Recall@10=0.9963 | F1=0.5457
+SimHash K=12 L=20 (uncapped): build=9.3s | lat_med=148.23ms mean=151.12ms | cand_frac=0.9661 | Recall@10=0.9963 | F1=0.5457
+SimHash K=12 L=40 (uncapped): build=17.1s | lat_med=189.21ms mean=191.84ms | cand_frac=0.9930 | Recall@10=0.9963 | F1=0.5457
+SimHash K=16 L=10 (uncapped): build=5.4s | lat_med=113.53ms mean=113.89ms | cand_frac=0.9412 | Recall@10=0.9967 | F1=0.5457
+SimHash K=16 L=40 (uncapped): build=19.0s | lat_med=183.23ms mean=183.95ms | cand_frac=0.9717 | Recall@10=0.9963 | F1=0.5457
+SimHash K=20 L=40 (uncapped): build=21.7s | lat_med=172.53ms mean=174.53ms | cand_frac=0.9517 | Recall@10=0.9970 | F1=0.5457
+SimHash K=24 L=40 (uncapped): build=21.7s | lat_med=164.00ms mean=166.67ms | cand_frac=0.9536 | Recall@10=0.9960 | F1=0.5457
+Saved /teamspace/studios/this_studio/rev_experiments/results_02_lsh_simhash.csv rows=10 cols=['method', 'variant', 'K', 'L', 'seed', 'n_base', 'n_queries', 'warmup_queries', 'build_s', 'lat_median_ms', 'lat_mean_ms', 'lat_p95_ms', 'cand_frac_mean', 'cand_frac_p95', 'recall10', 'f1_macro', 'max_candidates_limit', 'truncated_queries', 'notes']
+Saved /teamspace/studios/this_studio/rev_experiments/manifest_02_lsh_simhash.json
+Elapsed: 605.2s

@@ -1,0 +1,2 @@
+base_n,eval_n,k,n_unique_codes,n_unique_code_label,f1_macro_canonical,f1_macro_legacy_argpartition,elapsed_canonical_s,elapsed_legacy_s,tie_break
+1000000,300,10,304824,377852,0.561261,0.540181,4.49,4.7,"(distance Hamming ASC, indice ASC) pour canonique; argpartition sans tie-break pour legacy"

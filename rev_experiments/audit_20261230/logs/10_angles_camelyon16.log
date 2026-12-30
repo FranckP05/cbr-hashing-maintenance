@@ -1,0 +1,22 @@
+=== Analyse 2 — angles Camelyon16 (protocole M3 07) ===
+Date UTC: 2026-12-30T03:11:21.222098+00:00
+Python: 3.12.11, numpy=1.26.4, pandas=2.1.4, sklearn=1.3.2
+>>> SHA256 du cache Camelyon16 (10007439568 octets)...
+    sha256=230d3afeda5cc493fdf68993178e93881efc020706c2ff01fca144098015feaf (11.7s)
+>>> Chargement du cache pickle (399 lames)...
+    chargé en 8.0s, 399 lames
+    N_total=4886434, class_counts={0: 2637490, 1: 2248944}, d=512
+>>> Moyenne globale des features (toutes les lignes)...
+    moyenne calculée en 1.6s | ||mean||=19.193466
+>>> Tirage M3: 20300 indices sans remise (seed=42)
+    features du split extraites: (20300, 512) en 0.2s
+    paires seed=42: n=20000 extraites en 0.3s
+    paires seed=7: n=20000 extraites en 0.3s
+    paires seed=123: n=20000 extraites en 0.3s
+    paires seed=2024: n=20000 extraites en 0.3s
+    paires seed=99: n=20000 extraites en 0.3s
+>>> Cache libéré; calculs des variantes centré / non centré
+Camelyon16 centered=False: 1NN=1.42° top10=1.59° rand=10.10° rho=0.1538 [0.1519,0.1553]
+Camelyon16 centered=True: 1NN=15.66° top10=17.37° rand=84.89° rho=0.1591 [0.1575,0.1602]
+
+Saved /teamspace/studios/this_studio/rev_experiments/audit_20261230/manifests/manifest_10_angles_camelyon16.json; elapsed=24.9s

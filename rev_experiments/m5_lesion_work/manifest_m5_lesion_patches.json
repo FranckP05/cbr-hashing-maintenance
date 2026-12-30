@@ -1,0 +1,509 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/m5_lesion_select_patches.py",
+  "date_utc": "2026-12-24T19:07:41Z",
+  "dataset": "CAMELYON16 public S3 s3://camelyon-dataset/CAMELYON16/ (CC0)",
+  "roles_slides": {
+    "base": [
+      "test_114",
+      "test_073",
+      "tumor_058",
+      "test_026"
+    ],
+    "stream": [
+      "tumor_078",
+      "test_040"
+    ],
+    "val": [
+      "test_016",
+      "tumor_031"
+    ],
+    "test": [
+      "tumor_064",
+      "tumor_011",
+      "test_027",
+      "test_002",
+      "test_108",
+      "tumor_102"
+    ]
+  },
+  "non_exhaustive_excluded": [
+    "tumor_010",
+    "tumor_015",
+    "tumor_018",
+    "tumor_020",
+    "tumor_025",
+    "tumor_029",
+    "tumor_033",
+    "tumor_034",
+    "tumor_044",
+    "tumor_046",
+    "tumor_051",
+    "tumor_054",
+    "tumor_055",
+    "tumor_056",
+    "tumor_067",
+    "tumor_079",
+    "tumor_085",
+    "tumor_092",
+    "tumor_095",
+    "tumor_110"
+  ],
+  "paper_split_seed": 42,
+  "patch": {
+    "read_level": 1,
+    "read_size_px": 224,
+    "stride_level0": 448,
+    "effective_mpp": "level1; ~0.45 um/px (20x)",
+    "label_rule": "positive if XML Tumor-Exclusion coverage >= 0.50; negative if coverage == 0 and tissue mask coverage >= 0.50; partial (0<cov<0.5) and background excluded; exhaustive slides only"
+  },
+  "target_per_class_per_slide": 120,
+  "sampling_seed_base": 20261224,
+  "per_slide": [
+    {
+      "role": "base",
+      "slide_id": "test_114",
+      "wsi_dims": [
+        110592,
+        96768
+      ],
+      "tissue_grid": [
+        13824,
+        12096
+      ],
+      "grid_rows": 216,
+      "grid_cols": 246,
+      "available_positive": 8217,
+      "available_negative": 13894,
+      "available_partial": 903,
+      "available_background": 30122,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.998,
+      "overlay": "test_114_overlay.png/test_114_crops.png",
+      "xml_counts": {
+        "Polygon": 96
+      },
+      "xml_groups": {
+        "Tumor": 84,
+        "Exclusion": 12
+      },
+      "n_tumor_polys": 84,
+      "n_excl_polys": 12
+    },
+    {
+      "role": "base",
+      "slide_id": "test_073",
+      "wsi_dims": [
+        159744,
+        86016
+      ],
+      "tissue_grid": [
+        19968,
+        10752
+      ],
+      "grid_rows": 192,
+      "grid_cols": 356,
+      "available_positive": 3461,
+      "available_negative": 18176,
+      "available_partial": 599,
+      "available_background": 46116,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9969,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 24
+      },
+      "xml_groups": {
+        "Tumor": 24
+      },
+      "n_tumor_polys": 24,
+      "n_excl_polys": 0
+    },
+    {
+      "role": "base",
+      "slide_id": "tumor_058",
+      "wsi_dims": [
+        97792,
+        221184
+      ],
+      "tissue_grid": [
+        12224,
+        27648
+      ],
+      "grid_rows": 493,
+      "grid_cols": 218,
+      "available_positive": 1753,
+      "available_negative": 5441,
+      "available_partial": 186,
+      "available_background": 100094,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9984,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 15
+      },
+      "xml_groups": {
+        "Tumor": 15
+      },
+      "n_tumor_polys": 15,
+      "n_excl_polys": 0
+    },
+    {
+      "role": "base",
+      "slide_id": "test_026",
+      "wsi_dims": [
+        98304,
+        103936
+      ],
+      "tissue_grid": [
+        12288,
+        12992
+      ],
+      "grid_rows": 232,
+      "grid_cols": 219,
+      "available_positive": 1357,
+      "available_negative": 25499,
+      "available_partial": 716,
+      "available_background": 23236,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9872,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 307
+      },
+      "xml_groups": {
+        "Tumor": 303,
+        "Exclusion": 4
+      },
+      "n_tumor_polys": 303,
+      "n_excl_polys": 4
+    },
+    {
+      "role": "stream",
+      "slide_id": "tumor_078",
+      "wsi_dims": [
+        94208,
+        111104
+      ],
+      "tissue_grid": [
+        11776,
+        13888
+      ],
+      "grid_rows": 248,
+      "grid_cols": 210,
+      "available_positive": 4882,
+      "available_negative": 17054,
+      "available_partial": 1282,
+      "available_background": 28862,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9935,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 96
+      },
+      "xml_groups": {
+        "Tumor": 69,
+        "Exclusion": 27
+      },
+      "n_tumor_polys": 69,
+      "n_excl_polys": 27
+    },
+    {
+      "role": "stream",
+      "slide_id": "test_040",
+      "wsi_dims": [
+        97792,
+        221696
+      ],
+      "tissue_grid": [
+        12224,
+        27712
+      ],
+      "grid_rows": 494,
+      "grid_cols": 218,
+      "available_positive": 1878,
+      "available_negative": 5374,
+      "available_partial": 456,
+      "available_background": 99984,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9935,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 78
+      },
+      "xml_groups": {
+        "Tumor": 34,
+        "Exclusion": 44
+      },
+      "n_tumor_polys": 34,
+      "n_excl_polys": 44
+    },
+    {
+      "role": "val",
+      "slide_id": "test_016",
+      "wsi_dims": [
+        110592,
+        93184
+      ],
+      "tissue_grid": [
+        13824,
+        11648
+      ],
+      "grid_rows": 208,
+      "grid_cols": 246,
+      "available_positive": 3390,
+      "available_negative": 26224,
+      "available_partial": 548,
+      "available_background": 21006,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.997,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 52
+      },
+      "xml_groups": {
+        "Exclusion": 1,
+        "Tumor": 51
+      },
+      "n_tumor_polys": 51,
+      "n_excl_polys": 1
+    },
+    {
+      "role": "val",
+      "slide_id": "tumor_031",
+      "wsi_dims": [
+        97792,
+        221184
+      ],
+      "tissue_grid": [
+        12224,
+        27648
+      ],
+      "grid_rows": 493,
+      "grid_cols": 218,
+      "available_positive": 624,
+      "available_negative": 3797,
+      "available_partial": 429,
+      "available_background": 102624,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9863,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 86
+      },
+      "xml_groups": {
+        "Tumor": 72,
+        "Exclusion": 14
+      },
+      "n_tumor_polys": 72,
+      "n_excl_polys": 14
+    },
+    {
+      "role": "test",
+      "slide_id": "tumor_064",
+      "wsi_dims": [
+        97792,
+        220672
+      ],
+      "tissue_grid": [
+        12224,
+        27584
+      ],
+      "grid_rows": 492,
+      "grid_cols": 218,
+      "available_positive": 663,
+      "available_negative": 14245,
+      "available_partial": 263,
+      "available_background": 92085,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9921,
+      "overlay": "tumor_064_overlay.png/tumor_064_crops.png",
+      "xml_counts": {
+        "Polygon": 35
+      },
+      "xml_groups": {
+        "Tumor": 11,
+        "Exclusion": 24
+      },
+      "n_tumor_polys": 11,
+      "n_excl_polys": 24
+    },
+    {
+      "role": "test",
+      "slide_id": "tumor_011",
+      "wsi_dims": [
+        97792,
+        221184
+      ],
+      "tissue_grid": [
+        12224,
+        27648
+      ],
+      "grid_rows": 493,
+      "grid_cols": 218,
+      "available_positive": 1022,
+      "available_negative": 17112,
+      "available_partial": 337,
+      "available_background": 89003,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9941,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 63
+      },
+      "xml_groups": {
+        "Tumor": 63
+      },
+      "n_tumor_polys": 63,
+      "n_excl_polys": 0
+    },
+    {
+      "role": "test",
+      "slide_id": "test_027",
+      "wsi_dims": [
+        97792,
+        221184
+      ],
+      "tissue_grid": [
+        12224,
+        27648
+      ],
+      "grid_rows": 493,
+      "grid_cols": 218,
+      "available_positive": 222,
+      "available_negative": 10656,
+      "available_partial": 50,
+      "available_background": 96546,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.996,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 2
+      },
+      "xml_groups": {
+        "Tumor": 1,
+        "Exclusion": 1
+      },
+      "n_tumor_polys": 1,
+      "n_excl_polys": 1
+    },
+    {
+      "role": "test",
+      "slide_id": "test_002",
+      "wsi_dims": [
+        97792,
+        221184
+      ],
+      "tissue_grid": [
+        12224,
+        27648
+      ],
+      "grid_rows": 493,
+      "grid_cols": 218,
+      "available_positive": 180,
+      "available_negative": 16473,
+      "available_partial": 90,
+      "available_background": 90731,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9903,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 23
+      },
+      "xml_groups": {
+        "Tumor": 23
+      },
+      "n_tumor_polys": 23,
+      "n_excl_polys": 0
+    },
+    {
+      "role": "test",
+      "slide_id": "test_108",
+      "wsi_dims": [
+        97792,
+        221184
+      ],
+      "tissue_grid": [
+        12224,
+        27648
+      ],
+      "grid_rows": 493,
+      "grid_cols": 218,
+      "available_positive": 53,
+      "available_negative": 9317,
+      "available_partial": 29,
+      "available_background": 98075,
+      "sampled_positive": 53,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9904,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 4
+      },
+      "xml_groups": {
+        "Tumor": 4
+      },
+      "n_tumor_polys": 4,
+      "n_excl_polys": 0
+    },
+    {
+      "role": "test",
+      "slide_id": "tumor_102",
+      "wsi_dims": [
+        217088,
+        103936
+      ],
+      "tissue_grid": [
+        27136,
+        12992
+      ],
+      "grid_rows": 232,
+      "grid_cols": 484,
+      "available_positive": 1610,
+      "available_negative": 43601,
+      "available_partial": 633,
+      "available_background": 66444,
+      "sampled_positive": 120,
+      "sampled_negative": 120,
+      "xml_vs_official_mask_tumor_iou": 0.9921,
+      "overlay": "",
+      "xml_counts": {
+        "Polygon": 53
+      },
+      "xml_groups": {
+        "Tumor": 53
+      },
+      "n_tumor_polys": 53,
+      "n_excl_polys": 0
+    }
+  ],
+  "n_sampled": {
+    "base": 960,
+    "stream": 480,
+    "val": 480,
+    "test": 1373
+  },
+  "n_sampled_by_class": {
+    "base_y0": 480,
+    "base_y1": 480,
+    "stream_y0": 240,
+    "stream_y1": 240,
+    "val_y0": 240,
+    "val_y1": 240,
+    "test_y0": 720,
+    "test_y1": 653
+  },
+  "manifest_csv": "/teamspace/studios/this_studio/rev_experiments/m5_lesion_work/m5_lesion_patch_manifest.csv",
+  "splits_npz": "/teamspace/studios/this_studio/rev_experiments/m5_lesion_work/splits_m5_lesion.npz"
+}

@@ -1,0 +1,45 @@
+=== base top by tumor area ===
+test_105     size= 2631.2MiB tumor= 276.12mm2 excl= 12.34 equiv_patches~ 125235 nT=18 nE=10
+test_021     size= 2609.9MiB tumor= 182.24mm2 excl=  0.00 equiv_patches~  86524 nT=25 nE=0
+test_090     size= 2622.0MiB tumor= 115.05mm2 excl=  0.00 equiv_patches~  54625 nT=52 nE=0
+test_114     size= 1754.5MiB tumor=  84.77mm2 excl=  0.36 equiv_patches~  40073 nT=84 nE=12
+test_113     size= 2073.9MiB tumor=  70.78mm2 excl=  3.05 equiv_patches~  32156 nT=8 nE=27
+tumor_078    size= 1627.0MiB tumor=  50.81mm2 excl=  1.09 equiv_patches~  23605 nT=69 nE=27
+tumor_009    size= 2352.1MiB tumor=  43.57mm2 excl=  0.00 equiv_patches~  20685 nT=6 nE=0
+tumor_026    size= 2596.7MiB tumor=  41.32mm2 excl=  0.00 equiv_patches~  19617 nT=20 nE=0
+test_073     size= 1482.8MiB tumor=  35.52mm2 excl=  0.00 equiv_patches~  16863 nT=24 nE=0
+tumor_047    size= 2464.3MiB tumor=  30.62mm2 excl=  0.00 equiv_patches~  14538 nT=67 nE=0
+test_040     size= 1647.6MiB tumor=  19.51mm2 excl=  0.58 equiv_patches~   8989 nT=34 nE=44
+test_071     size= 1677.6MiB tumor=  18.84mm2 excl=  0.00 equiv_patches~   8944 nT=78 nE=0
+tumor_058    size= 1301.3MiB tumor=  18.09mm2 excl=  0.00 equiv_patches~   8590 nT=15 nE=0
+test_026     size= 1354.8MiB tumor=  15.18mm2 excl=  0.75 equiv_patches~   6850 nT=303 nE=4
+tumor_068    size= 2228.4MiB tumor=  12.67mm2 excl=  0.00 equiv_patches~   6017 nT=39 nE=0
+=== val top by tumor area ===
+tumor_076    size= 2295.9MiB tumor= 119.94mm2 excl=  0.00 equiv_patches~  56942 nT=38 nE=0
+tumor_089    size= 2855.3MiB tumor=  89.45mm2 excl=  0.00 equiv_patches~  42470 nT=116 nE=0
+test_016     size= 1726.7MiB tumor=  34.93mm2 excl=  0.02 equiv_patches~  16578 nT=51 nE=1
+tumor_088    size= 2202.3MiB tumor=   9.23mm2 excl=  0.08 equiv_patches~   4345 nT=19 nE=7
+tumor_016    size= 1454.0MiB tumor=   8.35mm2 excl=  0.12 equiv_patches~   3909 nT=7 nE=2
+tumor_031    size= 1418.2MiB tumor=   6.64mm2 excl=  0.26 equiv_patches~   3028 nT=72 nE=14
+test_075     size= 1719.5MiB tumor=   5.79mm2 excl=  0.00 equiv_patches~   2750 nT=53 nE=0
+tumor_106    size= 2377.6MiB tumor=   3.12mm2 excl=  0.00 equiv_patches~   1479 nT=228 nE=0
+tumor_069    size= 1702.5MiB tumor=   0.50mm2 excl=  0.00 equiv_patches~    237 nT=3 nE=0
+tumor_074    size= 1986.9MiB tumor=   0.42mm2 excl=  0.00 equiv_patches~    201 nT=8 nE=0
+test_122     size=  983.9MiB tumor=   0.42mm2 excl=  0.00 equiv_patches~    201 nT=23 nE=0
+tumor_003    size= 2243.4MiB tumor=   0.36mm2 excl=  0.00 equiv_patches~    172 nT=13 nE=1
+tumor_100    size= 1646.2MiB tumor=   0.29mm2 excl=  0.00 equiv_patches~    136 nT=2 nE=0
+tumor_032    size= 2606.1MiB tumor=   0.16mm2 excl=  0.00 equiv_patches~     76 nT=4 nE=0
+test_008     size= 1492.3MiB tumor=   0.13mm2 excl=  0.00 equiv_patches~     62 nT=7 nE=0
+=== test top by tumor area ===
+tumor_102    size= 3788.8MiB tumor=  16.54mm2 excl=  0.00 equiv_patches~   7855 nT=53 nE=0
+tumor_011    size= 1874.3MiB tumor=  10.59mm2 excl=  0.00 equiv_patches~   5028 nT=63 nE=0
+tumor_064    size= 1569.2MiB tumor=   7.17mm2 excl=  0.31 equiv_patches~   3254 nT=11 nE=24
+test_027     size= 1817.0MiB tumor=   2.34mm2 excl=  0.07 equiv_patches~   1079 nT=1 nE=1
+test_002     size= 2031.3MiB tumor=   1.82mm2 excl=  0.00 equiv_patches~    864 nT=23 nE=0
+test_108     size= 1260.7MiB tumor=   0.57mm2 excl=  0.00 equiv_patches~    268 nT=4 nE=0
+tumor_050    size= 2367.1MiB tumor=   0.34mm2 excl=  0.00 equiv_patches~    163 nT=6 nE=0
+test_102     size= 1646.1MiB tumor=   0.33mm2 excl=  0.00 equiv_patches~    156 nT=89 nE=0
+tumor_080    size= 1770.1MiB tumor=   0.31mm2 excl=  0.00 equiv_patches~    147 nT=12 nE=0
+tumor_041    size= 2023.1MiB tumor=   0.13mm2 excl=  0.00 equiv_patches~     63 nT=6 nE=0
+tumor_063    size= 3432.0MiB tumor=   0.07mm2 excl=  0.00 equiv_patches~     35 nT=3 nE=0
+test_013     size= 1156.5MiB tumor=   0.02mm2 excl=  0.00 equiv_patches~      8 nT=2 nE=0

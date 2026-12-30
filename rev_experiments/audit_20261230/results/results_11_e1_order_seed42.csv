@@ -1,0 +1,2 @@
+order_seed,base_n,stream_n,kept_n,rejected_n,rejected_pct,rejected_by_base_n,rejected_by_base_pct,rejected_within_stream_n,rejected_within_stream_pct,kept_class0,kept_class1,base_after_n,f1_macro_canonical,eval_elapsed_s
+42,1000000,100000,24780,75220,75.22,74771,74.771,449,0.449,12691,12089,1024780,0.565364,4.78

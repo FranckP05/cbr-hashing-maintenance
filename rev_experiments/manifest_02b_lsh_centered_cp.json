@@ -1,0 +1,16 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/02b_lsh_centered_and_cp.py",
+  "dataset": "Camelyon16 512-D L2-normalized, 1M base, 100 stratified queries",
+  "split_seeds": {
+    "split_seed": 42,
+    "base_seed": 53,
+    "query_seed": 49
+  },
+  "warmup_queries": 3,
+  "timing": "une passe chronometree par requete apres warmup; mediane/moyenne/p95",
+  "centering_variant": "SimHash centr\u00e9 s\u00e9par\u00e9 (mu estim\u00e9 sur la base, renormalisation L2); ne remplace pas la config non centr\u00e9e",
+  "cross_polytope_cap": "max_candidates=len(X_base)=1,000,000; aucune troncature possible; truncated_queries v\u00e9rifi\u00e9 = 0",
+  "limitations": "100 requ\u00eates pour ce balayage rapide; ne pas pr\u00e9tendre \u00e0 une impossibilit\u00e9 g\u00e9n\u00e9rale de LSH; d\u00e9crire le domaine explor\u00e9",
+  "rows_csv": "/teamspace/studios/this_studio/rev_experiments/results_02b_lsh_centered_cp.csv",
+  "elapsed_s": 1648.6
+}

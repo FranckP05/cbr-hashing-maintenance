@@ -1,0 +1,17 @@
+Data ready: base=1000000 eval=100 (c0=50, c1=50) warmup=3
+Ground truths built (uncentered + centered)
+LinearScan exact_L2_uncentered: lat_med=115.65ms mean=119.73ms | Recall@10=0.9920 | F1=0.5385
+LinearScan exact_L2_centered: lat_med=111.04ms mean=112.45ms | Recall@10=1.0000 | F1=0.5840
+SimHash-Centered K= 8 L= 5: build=2.0s lat_med=168.29ms mean=167.98ms | cand_frac=0.2583 | Recall@10=0.9640 | F1=0.5840
+SimHash-Centered K=12 L= 5: build=2.7s lat_med= 86.82ms mean=119.55ms | cand_frac=0.1651 | Recall@10=0.8480 | F1=0.5756
+SimHash-Centered K=12 L=20: build=10.4s lat_med=150.89ms mean=207.21ms | cand_frac=0.2693 | Recall@10=0.9920 | F1=0.5710
+SimHash-Centered K=16 L=10: build=7.6s lat_med= 72.89ms mean=106.50ms | cand_frac=0.1547 | Recall@10=0.8640 | F1=0.5756
+SimHash-Centered K=16 L=40: build=21.2s lat_med=120.04ms mean=140.77ms | cand_frac=0.2322 | Recall@10=0.9900 | F1=0.5756
+SimHash-Centered K=20 L=40: build=24.2s lat_med= 85.26ms mean=115.76ms | cand_frac=0.1781 | Recall@10=0.9710 | F1=0.5756
+CrossPolytope K=1 L= 5 P= 1: build=62.5s lat_med=623.20ms mean=618.69ms | cand_frac=0.9632 | Recall@10=0.9940 | F1=0.5385 | truncated=0
+CrossPolytope K=2 L=10 P= 4: build=252.9s lat_med=741.13ms mean=720.93ms | cand_frac=0.9553 | Recall@10=0.9920 | F1=0.5385 | truncated=0
+CrossPolytope K=2 L=10 P=16: build=237.1s lat_med=797.29ms mean=788.32ms | cand_frac=0.9712 | Recall@10=0.9940 | F1=0.5385 | truncated=0
+CrossPolytope K=2 L=20 P=16: build=528.9s lat_med=1214.53ms mean=1199.61ms | cand_frac=1.0000 | Recall@10=0.9920 | F1=0.5385 | truncated=0
+Saved /teamspace/studios/this_studio/rev_experiments/results_02b_lsh_centered_cp.csv rows=12 cols=['method', 'variant', 'K', 'L', 'P', 'seed', 'n_base', 'n_queries', 'warmup_queries', 'build_s', 'lat_median_ms', 'lat_mean_ms', 'lat_p95_ms', 'cand_frac_mean', 'cand_frac_p95', 'recall10', 'f1_macro', 'max_candidates_limit', 'truncated_queries', 'notes']
+Saved /teamspace/studios/this_studio/rev_experiments/manifest_02b_lsh_centered_cp.json
+Elapsed: 1648.6s

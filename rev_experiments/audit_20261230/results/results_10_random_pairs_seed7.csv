@@ -1,0 +1,3 @@
+dataset,d,N_total,centered,split_seed,pair_seed,n_pairs_requested,n_pairs,theta_random_deg,theta_random_std_deg
+Camelyon16,512,4886434,False,42,7,20000,20000,10.007209777832031,9.034673690795898
+Camelyon16,512,4886434,True,42,7,20000,20000,84.70674133300781,45.777931213378906

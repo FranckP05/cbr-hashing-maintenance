@@ -1,0 +1,664 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/08_audit_m5.py",
+  "script_sha256": "96cc2dfe67ab245f8128a9240d02ca6644e2441ac3540aeb270c79554f47d506",
+  "host": "Lightning",
+  "artifacts_sha256": {
+    "m5_lesion_patch_manifest.csv": "0cdbf5ab6a11724bcb4da534ec50b9a5bdf11aadca8975df2e7c55d4aa14fa39",
+    "features_m5_lesion.npz": "8b596f4f08f5beaed4b7ba5ef3f33ff41d5e5bb2358a22d7bc3ca6cb28d80f75",
+    "splits_m5_lesion.npz": "f16148be46063454cf7c542c0260158a6290e33223365962454be80f673b9767",
+    "results_m5_camelyon_lesion.csv": "e1814ade146534136c733a409a4771e2aee825fe2351c56784ff90cead493429",
+    "manifest_m5_lesion_patches.json": "2afd025d9b3562bfb7d64a1bdbf8f1b1d09229213711c6766f95f5e036c5f75f",
+    "manifest_m5_lesion_features.json": "2b1daba09d47b4cb0a89d4d3a815056bd54a7d432917e772298e06e5894ca78f",
+    "manifest_m5_lesion_experiment.json": "f3a5a3b1646340ce3271f1163b7616a0fc3fe79b8a156390c55b8dff827d722c",
+    "m5_lesion_experiment.py": "869f7405b6c7cef5523932b782ea94d151e5db6d128fc22c8bd6cd48338b749e",
+    "train_hecbr_v4.py": "f85f22efb7dc28d7f3d383bf005b00fc67c4f23883a0b2691d7e40d3f3912981"
+  },
+  "all_checks_ok": true,
+  "n_checks": 42,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "manifest_rows_3293",
+      "ok": true,
+      "detail": "n=3293"
+    },
+    {
+      "check": "manifest_columns_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "row_index_sequential",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "patch_id_unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "patch_size_fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "grid_alignment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "grid_nonoverlap_coords",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "labels_binary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "role_counts",
+      "ok": true,
+      "detail": "{'base': 960, 'stream': 480, 'val': 480, 'test': 1373}"
+    },
+    {
+      "check": "class_counts_by_role",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "total_slides_399",
+      "ok": true,
+      "detail": "399"
+    },
+    {
+      "check": "roles_14_unique_slides",
+      "ok": true,
+      "detail": "{'base': ['test_026', 'test_073', 'test_114', 'tumor_058'], 'stream': ['test_040', 'tumor_078'], 'val': ['test_016', 'tumor_031'], 'test': ['test_002', 'test_027', 'test_108', 'tumor_011', 'tumor_064', 'tumor_102']}"
+    },
+    {
+      "check": "roles_match_paper_split",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "role_slides_disjoint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "manifest_roles_match_manifest_patch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "non_exhaustive_none_selected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "slide_labels_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "wsi_xml_masks_exist_all_14",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "grid_bounds_inside_wsi",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "check": "xml_and_tissue_cov_match_manifest",
+      "ok": true,
+      "detail": "max_abs_err=0.000050"
+    },
+    {
+      "check": "labels_follow_xml_exclusion_rule",
+      "ok": true,
+      "detail": "errors=0"
+    },
+    {
+      "check": "xml_vs_official_mask_iou_matches_manifest",
+      "ok": true,
+      "detail": "max_err=0.00000 min_iou=0.9863"
+    },
+    {
+      "check": "features_shape_512",
+      "ok": true,
+      "detail": "(3293, 512) float32"
+    },
+    {
+      "check": "features_finite",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "features_row_index_matches_manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "features_y_matches_manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "features_manifest_metadata",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "feature_extractor_code_resnet18_identity_imagenet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "splits_npz_match_manifest_roles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "splits_disjoint_union_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "features_sample_reextraction_consistent",
+      "ok": true,
+      "detail": "n=5 min_cos=1.000000 max_abs=0.00000"
+    },
+    {
+      "check": "csv_rows_1226",
+      "ok": true,
+      "detail": "1226"
+    },
+    {
+      "check": "csv_required_columns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "csv_nan_only_expected_kept_fields_for_full_and_continuous",
+      "ok": true,
+      "detail": "kept_n_nan=20"
+    },
+    {
+      "check": "csv_shared_index_vector_all_true",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "csv_all_18_configs_complete",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "csv_e1_e2_controls_matched_sizes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "csv_hidden_manifest_configs_18",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "test_not_used_for_scaler_fit",
+      "ok": true,
+      "detail": "['scaler = StandardScaler().fit(X_raw[idx[\"base\"]])', '\"scaler\": \"StandardScaler fit on base only\"}),', '\"scaler\": \"StandardScaler fit on base only\"}),', '\"scaler\": \"StandardScaler fit on base role only\",']"
+    },
+    {
+      "check": "test_not_used_for_encoder_fit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "roles_base_stream_val_test_disjoint_slides",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "comparison_table_written",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "xml_summary": {
+    "test_114": {
+      "w": 110592,
+      "h": 96768,
+      "tw": 13824,
+      "th": 12096,
+      "iou": 0.998,
+      "n_tumor": 84,
+      "n_excl": 12,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_073": {
+      "w": 159744,
+      "h": 86016,
+      "tw": 19968,
+      "th": 10752,
+      "iou": 0.9969,
+      "n_tumor": 24,
+      "n_excl": 0,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "tumor_058": {
+      "w": 97792,
+      "h": 221184,
+      "tw": 12224,
+      "th": 27648,
+      "iou": 0.9984,
+      "n_tumor": 15,
+      "n_excl": 0,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_026": {
+      "w": 98304,
+      "h": 103936,
+      "tw": 12288,
+      "th": 12992,
+      "iou": 0.9872,
+      "n_tumor": 303,
+      "n_excl": 4,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "tumor_078": {
+      "w": 94208,
+      "h": 111104,
+      "tw": 11776,
+      "th": 13888,
+      "iou": 0.9935,
+      "n_tumor": 69,
+      "n_excl": 27,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_040": {
+      "w": 97792,
+      "h": 221696,
+      "tw": 12224,
+      "th": 27712,
+      "iou": 0.9935,
+      "n_tumor": 34,
+      "n_excl": 44,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_016": {
+      "w": 110592,
+      "h": 93184,
+      "tw": 13824,
+      "th": 11648,
+      "iou": 0.997,
+      "n_tumor": 51,
+      "n_excl": 1,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "tumor_031": {
+      "w": 97792,
+      "h": 221184,
+      "tw": 12224,
+      "th": 27648,
+      "iou": 0.9863,
+      "n_tumor": 72,
+      "n_excl": 14,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "tumor_064": {
+      "w": 97792,
+      "h": 220672,
+      "tw": 12224,
+      "th": 27584,
+      "iou": 0.9921,
+      "n_tumor": 11,
+      "n_excl": 24,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "tumor_011": {
+      "w": 97792,
+      "h": 221184,
+      "tw": 12224,
+      "th": 27648,
+      "iou": 0.9941,
+      "n_tumor": 63,
+      "n_excl": 0,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_027": {
+      "w": 97792,
+      "h": 221184,
+      "tw": 12224,
+      "th": 27648,
+      "iou": 0.996,
+      "n_tumor": 1,
+      "n_excl": 1,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_002": {
+      "w": 97792,
+      "h": 221184,
+      "tw": 12224,
+      "th": 27648,
+      "iou": 0.9903,
+      "n_tumor": 23,
+      "n_excl": 0,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "test_108": {
+      "w": 97792,
+      "h": 221184,
+      "tw": 12224,
+      "th": 27648,
+      "iou": 0.9904,
+      "n_tumor": 4,
+      "n_excl": 0,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    },
+    "tumor_102": {
+      "w": 217088,
+      "h": 103936,
+      "tw": 27136,
+      "th": 12992,
+      "iou": 0.9921,
+      "n_tumor": 53,
+      "n_excl": 0,
+      "xml_exists": true,
+      "mask_exists": true,
+      "tissue_exists": true,
+      "wsi_exists": true
+    }
+  },
+  "iou": [
+    {
+      "slide_id": "test_114",
+      "iou_recomputed": 0.998,
+      "iou_manifest": 0.998,
+      "n_tumor_polys": 84,
+      "n_excl_polys": 12,
+      "xml_counts": "{\"Polygon\": 96}",
+      "xml_groups": "{\"Tumor\": 84, \"Exclusion\": 12}"
+    },
+    {
+      "slide_id": "test_073",
+      "iou_recomputed": 0.9969,
+      "iou_manifest": 0.9969,
+      "n_tumor_polys": 24,
+      "n_excl_polys": 0,
+      "xml_counts": "{\"Polygon\": 24}",
+      "xml_groups": "{\"Tumor\": 24}"
+    },
+    {
+      "slide_id": "tumor_058",
+      "iou_recomputed": 0.9984,
+      "iou_manifest": 0.9984,
+      "n_tumor_polys": 15,
+      "n_excl_polys": 0,
+      "xml_counts": "{\"Polygon\": 15}",
+      "xml_groups": "{\"Tumor\": 15}"
+    },
+    {
+      "slide_id": "test_026",
+      "iou_recomputed": 0.9872,
+      "iou_manifest": 0.9872,
+      "n_tumor_polys": 303,
+      "n_excl_polys": 4,
+      "xml_counts": "{\"Polygon\": 307}",
+      "xml_groups": "{\"Tumor\": 303, \"Exclusion\": 4}"
+    },
+    {
+      "slide_id": "tumor_078",
+      "iou_recomputed": 0.9935,
+      "iou_manifest": 0.9935,
+      "n_tumor_polys": 69,
+      "n_excl_polys": 27,
+      "xml_counts": "{\"Polygon\": 96}",
+      "xml_groups": "{\"Tumor\": 69, \"Exclusion\": 27}"
+    },
+    {
+      "slide_id": "test_040",
+      "iou_recomputed": 0.9935,
+      "iou_manifest": 0.9935,
+      "n_tumor_polys": 34,
+      "n_excl_polys": 44,
+      "xml_counts": "{\"Polygon\": 78}",
+      "xml_groups": "{\"Tumor\": 34, \"Exclusion\": 44}"
+    },
+    {
+      "slide_id": "test_016",
+      "iou_recomputed": 0.997,
+      "iou_manifest": 0.997,
+      "n_tumor_polys": 51,
+      "n_excl_polys": 1,
+      "xml_counts": "{\"Polygon\": 52}",
+      "xml_groups": "{\"Exclusion\": 1, \"Tumor\": 51}"
+    },
+    {
+      "slide_id": "tumor_031",
+      "iou_recomputed": 0.9863,
+      "iou_manifest": 0.9863,
+      "n_tumor_polys": 72,
+      "n_excl_polys": 14,
+      "xml_counts": "{\"Polygon\": 86}",
+      "xml_groups": "{\"Tumor\": 72, \"Exclusion\": 14}"
+    },
+    {
+      "slide_id": "tumor_064",
+      "iou_recomputed": 0.9921,
+      "iou_manifest": 0.9921,
+      "n_tumor_polys": 11,
+      "n_excl_polys": 24,
+      "xml_counts": "{\"Polygon\": 35}",
+      "xml_groups": "{\"Tumor\": 11, \"Exclusion\": 24}"
+    },
+    {
+      "slide_id": "tumor_011",
+      "iou_recomputed": 0.9941,
+      "iou_manifest": 0.9941,
+      "n_tumor_polys": 63,
+      "n_excl_polys": 0,
+      "xml_counts": "{\"Polygon\": 63}",
+      "xml_groups": "{\"Tumor\": 63}"
+    },
+    {
+      "slide_id": "test_027",
+      "iou_recomputed": 0.996,
+      "iou_manifest": 0.996,
+      "n_tumor_polys": 1,
+      "n_excl_polys": 1,
+      "xml_counts": "{\"Polygon\": 2}",
+      "xml_groups": "{\"Tumor\": 1, \"Exclusion\": 1}"
+    },
+    {
+      "slide_id": "test_002",
+      "iou_recomputed": 0.9903,
+      "iou_manifest": 0.9903,
+      "n_tumor_polys": 23,
+      "n_excl_polys": 0,
+      "xml_counts": "{\"Polygon\": 23}",
+      "xml_groups": "{\"Tumor\": 23}"
+    },
+    {
+      "slide_id": "test_108",
+      "iou_recomputed": 0.9904,
+      "iou_manifest": 0.9904,
+      "n_tumor_polys": 4,
+      "n_excl_polys": 0,
+      "xml_counts": "{\"Polygon\": 4}",
+      "xml_groups": "{\"Tumor\": 4}"
+    },
+    {
+      "slide_id": "tumor_102",
+      "iou_recomputed": 0.9921,
+      "iou_manifest": 0.9921,
+      "n_tumor_polys": 53,
+      "n_excl_polys": 0,
+      "xml_counts": "{\"Polygon\": 53}",
+      "xml_groups": "{\"Tumor\": 53}"
+    }
+  ],
+  "feature_sample_reextraction": {
+    "rows": [
+      0,
+      960,
+      1440,
+      1920,
+      1937
+    ],
+    "cos_sims": [
+      0.9999999999999983,
+      1.0000000977976538,
+      0.9999999999999987,
+      0.9999999999999988,
+      1.0000000875654198
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "split_roles_slides": {
+    "base": [
+      "test_026",
+      "test_073",
+      "test_114",
+      "tumor_058"
+    ],
+    "stream": [
+      "test_040",
+      "tumor_078"
+    ],
+    "val": [
+      "test_016",
+      "tumor_031"
+    ],
+    "test": [
+      "test_002",
+      "test_027",
+      "test_108",
+      "tumor_011",
+      "tumor_064",
+      "tumor_102"
+    ]
+  },
+  "protocol_comparison": [
+    {
+      "aspect": "architecture",
+      "m5_hashnetv3": "HashNetFlex: 3 couches cach\u00e9es 512 + BN + ReLU, sortie tanh; fc final 512->L",
+      "train_hecbr_v4": "HashNetV3: identique (3x512 BN+ReLU, tanh), sortie 512->64",
+      "same_or_diff": "identique (archi)"
+    },
+    {
+      "aspect": "features d'entr\u00e9e",
+      "m5_hashnetv3": "ResNet18 ImageNet gel\u00e9 512-D, patches l\u00e9sionnels 224px niveau1 (~20x), 3293 patches / 14 lames",
+      "train_hecbr_v4": "Cache SimCLR 512-D Camelyon16 (399 lames, 4 886 434 patches)",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "donn\u00e9es d'entra\u00eenement",
+      "m5_hashnetv3": "r\u00f4le base uniquement: 960 patches (4 lames), StandardScaler fit base",
+      "train_hecbr_v4": "\u00e9chantillon M=20 000 tir\u00e9 de tout trainval b0+bv (359 lames), L2-normalis\u00e9 cache",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "paires positives/n\u00e9gatives",
+      "m5_hashnetv3": "top-K=4 / Nneg=8 sur C=X_train@X_train.T (produit des features standardis\u00e9es, sans normalisation L2)",
+      "train_hecbr_v4": "top-K=4 / Nneg=8 sur C=Xm@Xm.T avec Xm L2-normalis\u00e9 (similarit\u00e9 cosinus)",
+      "same_or_diff": "diff\u00e9rent (m\u00e9trique des paires)"
+    },
+    {
+      "aspect": "perte",
+      "m5_hashnetv3": "ranking ReLU(cos(ua,un)-cos(ua,up)+1) + 1.0*decenter + qw*quant; qw 1e-4->0.2",
+      "train_hecbr_v4": "pair_ranking_loss identique + decenter 1.0 + quantification progressive qw 1e-4->0.2",
+      "same_or_diff": "identique (formule)"
+    },
+    {
+      "aspect": "\u00e9poques",
+      "m5_hashnetv3": "80",
+      "train_hecbr_v4": "20",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "batch size",
+      "m5_hashnetv3": "128",
+      "train_hecbr_v4": "1024",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "learning rate",
+      "m5_hashnetv3": "1e-3",
+      "train_hecbr_v4": "2e-4",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "longueurs de code",
+      "m5_hashnetv3": "L \u2208 {32, 48, 64}",
+      "train_hecbr_v4": "L=64 fixe",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "graines",
+      "m5_hashnetv3": "mod\u00e8les {42, 7, 123}",
+      "train_hecbr_v4": "seed 0",
+      "same_or_diff": "diff\u00e9rent"
+    },
+    {
+      "aspect": "usage",
+      "m5_hashnetv3": "exp\u00e9rience l\u00e9sionnelle distincte (E1/E2, k=10 Hamming, \u00e9valuation XML test 1373 patches)",
+      "train_hecbr_v4": "encodeur HeCBR original pour le benchmark gliss\u00e9-lame 1M/300 requ\u00eates",
+      "same_or_diff": "diff\u00e9rent"
+    }
+  ],
+  "limits": [
+    "Les codes binaires M5 ne sont pas archiv\u00e9s : les contr\u00f4les E1/E2 sont audit\u00e9s via CSV/manifest/code, pas recalcul\u00e9s ind\u00e9pendamment pour les 18 configurations.",
+    "Les 18 configurations n'ont pas \u00e9t\u00e9 r\u00e9-entra\u00een\u00e9es ; la r\u00e9-extraction de 5 features et les v\u00e9rifications directes XML/splits/CSV portent l'audit.",
+    "L'exp\u00e9rience reste limit\u00e9e \u00e0 14/399 lames, 3293 patches \u00e9quilibr\u00e9s artificiellement, un seul extracteur gel\u00e9 ResNet18 ImageNet."
+  ],
+  "elapsed_s": 118.2
+}

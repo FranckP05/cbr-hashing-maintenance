@@ -1,0 +1,73 @@
+>>> Loading Camelyon16 cache...
+>>> Data ready in 30.3s | base=1000000 (c0=538092, c1=461908) stream=100000 (c0=50677, c1=49323) eval=300 (c0=150, c1=150)
+
+[ITQ       L= 16] encode=1.1s | uniq=14794 pairs=22726 mixed=7932 H_joint=6.16 sumH=15.52 top1=235677
+  F1_full=0.5558 | E2 kept=22726 (2.3%) F1=0.4864 | rand_strat=0.5185±0.0195 | rand_unstrat=0.5469±0.0471
+  E1 seed=42: rej=99.19% kept=811 F1=0.5825 (rand_strat mean=0.5259)
+  E1 seed=7: rej=99.19% kept=811 F1=0.5698 (rand_strat mean=0.5259)
+  E1 seed=123: rej=99.19% kept=811 F1=0.5670 (rand_strat mean=0.5259)
+
+[HashNetV3 L= 16] encode=83.3s | uniq=3988 pairs=7153 mixed=3165 H_joint=8.77 sumH=15.98 top1=63715
+  F1_full=0.5473 | E2 kept=7153 (0.7%) F1=0.4819 | rand_strat=0.5427±0.0260 | rand_unstrat=0.5356±0.0243
+  E1 seed=42: rej=99.91% kept=92 F1=0.5850 (rand_strat mean=0.5218)
+  E1 seed=7: rej=99.91% kept=92 F1=0.5615 (rand_strat mean=0.5218)
+  E1 seed=123: rej=99.91% kept=92 F1=0.5711 (rand_strat mean=0.5218)
+
+[ITQ       L= 32] encode=1.6s | uniq=128330 pairs=145137 mixed=16807 H_joint=8.73 sumH=30.79 top1=243249
+  F1_full=0.5111 | E2 kept=145137 (14.5%) F1=0.4124 | rand_strat=0.5021±0.0368 | rand_unstrat=0.5406±0.0106
+  E1 seed=42: rej=88.73% kept=11265 F1=0.5108 (rand_strat mean=0.5340)
+  E1 seed=7: rej=88.73% kept=11265 F1=0.5096 (rand_strat mean=0.5340)
+  E1 seed=123: rej=88.73% kept=11265 F1=0.5455 (rand_strat mean=0.5340)
+
+[HashNetV3 L= 32] encode=69.2s | uniq=48383 pairs=74011 mixed=25628 H_joint=12.19 sumH=31.98 top1=42372
+  F1_full=0.5240 | E2 kept=74011 (7.4%) F1=0.4612 | rand_strat=0.5581±0.0253 | rand_unstrat=0.5259±0.0236
+  E1 seed=42: rej=97.32% kept=2682 F1=0.5306 (rand_strat mean=0.5276)
+  E1 seed=7: rej=97.32% kept=2682 F1=0.5445 (rand_strat mean=0.5276)
+  E1 seed=123: rej=97.32% kept=2682 F1=0.5334 (rand_strat mean=0.5276)
+
+[ITQ       L= 64] encode=2.6s | uniq=277190 pairs=297004 mixed=19814 H_joint=11.73 sumH=61.91 top1=172124
+  F1_full=0.4977 | E2 kept=297004 (29.7%) F1=0.4408 | rand_strat=0.5277±0.0281 | rand_unstrat=0.5373±0.0200
+  E1 seed=42: rej=74.41% kept=25586 F1=0.5153 (rand_strat mean=0.4991)
+  E1 seed=7: rej=74.41% kept=25586 F1=0.4847 (rand_strat mean=0.4991)
+  E1 seed=123: rej=74.41% kept=25586 F1=0.5097 (rand_strat mean=0.4991)
+  Traceability (L=64):
+    draw=stream_seed=42: n=5000 disc L2=0.0445 (med 0.0374) cos=0.9987 | matched L2=0.2171 (med 0.1474) cos=0.9562
+    draw=stream_seed=7: n=5000 disc L2=0.0445 (med 0.0376) cos=0.9988 | matched L2=0.2118 (med 0.1449) cos=0.9585
+    draw=stream_seed=123: n=5000 disc L2=0.0445 (med 0.0373) cos=0.9988 | matched L2=0.2114 (med 0.1446) cos=0.9589
+    random_same_class draw=100: n=5000 L2=0.1734 (med 0.1217) cos=0.9726
+  Injection seed=123: 0%:overall=74.11% (fresh_base=74.09%, inj=0.0%), 20%:overall=79.24% (fresh_base=74.04%, inj=100.0%), 40%:overall=84.31% (fresh_base=73.85%, inj=100.0%), 60%:overall=89.56% (fresh_base=73.89%, inj=100.0%)
+  Injection seed=7: 0%:overall=74.11% (fresh_base=74.09%, inj=0.0%), 20%:overall=79.49% (fresh_base=74.35%, inj=100.0%), 40%:overall=84.47% (fresh_base=74.10%, inj=100.0%), 60%:overall=89.63% (fresh_base=74.06%, inj=100.0%)
+  Injection seed=2024: 0%:overall=74.53% (fresh_base=74.52%, inj=0.0%), 20%:overall=79.52% (fresh_base=74.40%, inj=100.0%), 40%:overall=84.75% (fresh_base=74.58%, inj=100.0%), 60%:overall=89.89% (fresh_base=74.71%, inj=100.0%)
+
+[HashNetV3 L= 64] encode=72.4s | uniq=303808 pairs=375715 mixed=71907 H_joint=15.79 sumH=63.94 top1=36264
+  F1_full=0.5539 | E2 kept=375715 (37.6%) F1=0.5527 | rand_strat=0.5088±0.0148 | rand_unstrat=0.5326±0.0127
+  E1 seed=42: rej=75.19% kept=24811 F1=0.5903 (rand_strat mean=0.5224)
+  E1 seed=7: rej=75.19% kept=24811 F1=0.5544 (rand_strat mean=0.5224)
+  E1 seed=123: rej=75.19% kept=24811 F1=0.5698 (rand_strat mean=0.5224)
+  Traceability (L=64):
+    draw=stream_seed=42: n=5000 disc L2=0.0435 (med 0.0308) cos=0.9982 | matched L2=0.1970 (med 0.1352) cos=0.9659
+    draw=stream_seed=7: n=5000 disc L2=0.0427 (med 0.0307) cos=0.9983 | matched L2=0.1935 (med 0.1362) cos=0.9674
+    draw=stream_seed=123: n=5000 disc L2=0.0429 (med 0.0309) cos=0.9983 | matched L2=0.1958 (med 0.1367) cos=0.9667
+    random_same_class draw=100: n=5000 L2=0.1734 (med 0.1217) cos=0.9726
+  Injection seed=123: 0%:overall=75.02% (fresh_base=74.94%, inj=0.0%), 20%:overall=80.14% (fresh_base=75.11%, inj=100.0%), 40%:overall=85.23% (fresh_base=75.34%, inj=100.0%), 60%:overall=90.22% (fresh_base=75.50%, inj=100.0%)
+  Injection seed=7: 0%:overall=74.91% (fresh_base=74.80%, inj=0.0%), 20%:overall=80.00% (fresh_base=74.92%, inj=100.0%), 40%:overall=85.17% (fresh_base=75.23%, inj=100.0%), 60%:overall=90.09% (fresh_base=75.19%, inj=100.0%)
+  Injection seed=2024: 0%:overall=74.89% (fresh_base=74.77%, inj=0.0%), 20%:overall=79.71% (fresh_base=74.56%, inj=100.0%), 40%:overall=84.75% (fresh_base=74.53%, inj=100.0%), 60%:overall=89.75% (fresh_base=74.31%, inj=100.0%)
+
+[ITQ       L=128] encode=4.9s | uniq=461063 pairs=483791 mixed=22728 H_joint=14.53 sumH=123.79 top1=80460
+  F1_full=0.5249 | E2 kept=483791 (48.4%) F1=0.4800 | rand_strat=0.5010±0.0187 | rand_unstrat=0.5252±0.0138
+  E1 seed=42: rej=56.49% kept=43513 F1=0.5388 (rand_strat mean=0.5432)
+  E1 seed=7: rej=56.49% kept=43513 F1=0.5297 (rand_strat mean=0.5432)
+  E1 seed=123: rej=56.49% kept=43513 F1=0.5103 (rand_strat mean=0.5432)
+
+[HashNetV3 L=128] encode=72.5s | uniq=702966 pairs=752255 mixed=49289 H_joint=18.29 sumH=127.81 top1=31688
+  F1_full=0.5568 | E2 kept=752255 (75.2%) F1=0.5445 | rand_strat=0.5560±0.0120 | rand_unstrat=0.5504±0.0215
+  E1 seed=42: rej=34.64% kept=65365 F1=0.5608 (rand_strat mean=0.5532)
+  E1 seed=7: rej=34.64% kept=65365 F1=0.5334 (rand_strat mean=0.5532)
+  E1 seed=123: rej=34.64% kept=65365 F1=0.6023 (rand_strat mean=0.5532)
+Saved /teamspace/studios/this_studio/rev_experiments/results_01_itq_lengths.csv rows=8 cols=['encoder', 'L', 'train_enc_s', 'n_unique_codes', 'n_unique_code_label', 'n_codes_mixed_label', 'p1_min', 'p1_max', 'mean_bit_H', 'sum_bit_H', 'H_joint', 'top1_bucket', 'singleton_pct', 'f1_full', 'e1_rej_pct', 'e1_f1', 'e1_f1_std', 'e1_rand_f1', 'e1_rand_f1_std', 'e1_rand_unstrat_f1', 'e1_rand_unstrat_f1_std', 'e2_kept', 'e2_red_pct', 'e2_f1', 'e2_rand_f1', 'e2_rand_f1_std', 'e2_rand_unstrat_f1', 'e2_rand_unstrat_f1_std']
+Saved /teamspace/studios/this_studio/rev_experiments/results_01_e2_controls.csv rows=88 cols=['encoder', 'L', 'stage', 'seed', 'control_type', 'kept_n', 'f1_macro', 'shared_index_vector']
+Saved /teamspace/studios/this_studio/rev_experiments/results_01_e1_controls.csv rows=264 cols=['encoder', 'L', 'stage', 'stream_perm_seed', 'selection_seed', 'control_type', 'stream_n', 'kept_n', 'kept_frac_pct', 'rejected_pct', 'f1_macro', 'shared_index_vector']
+Saved /teamspace/studios/this_studio/rev_experiments/results_01_injection.csv rows=24 cols=['encoder', 'L', 'injection_seed', 'dup_rate', 'n_total', 'n_fresh', 'n_injected', 'base_rej_fresh_pct', 'self_or_seen_fresh_rej_pct', 'total_fresh_rej_pct', 'injected_rej_pct', 'overall_rej_pct', 'protocol', 'baseline_overall_rej_pct', 'incremental_overall_pp']
+Saved /teamspace/studios/this_studio/rev_experiments/results_01_traceability.csv rows=64 cols=['encoder', 'L', 'method', 'draw', 'metric', 'mean', 'median', 'std', 'q25', 'q75', 'n_pairs']
+Saved /teamspace/studios/this_studio/rev_experiments/manifest_01_camelyon.json
+Elapsed: 2642.1s

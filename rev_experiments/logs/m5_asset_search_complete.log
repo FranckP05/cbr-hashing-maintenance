@@ -1,0 +1,84 @@
+=== M5 Camelyon16 assets audit (rerun with absolute paths) Thu Dec 24 14:38:30 UTC 2026 ===
+ROOT=/teamspace/studios/this_studio
+
+## Command 1: find in dsmil-wsi hecbr_sota_camelyon lsh_camelyon
+find dsmil-wsi hecbr_sota_camelyon lsh_camelyon -type f ( -iname *.xml -o -iname *.svs -o -iname *.tif -o -iname *.tiff -o -iname *.ndpi -o -iname *.mrxs -o -iname *.vms -o -iname *.scn -o -iname *.bif -o -iname *.npy -o -iname *mask* -o -iname *coord* -o -iname *annotation* -o -iname *tile*position* -o -iname *patch*label* )
+COUNT=0
+
+## Command 2: extensions in dsmil-wsi/datasets/Camelyon16
+    402 csv
+
+## Command 3: Camelyon16 layout
+total 72
+drwxr-xr-x 1 franckp05 franckp05  4096 Dec 24 10:32 .
+drwxr-xr-x 1 franckp05 franckp05  4096 Jan  1  2000 ..
+drwxr-xr-x 1 franckp05 franckp05 12288 Dec 24 10:33 0-normal
+-rwxr--r-- 1 franckp05 franckp05 10842 Dec 24 10:27 0-normal.csv
+drwxr-xr-x 1 franckp05 franckp05  4096 Dec 24 10:33 1-tumor
+-rwxr--r-- 1 franckp05 franckp05  6999 Dec 24 10:27 1-tumor.csv
+-rwxr--r-- 1 franckp05 franckp05 17833 Dec 24 10:28 Camelyon16.csv
+DIR=dsmil-wsi/datasets/Camelyon16/0-normal FILES=239 FIRST=normal_001.csv,normal_002.csv,normal_003.csv,
+DIR=dsmil-wsi/datasets/Camelyon16/1-tumor FILES=160 FIRST=test_001.csv,test_002.csv,test_004.csv,
+
+## Command 4: CSV manifests columns
+FILE=Camelyon16.csv rows=399 cols=['0', 'label']
+                                          0  label
+   datasets/Camelyon16/1-tumor/test_033.csv      1
+datasets/Camelyon16/0-normal/normal_148.csv      0
+  datasets/Camelyon16/0-normal/test_095.csv      0
+FILE=0-normal.csv rows=239 cols=['0', 'label']
+                                          0  label
+datasets/Camelyon16/0-normal/normal_001.csv      0
+datasets/Camelyon16/0-normal/normal_002.csv      0
+datasets/Camelyon16/0-normal/normal_003.csv      0
+FILE=1-tumor.csv rows=160 cols=['0', 'label']
+                                        0  label
+datasets/Camelyon16/1-tumor/tumor_001.csv      1
+datasets/Camelyon16/1-tumor/tumor_002.csv      1
+datasets/Camelyon16/1-tumor/tumor_003.csv      1
+PATCH_FILE=0-normal/normal_001.csv ncols=512 cols_head=['0', '1', '2'] cols_tail=['509', '510', '511']
+PATCH_FILE=1-tumor/test_001.csv ncols=512 cols_head=['0', '1', '2'] cols_tail=['509', '510', '511']
+All Camelyon16 dirs contain only .csv files: True
+
+## Command 5: grep source strings for xml/lesion/annotation/coordinate refs (max 40 lines)
+hecbr_sota_camelyon/tests/test_linear_scan.py:3:from __future__ import annotations
+hecbr_sota_camelyon/tests/test_cross_polytope.py:3:from __future__ import annotations
+hecbr_sota_camelyon/tests/test_hecbr.py:3:from __future__ import annotations
+hecbr_sota_camelyon/data/loader.py:3:from __future__ import annotations
+hecbr_sota_camelyon/data/preprocessing.py:3:from __future__ import annotations
+hecbr_sota_camelyon/data/splitter.py:3:from __future__ import annotations
+hecbr_sota_camelyon/visualization/plots_maintenance.py:3:Principe : TITRE + GRAPHE + LÉGENDE uniquement. Pas d'annotations, pas de sous-titres
+hecbr_sota_camelyon/visualization/plots_maintenance.py:7:from __future__ import annotations
+hecbr_sota_camelyon/visualization/theme.py:8:from __future__ import annotations
+hecbr_sota_camelyon/visualization/plots.py:6:from __future__ import annotations
+hecbr_sota_camelyon/scripts/train_hecbr.py:3:from __future__ import annotations
+hecbr_sota_camelyon/scripts/bench_condensation_hecbr.py:17:from __future__ import annotations
+hecbr_sota_camelyon/scripts/run_comparative_benchmark.py:3:from __future__ import annotations
+hecbr_sota_camelyon/scripts/train_hecbr_v4.py:19:from __future__ import annotations
+hecbr_sota_camelyon/scripts/debug_hecbr.py:2:from __future__ import annotations
+hecbr_sota_camelyon/scripts/bench_retention_hecbr.py:18:from __future__ import annotations
+hecbr_sota_camelyon/scripts/maintenance_common.py:13:from __future__ import annotations
+hecbr_sota_camelyon/scripts/bench_drift_hecbr.py:24:from __future__ import annotations
+hecbr_sota_camelyon/scripts/train_hecbr_v3.py:15:from __future__ import annotations
+hecbr_sota_camelyon/models/train_hecbr.py:3:from __future__ import annotations
+hecbr_sota_camelyon/models/hecbr_net.py:3:from __future__ import annotations
+hecbr_sota_camelyon/indexes/linear_scan.py:3:from __future__ import annotations
+hecbr_sota_camelyon/indexes/cross_polytope.py:3:from __future__ import annotations
+hecbr_sota_camelyon/indexes/hecbr_index.py:3:from __future__ import annotations
+hecbr_sota_camelyon/benchmark/timing.py:3:from __future__ import annotations
+hecbr_sota_camelyon/benchmark/metrics.py:3:from __future__ import annotations
+lsh_camelyon/tests/test_linear_scan.py:3:from __future__ import annotations
+lsh_camelyon/tests/test_simhash.py:3:from __future__ import annotations
+lsh_camelyon/tests/test_splitter.py:3:from __future__ import annotations
+lsh_camelyon/data/loader.py:3:from __future__ import annotations
+lsh_camelyon/data/preprocessing.py:3:from __future__ import annotations
+lsh_camelyon/data/splitter.py:3:from __future__ import annotations
+lsh_camelyon/visualization/theme.py:3:from __future__ import annotations
+lsh_camelyon/visualization/plots.py:3:from __future__ import annotations
+lsh_camelyon/scripts/run_calibration.py:3:from __future__ import annotations
+lsh_camelyon/scripts/run_benchmark.py:3:from __future__ import annotations
+lsh_camelyon/scripts/run_all.py:3:from __future__ import annotations
+lsh_camelyon/indexes/linear_scan.py:3:from __future__ import annotations
+lsh_camelyon/indexes/simhash.py:3:from __future__ import annotations
+lsh_camelyon/benchmark/timing.py:3:from __future__ import annotations
+(end)

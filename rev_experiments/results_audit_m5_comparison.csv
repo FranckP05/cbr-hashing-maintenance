@@ -1,0 +1,12 @@
+aspect,m5_hashnetv3,train_hecbr_v4,same_or_diff
+architecture,"HashNetFlex: 3 couches cachées 512 + BN + ReLU, sortie tanh; fc final 512->L","HashNetV3: identique (3x512 BN+ReLU, tanh), sortie 512->64",identique (archi)
+features d'entrée,"ResNet18 ImageNet gelé 512-D, patches lésionnels 224px niveau1 (~20x), 3293 patches / 14 lames","Cache SimCLR 512-D Camelyon16 (399 lames, 4 886 434 patches)",différent
+données d'entraînement,"rôle base uniquement: 960 patches (4 lames), StandardScaler fit base","échantillon M=20 000 tiré de tout trainval b0+bv (359 lames), L2-normalisé cache",différent
+paires positives/négatives,"top-K=4 / Nneg=8 sur C=X_train@X_train.T (produit des features standardisées, sans normalisation L2)",top-K=4 / Nneg=8 sur C=Xm@Xm.T avec Xm L2-normalisé (similarité cosinus),différent (métrique des paires)
+perte,"ranking ReLU(cos(ua,un)-cos(ua,up)+1) + 1.0*decenter + qw*quant; qw 1e-4->0.2",pair_ranking_loss identique + decenter 1.0 + quantification progressive qw 1e-4->0.2,identique (formule)
+époques,80,20,différent
+batch size,128,1024,différent
+learning rate,1e-3,2e-4,différent
+longueurs de code,"L ∈ {32, 48, 64}",L=64 fixe,différent
+graines,"modèles {42, 7, 123}",seed 0,différent
+usage,"expérience lésionnelle distincte (E1/E2, k=10 Hamming, évaluation XML test 1373 patches)",encodeur HeCBR original pour le benchmark glissé-lame 1M/300 requêtes,différent

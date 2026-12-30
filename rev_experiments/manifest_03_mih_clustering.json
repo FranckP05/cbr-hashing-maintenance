@@ -1,0 +1,39 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/03_mih_and_clustering.py",
+  "dataset": "hecbr_codes_v4.npz (1M base, 300 stratified eval queries)",
+  "base_n": 1000000,
+  "eval_n": 300,
+  "k_list_validation": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "k_main": 10,
+  "selection_seeds": [
+    42,
+    7,
+    123,
+    2024,
+    2025
+  ],
+  "mi_h": {
+    "implementation": "Norouzi et al. CVPR 2012, 4 blocks x 16 bits",
+    "coverage_claim": "r_sub=0 covers all global neighbors d_H <= 3 (pigeonhole on 4 blocks); r_sub=1 covers all d_H <= 7",
+    "tie_break": "(distance ASC, global base index ASC)"
+  },
+  "metric_definitions": {
+    "identity_recall_canonical": "|R_q \u2229 G_q| / k, where G_q is the exact top-k under deterministic tie-break (distance, base index)",
+    "admissible_precision": "fraction of returned neighbors with distance <= d_k exact (not called recall by itself)",
+    "ball_coverage": "|R_q \u2229 {i: d(q,i) <= d_k}| / |{i: d(q,i) <= d_k}| (all admissible ties; <= k/|A_q|)",
+    "tie_multiplicity": "|{i: d(q,i) <= d_k}|, i.e. number of base cases admissible at the k-th exact distance",
+    "exact_distance_match_rate": "fraction of queries whose sorted returned top-k distances equal the exact scan top-k distances"
+  },
+  "clustering": {
+    "r0": "deduplicate by code within each label class, keep first occurrence",
+    "r1": "deduplicate by code per class, then greedy maximal Hamming-ball r=1 dominating set on unique codes; order-dependent, not minimum",
+    "label_partition": "condensation performed separately per label, keys (code,label)"
+  },
+  "completed": true,
+  "elapsed_s": 142.3
+}

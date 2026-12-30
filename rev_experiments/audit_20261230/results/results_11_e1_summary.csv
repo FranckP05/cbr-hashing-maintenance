@@ -1,0 +1,4 @@
+order_seed,base_n,stream_n,kept_n,rejected_n,rejected_pct,rejected_by_base_n,rejected_by_base_pct,rejected_within_stream_n,rejected_within_stream_pct,kept_class0,kept_class1,base_after_n,f1_macro_canonical,eval_elapsed_s,f1_control_mean,f1_control_std,f1_control_min,f1_control_max,delta_e1_minus_control_mean,delta_e1_minus_base_full,f1_base_full_canonical,order_total_elapsed_s
+42,1000000,100000,24780,75220,75.22,74771,74.771,449,0.449,12691,12089,1024780,0.565364,4.78,0.561509,0.000496,0.561261,0.5625,0.003855,0.004103,0.561261,27.47
+7,1000000,100000,24780,75220,75.22,74771,74.771,449,0.449,12691,12089,1024780,0.565364,4.4,0.561509,0.000496,0.561261,0.5625,0.003855,0.004103,0.561261,27.33
+123,1000000,100000,24780,75220,75.22,74771,74.771,449,0.449,12691,12089,1024780,0.565364,4.4,0.561509,0.000496,0.561261,0.5625,0.003855,0.004103,0.561261,27.11

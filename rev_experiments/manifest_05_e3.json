@@ -1,0 +1,2173 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/05_e3_drift_fixed.py",
+  "split_seed": 42,
+  "rng_test_split_seed": 141,
+  "rng_anchor_seed": 47,
+  "rng_query_seed": 49,
+  "rng_flow_seed": 7,
+  "dataset": "Camelyon16 cached 512-D SimCLR features (399 slides, 4886434 patches)",
+  "n_slides_total": 399,
+  "n_base_slides": 305,
+  "n_val_slides": 54,
+  "n_test_slides": 40,
+  "trainval_slides": 359,
+  "wave0_slides": 59,
+  "wave0_cases": 154063,
+  "wave0_class0": 121272,
+  "wave0_class1": 32791,
+  "eval_slide_ids": [
+    "normal_053",
+    "normal_075",
+    "normal_094",
+    "normal_104",
+    "normal_151",
+    "normal_153",
+    "test_027",
+    "test_047",
+    "test_091",
+    "test_108",
+    "test_109",
+    "tumor_050",
+    "tumor_080",
+    "tumor_095",
+    "tumor_102"
+  ],
+  "eval_slide_labels": {
+    "normal_053": 0,
+    "normal_075": 0,
+    "normal_094": 0,
+    "normal_104": 0,
+    "normal_151": 0,
+    "normal_153": 0,
+    "test_027": 1,
+    "test_047": 0,
+    "test_091": 0,
+    "test_108": 1,
+    "test_109": 0,
+    "tumor_050": 1,
+    "tumor_080": 1,
+    "tumor_095": 1,
+    "tumor_102": 1
+  },
+  "eval_slide_sizes": {
+    "normal_053": 16080,
+    "normal_075": 10310,
+    "normal_094": 8411,
+    "normal_104": 20953,
+    "normal_151": 14723,
+    "normal_153": 10537,
+    "test_027": 8273,
+    "test_047": 10478,
+    "test_091": 4199,
+    "test_108": 5869,
+    "test_109": 16080,
+    "tumor_050": 10676,
+    "tumor_080": 10159,
+    "tumor_095": 31790,
+    "tumor_102": 39779
+  },
+  "drift_slide_ids": [
+    "normal_002",
+    "normal_015",
+    "normal_021",
+    "normal_072",
+    "normal_089",
+    "normal_101",
+    "normal_105",
+    "normal_108",
+    "normal_118",
+    "normal_123",
+    "normal_132",
+    "test_002",
+    "test_013",
+    "test_035",
+    "test_072",
+    "test_086",
+    "test_102",
+    "test_130",
+    "tumor_011",
+    "tumor_033",
+    "tumor_041",
+    "tumor_055",
+    "tumor_063",
+    "tumor_064",
+    "tumor_079"
+  ],
+  "drift_slide_labels": {
+    "normal_002": 0,
+    "normal_015": 0,
+    "normal_021": 0,
+    "normal_072": 0,
+    "normal_089": 0,
+    "normal_101": 0,
+    "normal_105": 0,
+    "normal_108": 0,
+    "normal_118": 0,
+    "normal_123": 0,
+    "normal_132": 0,
+    "test_002": 1,
+    "test_013": 1,
+    "test_035": 0,
+    "test_072": 0,
+    "test_086": 0,
+    "test_102": 1,
+    "test_130": 0,
+    "tumor_011": 1,
+    "tumor_033": 1,
+    "tumor_041": 1,
+    "tumor_055": 1,
+    "tumor_063": 1,
+    "tumor_064": 1,
+    "tumor_079": 1
+  },
+  "drift_slide_sizes": {
+    "normal_002": 2532,
+    "normal_015": 6160,
+    "normal_021": 568,
+    "normal_072": 9741,
+    "normal_089": 22509,
+    "normal_101": 14982,
+    "normal_105": 13107,
+    "normal_108": 2124,
+    "normal_118": 15193,
+    "normal_123": 11648,
+    "normal_132": 16980,
+    "test_002": 10291,
+    "test_013": 4014,
+    "test_035": 9848,
+    "test_072": 4224,
+    "test_086": 13247,
+    "test_102": 12036,
+    "test_130": 7057,
+    "tumor_011": 8254,
+    "tumor_033": 10318,
+    "tumor_041": 9551,
+    "tumor_055": 9628,
+    "tumor_063": 15590,
+    "tumor_064": 5642,
+    "tumor_079": 16432
+  },
+  "eval_queries_n": 300,
+  "eval_queries_class0": 150,
+  "eval_queries_class1": 150,
+  "budgets_requested": [
+    12500,
+    12500,
+    12500,
+    12500,
+    50000
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "kind": "steady",
+      "budget_requested": 12500,
+      "sampled_actual": 12462,
+      "sampled_class0": 8110,
+      "sampled_class1": 4352,
+      "n_slides": 75,
+      "slides": [
+        {
+          "slide": "test_046",
+          "label": 1,
+          "n_cases": 4593,
+          "sampled": 120
+        },
+        {
+          "slide": "test_005",
+          "label": 0,
+          "n_cases": 4634,
+          "sampled": 121
+        },
+        {
+          "slide": "test_085",
+          "label": 0,
+          "n_cases": 4637,
+          "sampled": 122
+        },
+        {
+          "slide": "tumor_043",
+          "label": 1,
+          "n_cases": 4749,
+          "sampled": 125
+        },
+        {
+          "slide": "tumor_057",
+          "label": 1,
+          "n_cases": 4900,
+          "sampled": 128
+        },
+        {
+          "slide": "tumor_049",
+          "label": 1,
+          "n_cases": 4914,
+          "sampled": 129
+        },
+        {
+          "slide": "tumor_035",
+          "label": 1,
+          "n_cases": 4916,
+          "sampled": 129
+        },
+        {
+          "slide": "tumor_002",
+          "label": 1,
+          "n_cases": 4920,
+          "sampled": 129
+        },
+        {
+          "slide": "test_045",
+          "label": 0,
+          "n_cases": 4933,
+          "sampled": 129
+        },
+        {
+          "slide": "test_024",
+          "label": 0,
+          "n_cases": 5020,
+          "sampled": 132
+        },
+        {
+          "slide": "test_106",
+          "label": 0,
+          "n_cases": 5034,
+          "sampled": 132
+        },
+        {
+          "slide": "test_062",
+          "label": 0,
+          "n_cases": 5155,
+          "sampled": 135
+        },
+        {
+          "slide": "normal_003",
+          "label": 0,
+          "n_cases": 5178,
+          "sampled": 136
+        },
+        {
+          "slide": "normal_028",
+          "label": 0,
+          "n_cases": 5373,
+          "sampled": 141
+        },
+        {
+          "slide": "test_070",
+          "label": 0,
+          "n_cases": 5477,
+          "sampled": 144
+        },
+        {
+          "slide": "tumor_034",
+          "label": 1,
+          "n_cases": 5506,
+          "sampled": 144
+        },
+        {
+          "slide": "test_118",
+          "label": 0,
+          "n_cases": 5572,
+          "sampled": 146
+        },
+        {
+          "slide": "tumor_042",
+          "label": 1,
+          "n_cases": 5582,
+          "sampled": 146
+        },
+        {
+          "slide": "normal_085",
+          "label": 0,
+          "n_cases": 5637,
+          "sampled": 148
+        },
+        {
+          "slide": "test_040",
+          "label": 1,
+          "n_cases": 5659,
+          "sampled": 148
+        },
+        {
+          "slide": "tumor_023",
+          "label": 1,
+          "n_cases": 5669,
+          "sampled": 149
+        },
+        {
+          "slide": "test_128",
+          "label": 0,
+          "n_cases": 5671,
+          "sampled": 149
+        },
+        {
+          "slide": "test_088",
+          "label": 0,
+          "n_cases": 5681,
+          "sampled": 149
+        },
+        {
+          "slide": "tumor_016",
+          "label": 1,
+          "n_cases": 5778,
+          "sampled": 152
+        },
+        {
+          "slide": "normal_057",
+          "label": 0,
+          "n_cases": 5819,
+          "sampled": 153
+        },
+        {
+          "slide": "test_121",
+          "label": 1,
+          "n_cases": 5885,
+          "sampled": 154
+        },
+        {
+          "slide": "test_112",
+          "label": 0,
+          "n_cases": 5996,
+          "sampled": 157
+        },
+        {
+          "slide": "tumor_058",
+          "label": 1,
+          "n_cases": 6054,
+          "sampled": 159
+        },
+        {
+          "slide": "test_093",
+          "label": 0,
+          "n_cases": 6109,
+          "sampled": 160
+        },
+        {
+          "slide": "tumor_091",
+          "label": 1,
+          "n_cases": 6188,
+          "sampled": 162
+        },
+        {
+          "slide": "tumor_075",
+          "label": 1,
+          "n_cases": 6196,
+          "sampled": 163
+        },
+        {
+          "slide": "normal_065",
+          "label": 0,
+          "n_cases": 6198,
+          "sampled": 163
+        },
+        {
+          "slide": "normal_056",
+          "label": 0,
+          "n_cases": 6206,
+          "sampled": 163
+        },
+        {
+          "slide": "test_051",
+          "label": 1,
+          "n_cases": 6227,
+          "sampled": 163
+        },
+        {
+          "slide": "tumor_039",
+          "label": 1,
+          "n_cases": 6239,
+          "sampled": 164
+        },
+        {
+          "slide": "normal_047",
+          "label": 0,
+          "n_cases": 6240,
+          "sampled": 164
+        },
+        {
+          "slide": "normal_141",
+          "label": 0,
+          "n_cases": 6265,
+          "sampled": 164
+        },
+        {
+          "slide": "normal_134",
+          "label": 0,
+          "n_cases": 6334,
+          "sampled": 166
+        },
+        {
+          "slide": "normal_092",
+          "label": 0,
+          "n_cases": 6367,
+          "sampled": 167
+        },
+        {
+          "slide": "test_007",
+          "label": 0,
+          "n_cases": 6379,
+          "sampled": 167
+        },
+        {
+          "slide": "test_055",
+          "label": 0,
+          "n_cases": 6401,
+          "sampled": 168
+        },
+        {
+          "slide": "normal_150",
+          "label": 0,
+          "n_cases": 6434,
+          "sampled": 169
+        },
+        {
+          "slide": "tumor_067",
+          "label": 1,
+          "n_cases": 6450,
+          "sampled": 169
+        },
+        {
+          "slide": "tumor_082",
+          "label": 1,
+          "n_cases": 6454,
+          "sampled": 169
+        },
+        {
+          "slide": "normal_044",
+          "label": 0,
+          "n_cases": 6500,
+          "sampled": 171
+        },
+        {
+          "slide": "test_087",
+          "label": 0,
+          "n_cases": 6531,
+          "sampled": 171
+        },
+        {
+          "slide": "test_103",
+          "label": 0,
+          "n_cases": 6546,
+          "sampled": 172
+        },
+        {
+          "slide": "normal_055",
+          "label": 0,
+          "n_cases": 6613,
+          "sampled": 174
+        },
+        {
+          "slide": "normal_077",
+          "label": 0,
+          "n_cases": 6670,
+          "sampled": 175
+        },
+        {
+          "slide": "normal_078",
+          "label": 0,
+          "n_cases": 6717,
+          "sampled": 176
+        },
+        {
+          "slide": "normal_071",
+          "label": 0,
+          "n_cases": 6795,
+          "sampled": 178
+        },
+        {
+          "slide": "tumor_012",
+          "label": 1,
+          "n_cases": 6826,
+          "sampled": 179
+        },
+        {
+          "slide": "normal_022",
+          "label": 0,
+          "n_cases": 6985,
+          "sampled": 183
+        },
+        {
+          "slide": "normal_058",
+          "label": 0,
+          "n_cases": 7128,
+          "sampled": 187
+        },
+        {
+          "slide": "tumor_069",
+          "label": 1,
+          "n_cases": 7155,
+          "sampled": 188
+        },
+        {
+          "slide": "test_084",
+          "label": 1,
+          "n_cases": 7164,
+          "sampled": 188
+        },
+        {
+          "slide": "test_017",
+          "label": 0,
+          "n_cases": 7221,
+          "sampled": 190
+        },
+        {
+          "slide": "normal_009",
+          "label": 0,
+          "n_cases": 7236,
+          "sampled": 190
+        },
+        {
+          "slide": "normal_063",
+          "label": 0,
+          "n_cases": 7242,
+          "sampled": 190
+        },
+        {
+          "slide": "normal_148",
+          "label": 0,
+          "n_cases": 7295,
+          "sampled": 192
+        },
+        {
+          "slide": "tumor_060",
+          "label": 1,
+          "n_cases": 7318,
+          "sampled": 192
+        },
+        {
+          "slide": "normal_036",
+          "label": 0,
+          "n_cases": 7328,
+          "sampled": 192
+        },
+        {
+          "slide": "test_038",
+          "label": 1,
+          "n_cases": 7350,
+          "sampled": 193
+        },
+        {
+          "slide": "test_003",
+          "label": 0,
+          "n_cases": 7451,
+          "sampled": 196
+        },
+        {
+          "slide": "tumor_070",
+          "label": 1,
+          "n_cases": 7496,
+          "sampled": 197
+        },
+        {
+          "slide": "normal_037",
+          "label": 0,
+          "n_cases": 7530,
+          "sampled": 198
+        },
+        {
+          "slide": "normal_026",
+          "label": 0,
+          "n_cases": 7568,
+          "sampled": 199
+        },
+        {
+          "slide": "test_036",
+          "label": 0,
+          "n_cases": 7708,
+          "sampled": 202
+        },
+        {
+          "slide": "test_018",
+          "label": 0,
+          "n_cases": 7728,
+          "sampled": 203
+        },
+        {
+          "slide": "test_081",
+          "label": 0,
+          "n_cases": 7753,
+          "sampled": 204
+        },
+        {
+          "slide": "tumor_013",
+          "label": 1,
+          "n_cases": 7789,
+          "sampled": 205
+        },
+        {
+          "slide": "test_111",
+          "label": 0,
+          "n_cases": 7801,
+          "sampled": 205
+        },
+        {
+          "slide": "normal_041",
+          "label": 0,
+          "n_cases": 7875,
+          "sampled": 207
+        },
+        {
+          "slide": "test_030",
+          "label": 1,
+          "n_cases": 7913,
+          "sampled": 208
+        },
+        {
+          "slide": "normal_116",
+          "label": 0,
+          "n_cases": 7997,
+          "sampled": 210
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "kind": "steady",
+      "budget_requested": 12500,
+      "sampled_actual": 12465,
+      "sampled_class0": 6557,
+      "sampled_class1": 5908,
+      "n_slides": 75,
+      "slides": [
+        {
+          "slide": "test_009",
+          "label": 0,
+          "n_cases": 8121,
+          "sampled": 127
+        },
+        {
+          "slide": "tumor_111",
+          "label": 1,
+          "n_cases": 8124,
+          "sampled": 127
+        },
+        {
+          "slide": "normal_093",
+          "label": 0,
+          "n_cases": 8175,
+          "sampled": 128
+        },
+        {
+          "slide": "tumor_003",
+          "label": 1,
+          "n_cases": 8532,
+          "sampled": 133
+        },
+        {
+          "slide": "test_117",
+          "label": 1,
+          "n_cases": 8632,
+          "sampled": 135
+        },
+        {
+          "slide": "tumor_056",
+          "label": 1,
+          "n_cases": 8717,
+          "sampled": 136
+        },
+        {
+          "slide": "test_052",
+          "label": 1,
+          "n_cases": 8760,
+          "sampled": 137
+        },
+        {
+          "slide": "tumor_105",
+          "label": 1,
+          "n_cases": 8881,
+          "sampled": 139
+        },
+        {
+          "slide": "normal_155",
+          "label": 0,
+          "n_cases": 8962,
+          "sampled": 140
+        },
+        {
+          "slide": "tumor_066",
+          "label": 1,
+          "n_cases": 9006,
+          "sampled": 141
+        },
+        {
+          "slide": "normal_103",
+          "label": 0,
+          "n_cases": 9018,
+          "sampled": 141
+        },
+        {
+          "slide": "normal_032",
+          "label": 0,
+          "n_cases": 9028,
+          "sampled": 141
+        },
+        {
+          "slide": "normal_100",
+          "label": 0,
+          "n_cases": 9064,
+          "sampled": 142
+        },
+        {
+          "slide": "test_059",
+          "label": 0,
+          "n_cases": 9069,
+          "sampled": 142
+        },
+        {
+          "slide": "tumor_098",
+          "label": 1,
+          "n_cases": 9072,
+          "sampled": 142
+        },
+        {
+          "slide": "tumor_081",
+          "label": 1,
+          "n_cases": 9125,
+          "sampled": 142
+        },
+        {
+          "slide": "tumor_084",
+          "label": 1,
+          "n_cases": 9291,
+          "sampled": 145
+        },
+        {
+          "slide": "normal_069",
+          "label": 0,
+          "n_cases": 9295,
+          "sampled": 145
+        },
+        {
+          "slide": "normal_031",
+          "label": 0,
+          "n_cases": 9305,
+          "sampled": 145
+        },
+        {
+          "slide": "normal_073",
+          "label": 0,
+          "n_cases": 9501,
+          "sampled": 148
+        },
+        {
+          "slide": "normal_025",
+          "label": 0,
+          "n_cases": 9549,
+          "sampled": 149
+        },
+        {
+          "slide": "test_044",
+          "label": 0,
+          "n_cases": 9561,
+          "sampled": 149
+        },
+        {
+          "slide": "normal_081",
+          "label": 0,
+          "n_cases": 9604,
+          "sampled": 150
+        },
+        {
+          "slide": "tumor_022",
+          "label": 1,
+          "n_cases": 9636,
+          "sampled": 150
+        },
+        {
+          "slide": "normal_039",
+          "label": 0,
+          "n_cases": 9787,
+          "sampled": 153
+        },
+        {
+          "slide": "tumor_025",
+          "label": 1,
+          "n_cases": 9908,
+          "sampled": 155
+        },
+        {
+          "slide": "normal_115",
+          "label": 0,
+          "n_cases": 9968,
+          "sampled": 156
+        },
+        {
+          "slide": "normal_033",
+          "label": 0,
+          "n_cases": 10030,
+          "sampled": 157
+        },
+        {
+          "slide": "tumor_107",
+          "label": 1,
+          "n_cases": 10045,
+          "sampled": 157
+        },
+        {
+          "slide": "normal_152",
+          "label": 0,
+          "n_cases": 10086,
+          "sampled": 158
+        },
+        {
+          "slide": "normal_096",
+          "label": 0,
+          "n_cases": 10103,
+          "sampled": 158
+        },
+        {
+          "slide": "test_122",
+          "label": 1,
+          "n_cases": 10122,
+          "sampled": 158
+        },
+        {
+          "slide": "test_023",
+          "label": 0,
+          "n_cases": 10204,
+          "sampled": 159
+        },
+        {
+          "slide": "normal_110",
+          "label": 0,
+          "n_cases": 10365,
+          "sampled": 162
+        },
+        {
+          "slide": "normal_068",
+          "label": 0,
+          "n_cases": 10392,
+          "sampled": 162
+        },
+        {
+          "slide": "test_075",
+          "label": 1,
+          "n_cases": 10465,
+          "sampled": 163
+        },
+        {
+          "slide": "tumor_062",
+          "label": 1,
+          "n_cases": 10640,
+          "sampled": 166
+        },
+        {
+          "slide": "normal_082",
+          "label": 0,
+          "n_cases": 10682,
+          "sampled": 167
+        },
+        {
+          "slide": "normal_128",
+          "label": 0,
+          "n_cases": 10706,
+          "sampled": 167
+        },
+        {
+          "slide": "test_061",
+          "label": 1,
+          "n_cases": 10781,
+          "sampled": 168
+        },
+        {
+          "slide": "test_054",
+          "label": 0,
+          "n_cases": 10847,
+          "sampled": 169
+        },
+        {
+          "slide": "test_089",
+          "label": 0,
+          "n_cases": 10853,
+          "sampled": 170
+        },
+        {
+          "slide": "test_034",
+          "label": 0,
+          "n_cases": 10866,
+          "sampled": 170
+        },
+        {
+          "slide": "normal_024",
+          "label": 0,
+          "n_cases": 10887,
+          "sampled": 170
+        },
+        {
+          "slide": "tumor_029",
+          "label": 1,
+          "n_cases": 10941,
+          "sampled": 171
+        },
+        {
+          "slide": "tumor_017",
+          "label": 1,
+          "n_cases": 10989,
+          "sampled": 172
+        },
+        {
+          "slide": "tumor_001",
+          "label": 1,
+          "n_cases": 11096,
+          "sampled": 173
+        },
+        {
+          "slide": "test_126",
+          "label": 0,
+          "n_cases": 11101,
+          "sampled": 173
+        },
+        {
+          "slide": "test_095",
+          "label": 0,
+          "n_cases": 11132,
+          "sampled": 174
+        },
+        {
+          "slide": "tumor_087",
+          "label": 1,
+          "n_cases": 11152,
+          "sampled": 174
+        },
+        {
+          "slide": "tumor_045",
+          "label": 1,
+          "n_cases": 11222,
+          "sampled": 175
+        },
+        {
+          "slide": "normal_144",
+          "label": 0,
+          "n_cases": 11253,
+          "sampled": 176
+        },
+        {
+          "slide": "normal_079",
+          "label": 0,
+          "n_cases": 11332,
+          "sampled": 177
+        },
+        {
+          "slide": "tumor_020",
+          "label": 1,
+          "n_cases": 11568,
+          "sampled": 181
+        },
+        {
+          "slide": "normal_117",
+          "label": 0,
+          "n_cases": 11877,
+          "sampled": 186
+        },
+        {
+          "slide": "test_011",
+          "label": 1,
+          "n_cases": 11965,
+          "sampled": 187
+        },
+        {
+          "slide": "normal_102",
+          "label": 0,
+          "n_cases": 12050,
+          "sampled": 188
+        },
+        {
+          "slide": "normal_011",
+          "label": 0,
+          "n_cases": 12108,
+          "sampled": 189
+        },
+        {
+          "slide": "tumor_014",
+          "label": 1,
+          "n_cases": 12177,
+          "sampled": 190
+        },
+        {
+          "slide": "normal_156",
+          "label": 0,
+          "n_cases": 12197,
+          "sampled": 191
+        },
+        {
+          "slide": "tumor_074",
+          "label": 1,
+          "n_cases": 12274,
+          "sampled": 192
+        },
+        {
+          "slide": "normal_109",
+          "label": 0,
+          "n_cases": 12287,
+          "sampled": 192
+        },
+        {
+          "slide": "tumor_044",
+          "label": 1,
+          "n_cases": 12308,
+          "sampled": 192
+        },
+        {
+          "slide": "normal_050",
+          "label": 0,
+          "n_cases": 12361,
+          "sampled": 193
+        },
+        {
+          "slide": "tumor_007",
+          "label": 1,
+          "n_cases": 12400,
+          "sampled": 194
+        },
+        {
+          "slide": "test_006",
+          "label": 0,
+          "n_cases": 12428,
+          "sampled": 194
+        },
+        {
+          "slide": "tumor_018",
+          "label": 1,
+          "n_cases": 12512,
+          "sampled": 196
+        },
+        {
+          "slide": "tumor_093",
+          "label": 1,
+          "n_cases": 12575,
+          "sampled": 197
+        },
+        {
+          "slide": "test_074",
+          "label": 1,
+          "n_cases": 12602,
+          "sampled": 197
+        },
+        {
+          "slide": "normal_067",
+          "label": 0,
+          "n_cases": 12749,
+          "sampled": 199
+        },
+        {
+          "slide": "test_050",
+          "label": 0,
+          "n_cases": 12767,
+          "sampled": 200
+        },
+        {
+          "slide": "tumor_096",
+          "label": 1,
+          "n_cases": 13013,
+          "sampled": 203
+        },
+        {
+          "slide": "test_079",
+          "label": 1,
+          "n_cases": 13084,
+          "sampled": 204
+        },
+        {
+          "slide": "tumor_053",
+          "label": 1,
+          "n_cases": 13213,
+          "sampled": 207
+        },
+        {
+          "slide": "tumor_085",
+          "label": 1,
+          "n_cases": 13351,
+          "sampled": 209
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "kind": "steady",
+      "budget_requested": 12500,
+      "sampled_actual": 12460,
+      "sampled_class0": 6270,
+      "sampled_class1": 6190,
+      "n_slides": 75,
+      "slides": [
+        {
+          "slide": "normal_074",
+          "label": 0,
+          "n_cases": 13457,
+          "sampled": 144
+        },
+        {
+          "slide": "tumor_101",
+          "label": 1,
+          "n_cases": 13585,
+          "sampled": 145
+        },
+        {
+          "slide": "test_104",
+          "label": 1,
+          "n_cases": 13719,
+          "sampled": 146
+        },
+        {
+          "slide": "normal_119",
+          "label": 0,
+          "n_cases": 13771,
+          "sampled": 147
+        },
+        {
+          "slide": "test_094",
+          "label": 1,
+          "n_cases": 13792,
+          "sampled": 147
+        },
+        {
+          "slide": "test_073",
+          "label": 1,
+          "n_cases": 13829,
+          "sampled": 148
+        },
+        {
+          "slide": "normal_064",
+          "label": 0,
+          "n_cases": 13836,
+          "sampled": 148
+        },
+        {
+          "slide": "tumor_048",
+          "label": 1,
+          "n_cases": 13844,
+          "sampled": 148
+        },
+        {
+          "slide": "tumor_109",
+          "label": 1,
+          "n_cases": 13871,
+          "sampled": 148
+        },
+        {
+          "slide": "tumor_099",
+          "label": 1,
+          "n_cases": 13880,
+          "sampled": 148
+        },
+        {
+          "slide": "tumor_110",
+          "label": 1,
+          "n_cases": 13975,
+          "sampled": 149
+        },
+        {
+          "slide": "test_082",
+          "label": 1,
+          "n_cases": 13982,
+          "sampled": 149
+        },
+        {
+          "slide": "tumor_037",
+          "label": 1,
+          "n_cases": 13984,
+          "sampled": 149
+        },
+        {
+          "slide": "test_097",
+          "label": 1,
+          "n_cases": 14009,
+          "sampled": 150
+        },
+        {
+          "slide": "tumor_010",
+          "label": 1,
+          "n_cases": 14050,
+          "sampled": 150
+        },
+        {
+          "slide": "test_004",
+          "label": 1,
+          "n_cases": 14077,
+          "sampled": 150
+        },
+        {
+          "slide": "normal_107",
+          "label": 0,
+          "n_cases": 14233,
+          "sampled": 152
+        },
+        {
+          "slide": "normal_061",
+          "label": 0,
+          "n_cases": 14305,
+          "sampled": 153
+        },
+        {
+          "slide": "normal_087",
+          "label": 0,
+          "n_cases": 14433,
+          "sampled": 154
+        },
+        {
+          "slide": "test_032",
+          "label": 0,
+          "n_cases": 14475,
+          "sampled": 155
+        },
+        {
+          "slide": "normal_133",
+          "label": 0,
+          "n_cases": 14487,
+          "sampled": 155
+        },
+        {
+          "slide": "tumor_068",
+          "label": 1,
+          "n_cases": 14489,
+          "sampled": 155
+        },
+        {
+          "slide": "tumor_008",
+          "label": 1,
+          "n_cases": 14497,
+          "sampled": 155
+        },
+        {
+          "slide": "tumor_009",
+          "label": 1,
+          "n_cases": 14555,
+          "sampled": 155
+        },
+        {
+          "slide": "tumor_040",
+          "label": 1,
+          "n_cases": 14596,
+          "sampled": 156
+        },
+        {
+          "slide": "tumor_052",
+          "label": 1,
+          "n_cases": 14608,
+          "sampled": 156
+        },
+        {
+          "slide": "tumor_051",
+          "label": 1,
+          "n_cases": 14611,
+          "sampled": 156
+        },
+        {
+          "slide": "normal_090",
+          "label": 0,
+          "n_cases": 14868,
+          "sampled": 159
+        },
+        {
+          "slide": "test_067",
+          "label": 0,
+          "n_cases": 14885,
+          "sampled": 159
+        },
+        {
+          "slide": "test_076",
+          "label": 0,
+          "n_cases": 14905,
+          "sampled": 159
+        },
+        {
+          "slide": "tumor_004",
+          "label": 1,
+          "n_cases": 15009,
+          "sampled": 160
+        },
+        {
+          "slide": "normal_095",
+          "label": 0,
+          "n_cases": 15078,
+          "sampled": 161
+        },
+        {
+          "slide": "tumor_030",
+          "label": 1,
+          "n_cases": 15113,
+          "sampled": 161
+        },
+        {
+          "slide": "tumor_027",
+          "label": 1,
+          "n_cases": 15259,
+          "sampled": 163
+        },
+        {
+          "slide": "test_068",
+          "label": 1,
+          "n_cases": 15277,
+          "sampled": 163
+        },
+        {
+          "slide": "normal_135",
+          "label": 0,
+          "n_cases": 15401,
+          "sampled": 164
+        },
+        {
+          "slide": "test_012",
+          "label": 0,
+          "n_cases": 15475,
+          "sampled": 165
+        },
+        {
+          "slide": "normal_088",
+          "label": 0,
+          "n_cases": 15484,
+          "sampled": 165
+        },
+        {
+          "slide": "normal_139",
+          "label": 0,
+          "n_cases": 15528,
+          "sampled": 166
+        },
+        {
+          "slide": "normal_140",
+          "label": 0,
+          "n_cases": 15549,
+          "sampled": 166
+        },
+        {
+          "slide": "tumor_061",
+          "label": 1,
+          "n_cases": 15628,
+          "sampled": 167
+        },
+        {
+          "slide": "normal_052",
+          "label": 0,
+          "n_cases": 15768,
+          "sampled": 168
+        },
+        {
+          "slide": "test_098",
+          "label": 0,
+          "n_cases": 15863,
+          "sampled": 169
+        },
+        {
+          "slide": "normal_159",
+          "label": 0,
+          "n_cases": 16053,
+          "sampled": 171
+        },
+        {
+          "slide": "normal_146",
+          "label": 0,
+          "n_cases": 16108,
+          "sampled": 172
+        },
+        {
+          "slide": "tumor_100",
+          "label": 1,
+          "n_cases": 16197,
+          "sampled": 173
+        },
+        {
+          "slide": "tumor_054",
+          "label": 1,
+          "n_cases": 16474,
+          "sampled": 176
+        },
+        {
+          "slide": "normal_097",
+          "label": 0,
+          "n_cases": 16480,
+          "sampled": 176
+        },
+        {
+          "slide": "tumor_088",
+          "label": 1,
+          "n_cases": 16483,
+          "sampled": 176
+        },
+        {
+          "slide": "tumor_094",
+          "label": 1,
+          "n_cases": 16495,
+          "sampled": 176
+        },
+        {
+          "slide": "normal_136",
+          "label": 0,
+          "n_cases": 16515,
+          "sampled": 176
+        },
+        {
+          "slide": "normal_138",
+          "label": 0,
+          "n_cases": 16665,
+          "sampled": 178
+        },
+        {
+          "slide": "test_001",
+          "label": 1,
+          "n_cases": 16666,
+          "sampled": 178
+        },
+        {
+          "slide": "normal_120",
+          "label": 0,
+          "n_cases": 16711,
+          "sampled": 178
+        },
+        {
+          "slide": "test_110",
+          "label": 1,
+          "n_cases": 16756,
+          "sampled": 179
+        },
+        {
+          "slide": "tumor_028",
+          "label": 1,
+          "n_cases": 16772,
+          "sampled": 179
+        },
+        {
+          "slide": "tumor_071",
+          "label": 1,
+          "n_cases": 16783,
+          "sampled": 179
+        },
+        {
+          "slide": "normal_113",
+          "label": 0,
+          "n_cases": 16818,
+          "sampled": 180
+        },
+        {
+          "slide": "tumor_077",
+          "label": 1,
+          "n_cases": 16885,
+          "sampled": 180
+        },
+        {
+          "slide": "normal_040",
+          "label": 0,
+          "n_cases": 16968,
+          "sampled": 181
+        },
+        {
+          "slide": "tumor_036",
+          "label": 1,
+          "n_cases": 17011,
+          "sampled": 182
+        },
+        {
+          "slide": "test_022",
+          "label": 0,
+          "n_cases": 17129,
+          "sampled": 183
+        },
+        {
+          "slide": "test_008",
+          "label": 1,
+          "n_cases": 17148,
+          "sampled": 183
+        },
+        {
+          "slide": "normal_157",
+          "label": 0,
+          "n_cases": 17160,
+          "sampled": 183
+        },
+        {
+          "slide": "test_125",
+          "label": 0,
+          "n_cases": 17185,
+          "sampled": 184
+        },
+        {
+          "slide": "test_028",
+          "label": 0,
+          "n_cases": 17240,
+          "sampled": 184
+        },
+        {
+          "slide": "tumor_103",
+          "label": 1,
+          "n_cases": 17262,
+          "sampled": 184
+        },
+        {
+          "slide": "normal_127",
+          "label": 0,
+          "n_cases": 17273,
+          "sampled": 184
+        },
+        {
+          "slide": "normal_143",
+          "label": 0,
+          "n_cases": 17325,
+          "sampled": 185
+        },
+        {
+          "slide": "normal_034",
+          "label": 0,
+          "n_cases": 17340,
+          "sampled": 185
+        },
+        {
+          "slide": "normal_154",
+          "label": 0,
+          "n_cases": 17353,
+          "sampled": 185
+        },
+        {
+          "slide": "tumor_024",
+          "label": 1,
+          "n_cases": 17355,
+          "sampled": 185
+        },
+        {
+          "slide": "tumor_046",
+          "label": 1,
+          "n_cases": 17458,
+          "sampled": 186
+        },
+        {
+          "slide": "normal_126",
+          "label": 0,
+          "n_cases": 17484,
+          "sampled": 187
+        },
+        {
+          "slide": "normal_130",
+          "label": 0,
+          "n_cases": 17701,
+          "sampled": 189
+        }
+      ]
+    },
+    {
+      "wave": 4,
+      "kind": "steady",
+      "budget_requested": 12500,
+      "sampled_actual": 12462,
+      "sampled_class0": 6417,
+      "sampled_class1": 6045,
+      "n_slides": 75,
+      "slides": [
+        {
+          "slide": "normal_099",
+          "label": 0,
+          "n_cases": 17726,
+          "sampled": 121
+        },
+        {
+          "slide": "test_041",
+          "label": 0,
+          "n_cases": 17795,
+          "sampled": 122
+        },
+        {
+          "slide": "tumor_097",
+          "label": 1,
+          "n_cases": 17906,
+          "sampled": 122
+        },
+        {
+          "slide": "test_056",
+          "label": 0,
+          "n_cases": 17987,
+          "sampled": 123
+        },
+        {
+          "slide": "normal_106",
+          "label": 0,
+          "n_cases": 18064,
+          "sampled": 123
+        },
+        {
+          "slide": "tumor_021",
+          "label": 1,
+          "n_cases": 18246,
+          "sampled": 125
+        },
+        {
+          "slide": "tumor_047",
+          "label": 1,
+          "n_cases": 18363,
+          "sampled": 125
+        },
+        {
+          "slide": "normal_080",
+          "label": 0,
+          "n_cases": 18380,
+          "sampled": 126
+        },
+        {
+          "slide": "test_010",
+          "label": 1,
+          "n_cases": 18463,
+          "sampled": 126
+        },
+        {
+          "slide": "normal_158",
+          "label": 0,
+          "n_cases": 18506,
+          "sampled": 126
+        },
+        {
+          "slide": "normal_147",
+          "label": 0,
+          "n_cases": 18509,
+          "sampled": 126
+        },
+        {
+          "slide": "test_063",
+          "label": 0,
+          "n_cases": 18593,
+          "sampled": 127
+        },
+        {
+          "slide": "test_080",
+          "label": 0,
+          "n_cases": 18622,
+          "sampled": 127
+        },
+        {
+          "slide": "normal_121",
+          "label": 0,
+          "n_cases": 18630,
+          "sampled": 127
+        },
+        {
+          "slide": "test_031",
+          "label": 0,
+          "n_cases": 18845,
+          "sampled": 129
+        },
+        {
+          "slide": "tumor_078",
+          "label": 1,
+          "n_cases": 18885,
+          "sampled": 129
+        },
+        {
+          "slide": "tumor_006",
+          "label": 1,
+          "n_cases": 19223,
+          "sampled": 131
+        },
+        {
+          "slide": "normal_124",
+          "label": 0,
+          "n_cases": 19246,
+          "sampled": 132
+        },
+        {
+          "slide": "tumor_090",
+          "label": 1,
+          "n_cases": 19402,
+          "sampled": 133
+        },
+        {
+          "slide": "test_099",
+          "label": 1,
+          "n_cases": 19430,
+          "sampled": 133
+        },
+        {
+          "slide": "normal_131",
+          "label": 0,
+          "n_cases": 19531,
+          "sampled": 133
+        },
+        {
+          "slide": "test_100",
+          "label": 0,
+          "n_cases": 19573,
+          "sampled": 134
+        },
+        {
+          "slide": "tumor_076",
+          "label": 1,
+          "n_cases": 19707,
+          "sampled": 135
+        },
+        {
+          "slide": "normal_160",
+          "label": 0,
+          "n_cases": 19815,
+          "sampled": 135
+        },
+        {
+          "slide": "tumor_032",
+          "label": 1,
+          "n_cases": 19815,
+          "sampled": 135
+        },
+        {
+          "slide": "test_078",
+          "label": 0,
+          "n_cases": 19995,
+          "sampled": 137
+        },
+        {
+          "slide": "tumor_073",
+          "label": 1,
+          "n_cases": 20073,
+          "sampled": 137
+        },
+        {
+          "slide": "normal_070",
+          "label": 0,
+          "n_cases": 20079,
+          "sampled": 137
+        },
+        {
+          "slide": "tumor_072",
+          "label": 1,
+          "n_cases": 20212,
+          "sampled": 138
+        },
+        {
+          "slide": "test_053",
+          "label": 0,
+          "n_cases": 20218,
+          "sampled": 138
+        },
+        {
+          "slide": "test_101",
+          "label": 0,
+          "n_cases": 20305,
+          "sampled": 139
+        },
+        {
+          "slide": "tumor_083",
+          "label": 1,
+          "n_cases": 20671,
+          "sampled": 141
+        },
+        {
+          "slide": "test_114",
+          "label": 1,
+          "n_cases": 20726,
+          "sampled": 142
+        },
+        {
+          "slide": "test_077",
+          "label": 0,
+          "n_cases": 20813,
+          "sampled": 142
+        },
+        {
+          "slide": "test_071",
+          "label": 1,
+          "n_cases": 20985,
+          "sampled": 143
+        },
+        {
+          "slide": "tumor_026",
+          "label": 1,
+          "n_cases": 21089,
+          "sampled": 144
+        },
+        {
+          "slide": "test_021",
+          "label": 1,
+          "n_cases": 21123,
+          "sampled": 144
+        },
+        {
+          "slide": "tumor_106",
+          "label": 1,
+          "n_cases": 21601,
+          "sampled": 148
+        },
+        {
+          "slide": "normal_122",
+          "label": 0,
+          "n_cases": 22119,
+          "sampled": 151
+        },
+        {
+          "slide": "normal_142",
+          "label": 0,
+          "n_cases": 23000,
+          "sampled": 157
+        },
+        {
+          "slide": "normal_145",
+          "label": 0,
+          "n_cases": 23054,
+          "sampled": 158
+        },
+        {
+          "slide": "test_090",
+          "label": 1,
+          "n_cases": 23106,
+          "sampled": 158
+        },
+        {
+          "slide": "tumor_108",
+          "label": 1,
+          "n_cases": 23262,
+          "sampled": 159
+        },
+        {
+          "slide": "test_058",
+          "label": 0,
+          "n_cases": 23307,
+          "sampled": 159
+        },
+        {
+          "slide": "normal_137",
+          "label": 0,
+          "n_cases": 23442,
+          "sampled": 160
+        },
+        {
+          "slide": "test_026",
+          "label": 1,
+          "n_cases": 23578,
+          "sampled": 161
+        },
+        {
+          "slide": "normal_112",
+          "label": 0,
+          "n_cases": 23672,
+          "sampled": 162
+        },
+        {
+          "slide": "normal_149",
+          "label": 0,
+          "n_cases": 23680,
+          "sampled": 162
+        },
+        {
+          "slide": "tumor_086",
+          "label": 1,
+          "n_cases": 23989,
+          "sampled": 164
+        },
+        {
+          "slide": "test_048",
+          "label": 1,
+          "n_cases": 24010,
+          "sampled": 164
+        },
+        {
+          "slide": "test_014",
+          "label": 0,
+          "n_cases": 24039,
+          "sampled": 164
+        },
+        {
+          "slide": "test_120",
+          "label": 0,
+          "n_cases": 24268,
+          "sampled": 166
+        },
+        {
+          "slide": "normal_125",
+          "label": 0,
+          "n_cases": 24357,
+          "sampled": 167
+        },
+        {
+          "slide": "normal_129",
+          "label": 0,
+          "n_cases": 25153,
+          "sampled": 172
+        },
+        {
+          "slide": "tumor_104",
+          "label": 1,
+          "n_cases": 25164,
+          "sampled": 172
+        },
+        {
+          "slide": "test_113",
+          "label": 1,
+          "n_cases": 26287,
+          "sampled": 180
+        },
+        {
+          "slide": "test_016",
+          "label": 1,
+          "n_cases": 26712,
+          "sampled": 183
+        },
+        {
+          "slide": "test_066",
+          "label": 1,
+          "n_cases": 26732,
+          "sampled": 183
+        },
+        {
+          "slide": "normal_066",
+          "label": 0,
+          "n_cases": 27064,
+          "sampled": 185
+        },
+        {
+          "slide": "test_092",
+          "label": 1,
+          "n_cases": 27280,
+          "sampled": 187
+        },
+        {
+          "slide": "normal_091",
+          "label": 0,
+          "n_cases": 29098,
+          "sampled": 199
+        },
+        {
+          "slide": "normal_076",
+          "label": 0,
+          "n_cases": 29162,
+          "sampled": 200
+        },
+        {
+          "slide": "tumor_015",
+          "label": 1,
+          "n_cases": 29648,
+          "sampled": 203
+        },
+        {
+          "slide": "tumor_089",
+          "label": 1,
+          "n_cases": 30133,
+          "sampled": 206
+        },
+        {
+          "slide": "test_127",
+          "label": 0,
+          "n_cases": 30536,
+          "sampled": 209
+        },
+        {
+          "slide": "test_116",
+          "label": 1,
+          "n_cases": 30652,
+          "sampled": 210
+        },
+        {
+          "slide": "normal_114",
+          "label": 0,
+          "n_cases": 31119,
+          "sampled": 213
+        },
+        {
+          "slide": "test_105",
+          "label": 1,
+          "n_cases": 35590,
+          "sampled": 244
+        },
+        {
+          "slide": "test_019",
+          "label": 0,
+          "n_cases": 35956,
+          "sampled": 246
+        },
+        {
+          "slide": "normal_111",
+          "label": 0,
+          "n_cases": 36466,
+          "sampled": 250
+        },
+        {
+          "slide": "test_037",
+          "label": 0,
+          "n_cases": 37438,
+          "sampled": 256
+        },
+        {
+          "slide": "test_042",
+          "label": 0,
+          "n_cases": 40418,
+          "sampled": 277
+        },
+        {
+          "slide": "tumor_092",
+          "label": 1,
+          "n_cases": 43809,
+          "sampled": 300
+        },
+        {
+          "slide": "test_033",
+          "label": 1,
+          "n_cases": 50609,
+          "sampled": 347
+        },
+        {
+          "slide": "test_069",
+          "label": 1,
+          "n_cases": 57317,
+          "sampled": 393
+        }
+      ]
+    },
+    {
+      "wave": 5,
+      "kind": "DRIFT",
+      "budget_requested": 50000,
+      "sampled_actual": 49987,
+      "sampled_class0": 29777,
+      "sampled_class1": 20210,
+      "n_slides": 25,
+      "slides": [
+        {
+          "slide": "normal_002",
+          "label": 0,
+          "n_cases": 2532,
+          "sampled": 503
+        },
+        {
+          "slide": "normal_015",
+          "label": 0,
+          "n_cases": 6160,
+          "sampled": 1223
+        },
+        {
+          "slide": "normal_021",
+          "label": 0,
+          "n_cases": 568,
+          "sampled": 112
+        },
+        {
+          "slide": "normal_072",
+          "label": 0,
+          "n_cases": 9741,
+          "sampled": 1935
+        },
+        {
+          "slide": "normal_089",
+          "label": 0,
+          "n_cases": 22509,
+          "sampled": 4471
+        },
+        {
+          "slide": "normal_101",
+          "label": 0,
+          "n_cases": 14982,
+          "sampled": 2976
+        },
+        {
+          "slide": "normal_105",
+          "label": 0,
+          "n_cases": 13107,
+          "sampled": 2603
+        },
+        {
+          "slide": "normal_108",
+          "label": 0,
+          "n_cases": 2124,
+          "sampled": 421
+        },
+        {
+          "slide": "normal_118",
+          "label": 0,
+          "n_cases": 15193,
+          "sampled": 3018
+        },
+        {
+          "slide": "normal_123",
+          "label": 0,
+          "n_cases": 11648,
+          "sampled": 2314
+        },
+        {
+          "slide": "normal_132",
+          "label": 0,
+          "n_cases": 16980,
+          "sampled": 3373
+        },
+        {
+          "slide": "test_002",
+          "label": 1,
+          "n_cases": 10291,
+          "sampled": 2044
+        },
+        {
+          "slide": "test_013",
+          "label": 1,
+          "n_cases": 4014,
+          "sampled": 797
+        },
+        {
+          "slide": "test_035",
+          "label": 0,
+          "n_cases": 9848,
+          "sampled": 1956
+        },
+        {
+          "slide": "test_072",
+          "label": 0,
+          "n_cases": 4224,
+          "sampled": 839
+        },
+        {
+          "slide": "test_086",
+          "label": 0,
+          "n_cases": 13247,
+          "sampled": 2631
+        },
+        {
+          "slide": "test_102",
+          "label": 1,
+          "n_cases": 12036,
+          "sampled": 2391
+        },
+        {
+          "slide": "test_130",
+          "label": 0,
+          "n_cases": 7057,
+          "sampled": 1402
+        },
+        {
+          "slide": "tumor_011",
+          "label": 1,
+          "n_cases": 8254,
+          "sampled": 1639
+        },
+        {
+          "slide": "tumor_033",
+          "label": 1,
+          "n_cases": 10318,
+          "sampled": 2049
+        },
+        {
+          "slide": "tumor_041",
+          "label": 1,
+          "n_cases": 9551,
+          "sampled": 1897
+        },
+        {
+          "slide": "tumor_055",
+          "label": 1,
+          "n_cases": 9628,
+          "sampled": 1912
+        },
+        {
+          "slide": "tumor_063",
+          "label": 1,
+          "n_cases": 15590,
+          "sampled": 3097
+        },
+        {
+          "slide": "tumor_064",
+          "label": 1,
+          "n_cases": 5642,
+          "sampled": 1120
+        },
+        {
+          "slide": "tumor_079",
+          "label": 1,
+          "n_cases": 16432,
+          "sampled": 3264
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "eval_disjoint_from_drift": true,
+    "eval_disjoint_from_all_waves": true,
+    "wave5_is_drift": true
+  },
+  "csv": "/teamspace/studios/this_studio/rev_experiments/results_05_e3_drift_fixed.csv"
+}

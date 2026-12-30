@@ -1,0 +1,105 @@
+{
+  "script": "/teamspace/studios/this_studio/rev_experiments/06_audit_m1_original_codes.py",
+  "source_npz": "/teamspace/studios/this_studio/hecbr_sota_camelyon/results/raw/hecbr_codes_v4.npz",
+  "source_npz_sha256": "cb21d07134ffdd961b1f24fbb5a550714aef8f97174b006cfa221918d83dae6f",
+  "splits_npz": "/teamspace/studios/this_studio/rev_experiments/splits_01_camelyon.npz",
+  "splits_npz_sha256": "c19f49767a1dbc8d773efaac36b9c80a2ef3930fdeaac3fbbb48eecfef6015e7",
+  "keep_matches_splits_01": true,
+  "eval_matches_splits_01": true,
+  "label_order": "full_ids = base_ids + val_ids (ordre du split papier); y_base = y_full[keep]; y_eval = y_test[chosen]",
+  "dtype_for_code_label_pairs": "structured [('c','<u8'),('y','<i8')] \u2014 pas de conversion float",
+  "base_stats": {
+    "n_cases": 1000000,
+    "n_label0": 538092,
+    "n_label1": 461908,
+    "n_unique_codes": 304824,
+    "n_unique_code_label": 377852,
+    "n_codes_mixed_label": 73028,
+    "p1_min": 0.456506,
+    "p1_max": 0.528638,
+    "mean_bit_H": 0.9993447350935982,
+    "sum_bit_H": 63.958063045990286,
+    "H_code": 15.878634306882804,
+    "H_joint": 15.878634306882804,
+    "H_code_label_pairs": 16.524697460135318,
+    "top1_bucket": 32637,
+    "top5_bucket_cases": 51620,
+    "singleton_pct": 66.28021415636564,
+    "n_mixed_codes": 73028,
+    "mixed_majority_frac_mean": 0.6074590396023893,
+    "mixed_majority_frac_median": 0.6,
+    "mixed_majority_frac_min": 0.5,
+    "mixed_majority_frac_max": 0.9976100744553728
+  },
+  "eval_stats": {
+    "n_cases": 300,
+    "n_label0": 150,
+    "n_label1": 150,
+    "n_unique_codes": 293,
+    "n_unique_code_label": 295,
+    "n_codes_mixed_label": 2,
+    "p1_min": 0.43666666666666665,
+    "p1_max": 0.5566666666666666,
+    "mean_bit_H": 0.9982722599331044,
+    "sum_bit_H": 63.88942463571868,
+    "H_code": 8.179635732155338,
+    "H_joint": 8.179635732155338,
+    "H_code_label_pairs": 8.192969065488672,
+    "top1_bucket": 3,
+    "top5_bucket_cases": 11,
+    "singleton_pct": 97.95221843003414,
+    "n_mixed_codes": 2,
+    "mixed_majority_frac_mean": 0.5,
+    "mixed_majority_frac_median": 0.5,
+    "mixed_majority_frac_min": 0.5,
+    "mixed_majority_frac_max": 0.5
+  },
+  "comparison_with_results_01_HashNetV3_L64": {
+    "n_unique_codes": {
+      "original_npz": 304824,
+      "results_01_csv": 303808.0,
+      "delta": 1016.0
+    },
+    "n_unique_code_label": {
+      "original_npz": 377852,
+      "results_01_csv": 375715.0,
+      "delta": 2137.0
+    },
+    "n_codes_mixed_label": {
+      "original_npz": 73028,
+      "results_01_csv": 71907.0,
+      "delta": 1121.0
+    },
+    "sum_bit_H": {
+      "original_npz": 63.958063045990286,
+      "results_01_csv": 63.93762109195704,
+      "delta": 0.020441954033245224
+    },
+    "H_joint": {
+      "original_npz": 15.878634306882804,
+      "results_01_csv": 15.79304577627138,
+      "delta": 0.0855885306114228
+    },
+    "top1_bucket": {
+      "original_npz": 32637,
+      "results_01_csv": 36264.0,
+      "delta": -3627.0
+    },
+    "singleton_pct": {
+      "original_npz": 66.28021415636564,
+      "results_01_csv": 66.7200995365494,
+      "delta": -0.4398853801837532
+    },
+    "p1_min": {
+      "original_npz": 0.456506,
+      "results_01_csv": 0.458009,
+      "delta": -0.0015029999999999766
+    },
+    "p1_max": {
+      "original_npz": 0.528638,
+      "results_01_csv": 0.54034,
+      "delta": -0.01170199999999999
+    }
+  },
+  "elapsed_s": 38.6
+}
